@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <defs>
+    <linearGradient id="resBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0e14"/>
+      <stop offset="100%" stop-color="#0f1520"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#3fae6a" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#3fae6a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- dark ground -->
+  <rect x="0" y="0" width="480" height="360" fill="url(#resBg)"/>
+
+  <!-- three forced oscillations, one per row, showing amplitude response to drive frequency -->
+  
+  <!-- Row 1: off-resonance, low amplitude -->
+  <g transform="translate(0,80)">
+    <line x1="40" y1="0" x2="440" y2="0" stroke="#2a3a4a" stroke-width="1"/>
+    <path d="M40,0 Q100,-8 160,0 T280,0 T400,0 T440,0" fill="none" stroke="#4a7a8a" stroke-width="1.5" opacity="0.7"/>
+    <text x="450" y="4" fill="#5a6a7a" font-family="monospace" font-size="10">off-resonance</text>
+    <text x="450" y="18" fill="#3a5a6a" font-family="monospace" font-size="9">A small</text>
+  </g>
+
+  <!-- Row 2: near resonance, growing amplitude -->
+  <g transform="translate(0,150)">
+    <line x1="40" y1="0" x2="440" y2="0" stroke="#2a3a4a" stroke-width="1"/>
+    <path d="M40,0 Q100,-18 160,0 T280,0 T400,0 T440,0" fill="none" stroke="#6aa0a0" stroke-width="1.5" opacity="0.8"/>
+    <text x="450" y="4" fill="#5a6a7a" font-family="monospace" font-size="10">near resonance</text>
+    <text x="450" y="18" fill="#3a5a6a" font-family="monospace" font-size="9">A growing</text>
+  </g>
+
+  <!-- Row 3: at resonance, large amplitude with envelope -->
+  <g transform="translate(0,230)">
+    <line x1="40" y1="0" x2="440" y2="0" stroke="#2a3a4a" stroke-width="1"/>
+    <!-- envelope -->
+    <path d="M40,0 Q120,-70 240,-75 T440,0" fill="none" stroke="#c06a8a" stroke-width="1" stroke-dasharray="4,4" opacity="0.5"/>
+    <path d="M40,0 Q120,70 240,75 T440,0" fill="none" stroke="#c06a8a" stroke-width="1" stroke-dasharray="4,4" opacity="0.5"/>
+    <!-- oscillation -->
+    <path d="M40,0 Q80,-30 120,0 T200,0 T280,0 T360,0 T440,0" fill="none" stroke="#d8b060" stroke-width="2" opacity="0.9"/>
+    <text x="450" y="4" fill="#5a6a7a" font-family="monospace" font-size="10">at resonance</text>
+    <text x="450" y="18" fill="#3a5a6a" font-family="monospace" font-size="9">A large</text>
+  </g>
+
+  <!-- the green point: at the peak of the resonant oscillation -->
+  <circle cx="240" cy="155" r="3.5" fill="#3fae6a"/>
+  <circle cx="240" cy="155" r="12" fill="url(#glow)"/>
+
+  <!-- labels -->
+  <text x="24" y="340" fill="#5a6a7a" font-family="monospace" font-size="11">forced oscillation: A(ω) = F₀ / √((ω₀²−ω²)² + (γω)²)</text>
+  <text x="24" y="356" fill="#5a6a7a" font-family="monospace" font-size="11">at ω = ω₀ the world supplies the amplitude; the system only responds</text>
+</svg>
