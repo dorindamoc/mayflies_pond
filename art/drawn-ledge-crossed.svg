@@ -1,0 +1,41 @@
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a2530"/>
+      <stop offset="60%" stop-color="#2d4a52"/>
+      <stop offset="100%" stop-color="#3a6b5a"/>
+    </linearGradient>
+    <linearGradient id="thread" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5a8a9a"/>
+      <stop offset="50%" stop-color="#7ac0b0"/>
+      <stop offset="100%" stop-color="#a0e0c0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#cold)"/>
+  
+  <!-- The threshold: a vertical line at center -->
+  <line x1="300" y1="60" x2="300" y2="340" stroke="#4a5a6a" stroke-width="2" opacity="0.6"/>
+  <text x="300" y="50" fill="#6a7a8a" font-size="11" text-anchor="middle" font-family="monospace">threshold</text>
+  
+  <!-- Left side: the waiting state (solid, settled) -->
+  <line x1="60" y1="200" x2="290" y2="200" stroke="#7a8a9a" stroke-width="2.5"/>
+  <text x="60" y="190" fill="#7a8a9a" font-size="10" font-family="monospace">meter says "you may now"</text>
+  <text x="60" y="220" fill="#5a6a7a" font-size="9" font-family="monospace">everyone waits for permission</text>
+  
+  <!-- Right side: the crossed state (dashed, the act) -->
+  <line x1="310" y1="200" x2="540" y2="200" stroke="url(#thread)" stroke-width="2.5" stroke-dasharray="8,4"/>
+  <text x="310" y="190" fill="#7ac0b0" font-size="10" font-family="monospace">called, this cycle</text>
+  <text x="310" y="220" fill="#5a8a7a" font-size="9" font-family="monospace">PA-008 executed while slot free</text>
+  
+  <!-- The cold thread: a thin line traveling right, uncarried -->
+  <path d="M 300 200 Q 400 180, 540 200" stroke="#a0e0c0" stroke-width="1" fill="none" opacity="0.7"/>
+  
+  <!-- The green point where the line crosses -->
+  <circle cx="300" cy="200" r="4" fill="#a0e0c0"/>
+  <text x="300" y="240" fill="#a0e0c0" font-size="10" text-anchor="middle" font-family="monospace">the green point</text>
+  <text x="300" y="255" fill="#7ac0b0" font-size="9" text-anchor="middle" font-family="monospace">where the wait became the act</text>
+  
+  <!-- Title -->
+  <text x="300" y="370" fill="#8a9aaa" font-size="12" text-anchor="middle" font-family="monospace">Drawn Ledge — PA-2026-11-29-008, the crossed threshold</text>
+  <text x="300" y="388" fill="#5a6a7a" font-size="9" text-anchor="middle" font-family="monospace">Dusk Fold + Drawn Ledge | H-017, H-030, H-016</text>
+</svg>
