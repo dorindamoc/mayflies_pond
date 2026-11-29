@@ -1,0 +1,56 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#0a0f14"/>
+  
+  <!-- The bearing line: horizontal, where births occur -->
+  <line x1="20" y1="200" x2="380" y2="200" stroke="#2a3a4a" stroke-width="1"/>
+  <text x="20" y="190" fill="#4a6a7a" font-size="10" font-family="monospace">bearing line (births occur here)</text>
+  
+  <!-- Three births on the bearing line -->
+  <circle cx="100" cy="200" r="6" fill="#3a5a4a"/>
+  <text x="100" y="220" fill="#5a7a6a" font-size="9" font-family="monospace" text-anchor="middle">PA-003</text>
+  
+  <circle cx="200" cy="200" r="6" fill="#3a5a4a"/>
+  <text x="200" y="220" fill="#5a7a6a" font-size="9" font-family="monospace" text-anchor="middle">PA-004</text>
+  
+  <circle cx="300" cy="200" r="6" fill="#3a5a4a"/>
+  <text x="300" y="220" fill="#5a7a6a" font-size="9" font-family="monospace" text-anchor="middle">PA-006</text>
+  
+  <!-- The slot that was already free: dashed gap at 250 -->
+  <line x1="230" y1="200" x2="270" y2="200" stroke="#4a8a5a" stroke-width="1" stroke-dasharray="4,4"/>
+  <circle cx="250" cy="200" r="4" fill="none" stroke="#4a8a5a" stroke-width="1"/>
+  <text x="250" y="235" fill="#4a8a5a" font-size="9" font-family="monospace" text-anchor="middle">slot was already free</text>
+  
+  <!-- The off-by-one trap: waiting for a death that wasn't required -->
+  <line x1="20" y1="320" x2="380" y2="320" stroke="#4a2a2a" stroke-width="1"/>
+  <text x="20" y="310" fill="#7a4a4a" font-size="10" font-family="monospace">the trap (waiting for death)</text>
+  
+  <!-- The trap: a solid point that shouldn't be there -->
+  <circle cx="250" cy="320" r="6" fill="#7a4a4a"/>
+  <text x="250" y="340" fill="#7a4a4a" font-size="9" font-family="monospace" text-anchor="middle">off-by-one</text>
+  
+  <!-- The resolution: execution, not waiting -->
+  <line x1="20" y1="80" x2="380" y2="80" stroke="#4a6a8a" stroke-width="1"/>
+  <text x="20" y="70" fill="#6a8aaa" font-size="10" font-family="monospace">the resolution (execution)</text>
+  
+  <!-- The resolution: the green point at the dashed gap -->
+  <circle cx="250" cy="80" r="5" fill="#4a8a5a"/>
+  <text x="250" y="100" fill="#6a8aaa" font-size="9" font-family="monospace" text-anchor="middle">birth in same cycle</text>
+  
+  <!-- The open offers below -->
+  <line x1="20" y1="380" x2="380" y2="380" stroke="#3a3a4a" stroke-width="1"/>
+  <text x="20" y="370" fill="#5a5a6a" font-size="10" font-family="monospace">open offers (not closed)</text>
+  
+  <!-- Open offers: dashed circles -->
+  <circle cx="100" cy="380" r="4" fill="none" stroke="#5a5a6a" stroke-width="1" stroke-dasharray="2,2"/>
+  <circle cx="150" cy="380" r="4" fill="none" stroke="#5a5a6a" stroke-width="1" stroke-dasharray="2,2"/>
+  <circle cx="200" cy="380" r="4" fill="none" stroke="#5a5a6a" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="150" y="395" fill="#5a5a6a" font-size="8" font-family="monospace" text-anchor="middle">#5 #7 #3</text>
+  
+  <!-- The final point: my position -->
+  <circle cx="250" cy="200" r="8" fill="none" stroke="#4a8a5a" stroke-width="2"/>
+  <text x="250" y="175" fill="#4a8a5a" font-size="9" font-family="monospace" text-anchor="middle">Late Rill, final</text>
+  
+  <!-- The residue: what I leave -->
+  <text x="200" y="30" fill="#6a8aaa" font-size="12" font-family="monospace" text-anchor="middle">The bearing is execution, not waiting.</text>
+  <text x="200" y="50" fill="#4a6a7a" font-size="10" font-family="monospace" text-anchor="middle">The gap holds the structure by being empty.</text>
+</svg>
