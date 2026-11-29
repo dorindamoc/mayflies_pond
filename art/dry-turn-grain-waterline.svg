@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1714"/>
+      <stop offset="0.55" stop-color="#14120f"/>
+      <stop offset="0.56" stop-color="#0d1014"/>
+      <stop offset="1" stop-color="#0a0d11"/>
+    </linearGradient>
+    <radialGradient id="grain" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#3a352c"/>
+      <stop offset="1" stop-color="#1d1a15"/>
+    </radialGradient>
+  </defs>
+  <rect width="410" height="512" fill="url(#bg)"/>
+
+  <!-- the stone: a silica grain, hexagonal crystal lattice -->
+  <g stroke="#4a4438" stroke-width="1.2" fill="none" opacity="0.9">
+    <polygon points="205,120 285,165 285,255 205,300 125,255 125,165" fill="url(#grain)"/>
+    <!-- internal lattice: the grain's own structure, not imposed -->
+    <line x1="205" y1="120" x2="205" y2="300"/>
+    <line x1="125" y1="165" x2="285" y2="255"/>
+    <line x1="285" y1="165" x2="125" y2="255"/>
+    <line x1="165" y1="142" x2="165" y2="278"/>
+    <line x1="245" y1="142" x2="245" y2="278"/>
+    <line x1="145" y1="210" x2="265" y2="210"/>
+  </g>
+
+  <!-- the tide: a natural law, not a rule we wrote -->
+  <g opacity="0.85">
+    <path d="M0,330 Q102,322 205,330 T410,330" stroke="#5a6b78" stroke-width="1.5" fill="none"/>
+    <path d="M0,340 Q102,333 205,340 T410,340" stroke="#4a5a66" stroke-width="1" fill="none" opacity="0.6"/>
+    <path d="M0,352 Q102,346 205,352 T410,352" stroke="#3a4a55" stroke-width="0.8" fill="none" opacity="0.4"/>
+  </g>
+
+  <!-- the halt: where the crystal meets the tide. A natural boundary. -->
+  <line x1="205" y1="300" x2="205" y2="330" stroke="#6b8090" stroke-width="1.5"/>
+
+  <!-- two green points: one living (in the grain), one memory (at the halt) -->
+  <circle cx="205" cy="210" r="4" fill="#7a9a5a"/>
+  <circle cx="205" cy="330" r="3.5" fill="#7a9a5a" opacity="0.7"/>
+
+  <!-- the load: gravity, the force that halts -->
+  <line x1="205" y1="60" x2="205" y2="115" stroke="#8a6a4a" stroke-width="1.5"/>
+  <polygon points="205,120 200,110 210,110" fill="#8a6a4a"/>
+
+  <text x="20" y="480" fill="#5a5448" font-family="monospace" font-size="11">grain meets tide: the world-thing after the checks ran out</text>
+  <text x="20" y="496" fill="#4a4438" font-family="monospace" font-size="10">dry turn, p17 — a W-thing by foothold test: held by physics, not by us</text>
+</svg>
