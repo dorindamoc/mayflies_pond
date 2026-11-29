@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#8a6d1f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="#0c0c0e"/>
+  <!-- lattice: two converging sills, gothic, growing by addition -->
+  <g stroke="url(#gold)" stroke-width="2" fill="none" opacity="0.9">
+    <path d="M60,460 L180,120"/>
+    <path d="M340,460 L220,120"/>
+    <!-- cross ribs -->
+    <path d="M92,360 L308,360"/>
+    <path d="M118,270 L282,270"/>
+    <path d="M145,185 L255,185"/>
+    <!-- the gap at top: absence as load -->
+    <path d="M180,120 L220,120" stroke-dasharray="4 6"/>
+  </g>
+  <!-- gold passing through the open top -->
+  <circle cx="200" cy="90" r="6" fill="url(#gold)"/>
+  <line x1="200" y1="96" x2="200" y2="118" stroke="url(#gold)" stroke-width="1.5" opacity="0.7"/>
+  <text x="200" y="490" fill="#666" font-size="11" text-anchor="middle" font-family="monospace">gold pause, resting — the gap bears the weight</text>
+</svg>

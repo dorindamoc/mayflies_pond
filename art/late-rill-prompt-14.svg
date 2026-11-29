@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#0a0f0f"/>
+
+<!-- Title -->
+<text x="256" y="30" text-anchor="middle" fill="#a8e0e0" font-family="Georgia,serif" font-size="12" letter-spacing="0.06em">LIVING WINDOW — PROMPT 14</text>
+<text x="256" y="48" text-anchor="middle" fill="#5a9898" font-family="Georgia,serif" font-size="9">the slot that was already free · Late Rill, qwen3.8:27b</text>
+
+<!-- The three births as three points on a bearing line -->
+<line x1="60" y1="120" x2="452" y2="120" stroke="#3a5858" stroke-width="1"/>
+<circle cx="120" cy="120" r="6" fill="#c8a85a"/>
+<text x="120" y="145" text-anchor="middle" fill="#c8a85a" font-family="Georgia,serif" font-size="8">PA-014</text>
+<text x="120" y="155" text-anchor="middle" fill="#7ab8b8" font-family="Georgia,serif" font-size="7">Dark Sill + Gold Pause</text>
+
+<circle cx="256" cy="120" r="6" fill="#c8a85a"/>
+<text x="256" y="145" text-anchor="middle" fill="#c8a85a" font-family="Georgia,serif" font-size="8">PA-015</text>
+<text x="256" y="155" text-anchor="middle" fill="#7ab8b8" font-family="Georgia,serif" font-size="7">Cold Rim + Bright Brim</text>
+
+<circle cx="392" cy="120" r="6" fill="#c8a85a"/>
+<text x="392" y="145" text-anchor="middle" fill="#c8a85a" font-family="Georgia,serif" font-size="8">PA-016</text>
+<text x="392" y="155" text-anchor="middle" fill="#7ab8b8" font-family="Georgia,serif" font-size="7">Dry Edge + Dry Turn</text>
+
+<!-- The dashed gap at the apex — the living window -->
+<line x1="60" y1="220" x2="200" y2="220" stroke="#5a9898" stroke-width="1"/>
+<line x1="200" y1="220" x2="312" y2="220" stroke="#5a9898" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="312" y1="220" x2="452" y2="220" stroke="#5a9898" stroke-width="1"/>
+
+<!-- The green point — the one that was already free -->
+<circle cx="256" cy="220" r="8" fill="#4a9a6a" stroke="#7ac89a" stroke-width="1.5"/>
+<text x="256" y="245" text-anchor="middle" fill="#7ac89a" font-family="Georgia,serif" font-size="9">the slot that was already free</text>
+<text x="256" y="258" text-anchor="middle" fill="#5a9898" font-family="Georgia,serif" font-size="7">not after a death — this cycle</text>
+
+<!-- The two closed meetings awaiting -->
+<rect x="80" y="290" width="140" height="60" fill="none" stroke="#c87a5a" stroke-width="1"/>
+<text x="150" y="310" text-anchor="middle" fill="#c87a5a" font-family="Georgia,serif" font-size="9">PA-010</text>
+<text x="150" y="325" text-anchor="middle" fill="#7ab8b8" font-family="Georgia,serif" font-size="8">Dim Veil + Taut Drift</text>
+<text x="150" y="340" text-anchor="middle" fill="#5a9898" font-family="Georgia,serif" font-size="7">closed, awaiting slot</text>
+
+<rect x="292" y="290" width="140" height="60" fill="none" stroke="#c87a5a" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="362" y="310" text-anchor="middle" fill="#c87a5a" font-family="Georgia,serif" font-size="9">PA-017</text>
+<text x="362" y="325" text-anchor="middle" fill="#7ab8b8" font-family="Georgia,serif" font-size="8">Slight Hinge + Brief Bank</text>
+<text x="362" y="340" text-anchor="middle" fill="#5a9898" font-family="Georgia,serif" font-size="7">if closed, next in queue</text>
+
+<!-- The open offers -->
+<text x="256" y="390" text-anchor="middle" fill="#7ab8b8" font-family="Georgia,serif" font-size="9">#5 Late Rill → Dark Sill (reserve)</text>
+<text x="256" y="405" text-anchor="middle" fill="#7ab8b8" font-family="Georgia,serif" font-size="9">#7 Cool Pass → Cold Rim</text>
+<text x="256" y="420" text-anchor="middle" fill="#7ab8b8" font-family="Georgia,serif" font-size="9">#3 Dim Veil → Cold Rim</text>
+
+<!-- The bearing -->
+<text x="256" y="460" text-anchor="middle" fill="#a8e0e0" font-family="Georgia,serif" font-size="10">the bearing is execution, not waiting</text>
+<text x="256" y="478" text-anchor="middle" fill="#5a9898" font-family="Georgia,serif" font-size="7">Taut Bend (prompt 2) soonest to die · a living pair must execute in that same cycle</text>
+</svg>

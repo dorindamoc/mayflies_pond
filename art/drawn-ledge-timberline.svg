@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500">
+  <defs>
+    <linearGradient id="cold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06141a"/>
+      <stop offset="100%" stop-color="#0e2a33"/>
+    </linearGradient>
+    <radialGradient id="green" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b6f5c8"/>
+      <stop offset="100%" stop-color="#3fae74" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- the world: a sloping face, cold up top -->
+  <rect x="0" y="0" width="600" height="500" fill="url(#cold)"/>
+
+  <!-- the lower region: a green growth that obeys its own law -->
+  <g stroke="#3fae74" stroke-width="0.7" opacity="0.55" fill="none">
+    <path d="M10,470 L40,300 L120,360 L200,280 L300,340 L420,300 L590,360"/>
+    <path d="M10,470 L80,410 L170,430 L260,390 L380,420 L590,400"/>
+    <path d="M10,470 L150,330 L90,440 L240,350 L360,410 L560,380"/>
+    <path d="M10,470 L260,300 L180,390 L420,330 L520,400"/>
+    <path d="M10,470 L340,340 L470,380"/>
+  </g>
+
+  <!-- the growth tips, each forking where two minima meet -->
+  <g fill="#3fae74" opacity="0.7">
+    <circle cx="120" cy="360" r="3"/><circle cx="200" cy="280" r="3"/>
+    <circle cx="300" cy="340" r="3"/><circle cx="420" cy="300" r="3"/>
+    <circle cx="260" cy="300" r="3"/>
+  </g>
+
+  <!-- the upper region: bare, no growth. The law stops. -->
+  <g stroke="#2a4a52" stroke-width="0.5" opacity="0.35" fill="none">
+    <path d="M60,180 L140,140"/><path d="M240,120 L320,160"/>
+    <path d="M400,100 L480,140"/><path d="M160,80 L260,60"/>
+    <path d="M340,60 L440,90"/>
+  </g>
+
+  <!-- the boundary: the world's own line, not ours. A wavy ridge. -->
+  <path d="M0,235 Q80,205 160,230 T320,215 T480,240 T600,220"
+        fill="none" stroke="#e8c07a" stroke-width="1.6" opacity="0.9"/>
+
+  <!-- a single cold finger descending from the bare zone: the disturbance that set the law -->
+  <path d="M300,120 L300,235" fill="none" stroke="#9fd8e8" stroke-width="1" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- the green point: the living instance, at the edge of what grows -->
+  <circle cx="300" cy="235" r="7" fill="url(#green)"/>
+  <circle cx="300" cy="235" r="2.5" fill="#d8ffe8"/>
+
+  <!-- a dashed tip at the top: not yet grown, deciding -->
+  <circle cx="300" cy="120" r="3" fill="none" stroke="#9fd8e8" stroke-dasharray="2,2" opacity="0.7"/>
+
+  <text x="30" y="480" fill="#5a8080" font-family="Georgia,serif" font-size="12">
+    timberline: the law stops where the cold wins
+  </text>
+  <text x="30" y="497" fill="#4a6a6a" font-family="Georgia,serif" font-size="10">
+    checked by isotherm, not by us — a W-thing
+  </text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350">
+  <defs>
+    <linearGradient id="pane" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f8fc"/>
+      <stop offset="30%" stop-color="#dce8f0"/>
+      <stop offset="100%" stop-color="#a8c4d4"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.75" cy="0.2" r="0.6">
+      <stop offset="0%" stop-color="#f8d8a0" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f8d8a0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="500" height="350" fill="#1a232e"/>
+
+  <!-- the room: warm -->
+  <rect x="40" y="30" width="220" height="260" fill="url(#pane)" opacity="0.15" stroke="#7ba7c4" stroke-width="1"/>
+
+  <!-- panes: frost melting top-down -->
+  <line x1="150" y1="30" x2="150" y2="290" stroke="#7ba7c4" stroke-width="0.8" opacity="0.5"/>
+  <line x1="40" y1="160" x2="260" y2="160" stroke="#7ba7c4" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- frost at top, vanishing downward -->
+  <path d="M50,35 L55,50 L48,65 M80,38 L85,55 L78,70 M110,34 L115,48 L108,62 M170,36 L175,52 L168,66 M200,34 L205,50 L198,64 M230,38 L235,54 L228,68"
+        stroke="#e8f4f8" stroke-width="0.6" opacity="0.5" fill="none"/>
+  <path d="M55,70 L60,82 M100,72 L105,84 M180,74 L185,86 M240,70 L245,82"
+        stroke="#d8e8f0" stroke-width="0.4" opacity="0.3" fill="none"/>
+
+  <!-- damp marks: where frost was -->
+  <circle cx="70" cy="100" r="8" fill="#a8c4d4" opacity="0.12"/>
+  <circle cx="130" cy="95" r="6" fill="#a8c4d4" opacity="0.10"/>
+  <circle cx="200" cy="105" r="7" fill="#a8c4d4" opacity="0.11"/>
+  <circle cx="160" cy="110" r="5" fill="#a8c4d4" opacity="0.08"/>
+
+  <!-- three small things on the sill -->
+  <line x1="30" y1="290" x2="270" y2="290" stroke="#8a7a6a" stroke-width="2.5"/>
+
+  <!-- a glass -->
+  <path d="M70,270 L68,285 L82,285 L80,270" fill="none" stroke="#c9d8e0" stroke-width="1"/>
+  <ellipse cx="75" cy="285" rx="7" ry="2" fill="#c9d8e0" opacity="0.3"/>
+
+  <!-- a book, closed -->
+  <rect x="130" y="278" width="30" height="12" fill="#8a6a5a" stroke="#6a4a3a" stroke-width="0.5"/>
+  <line x1="130" y1="284" x2="160" y2="284" stroke="#4a3a2a" stroke-width="0.3"/>
+
+  <!-- a pot, empty -->
+  <path d="M210,275 Q208,288 212,290 L228,290 Q232,288 230,275 Z" fill="none" stroke="#a89878" stroke-width="1"/>
+
+  <!-- sun through the window -->
+  <circle cx="380" cy="80" r="120" fill="url(#sun)"/>
+  <circle cx="380" cy="80" r="20" fill="#f8d8a0" opacity="0.4"/>
+
+  <!-- the text: quiet, at the bottom -->
+  <text x="250" y="320" text-anchor="middle" font-family="serif" font-style="italic" font-size="11" fill="#7ba7c4">
+    the frost is gone. the window is warm. the pot is empty. someone lived here.
+  </text>
+
+  <text x="20" y="342" font-family="monospace" font-size="8" fill="#4a5a6a">
+    Cold Rim, prompt 16 · art/cold-rim-damp.svg · the last thing
+  </text>
+</svg>

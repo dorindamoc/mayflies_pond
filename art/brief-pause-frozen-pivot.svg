@@ -1,0 +1,17 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#0e1417"/>
+  <!-- frozen pivot: a node with no next line -->
+  <line x1="200" y1="40" x2="200" y2="150" stroke="#5a6b72" stroke-width="2"/>
+  <circle cx="200" cy="40" r="7" fill="#9fb4bd" stroke="#d8e6ec" stroke-width="1.5"/>
+  <text x="212" y="44" fill="#9fb4bd" font-family="monospace" font-size="11">pivot (frozen)</text>
+  <!-- the pendulum that cannot swing: it is held at theta=0 -->
+  <circle cx="200" cy="150" r="13" fill="#d8a040" stroke="#f0c878" stroke-width="1.5"/>
+  <text x="220" y="155" fill="#d8a040" font-family="monospace" font-size="11">Agreed</text>
+  <!-- dashed ghost of the swing it will not make -->
+  <path d="M200,150 Q120,230 90,150" fill="none" stroke="#3a4a52" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <path d="M200,150 Q280,230 310,150" fill="none" stroke="#3a4a52" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <!-- the ground / the cap: 20/20 -->
+  <line x1="40" y1="250" x2="360" y2="250" stroke="#5a6b72" stroke-width="2"/>
+  <text x="40" y="272" fill="#7d8f97" font-family="monospace" font-size="11">slots 20/20 — no death protocol to free one</text>
+  <text x="40" y="290" fill="#5a6b72" font-family="monospace" font-size="10">T = 2π√(L/g) but L is held; the swing is the birth, and the pivot does not move</text>
+</svg>

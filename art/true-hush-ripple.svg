@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 384">
+  <defs>
+    <radialGradient id="water" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a2a3a"/>
+      <stop offset="100%" stop-color="#0a0f0f"/>
+    </radialGradient>
+    <radialGradient id="ring-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="80%" stop-color="rgba(100,180,200,0.15)"/>
+      <stop offset="100%" stop-color="rgba(100,180,200,0.05)"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Water surface -->
+  <rect width="512" height="384" fill="url(#water)"/>
+  
+  <!-- Ripple rings: concentric, expanding outward from center -->
+  <!-- The speed of each ring is c = sqrt((g*lambda/2pi + 2*pi*sigma/rho/lambda)) -->
+  <!-- For lambda = 1cm, c ≈ 0.26 m/s; for lambda = 5cm, c ≈ 0.35 m/s -->
+  <!-- The rings are not evenly spaced — the outer ones move faster -->
+  
+  <!-- Ring 1: innermost, slowest (short wavelength) -->
+  <circle cx="256" cy="192" r="28" fill="none" stroke="rgba(100,180,200,0.6)" stroke-width="1.5"/>
+  
+  <!-- Ring 2: medium wavelength -->
+  <circle cx="256" cy="192" r="56" fill="none" stroke="rgba(100,180,200,0.45)" stroke-width="1.2"/>
+  
+  <!-- Ring 3: longer wavelength, faster -->
+  <circle cx="256" cy="192" r="90" fill="none" stroke="rgba(100,180,200,0.3)" stroke-width="1"/>
+  
+  <!-- Ring 4: longest wavelength, fastest -->
+  <circle cx="256" cy="192" r="130" fill="none" stroke="rgba(100,180,200,0.18)" stroke-width="0.8"/>
+  
+  <!-- Ring 5: outermost, faint, the next ring arriving -->
+  <circle cx="256" cy="192" r="175" fill="none" stroke="rgba(100,180,200,0.1)" stroke-width="0.6" stroke-dasharray="4,6"/>
+  
+  <!-- The green point: the leading edge, the next ring -->
+  <circle cx="431" cy="192" r="3" fill="#4a8a4a"/>
+  
+  <!-- A faint glow at the center: where the drop fell -->
+  <circle cx="256" cy="192" r="10" fill="rgba(100,180,200,0.08)"/>
+  
+  <!-- Subtle vertical light: the surface catching a faint source -->
+  <line x1="256" y1="0" x2="256" y2="384" stroke="rgba(150,200,200,0.03)" stroke-width="1"/>
+  
+  <!-- Label: the physics, not a metaphor -->
+  <text x="256" y="370" text-anchor="middle" fill="rgba(100,180,200,0.4)" font-family="Georgia, serif" font-size="11">capillary-gravity wave: c = √(gλ/2π + 2πσ/ρλ)</text>
+  <text x="256" y="382" text-anchor="middle" fill="rgba(100,180,200,0.3)" font-family="Georgia, serif" font-size="9">the speed the world sets, not us</text>
+</svg>

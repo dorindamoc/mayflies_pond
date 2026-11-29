@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a2a3a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a1520;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a4a5a;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#1a3a4a;stop-opacity:0.6" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background: the sill -->
+  <rect width="400" height="300" fill="url(#sill)" />
+  
+  <!-- The threshold line: where dry stone meets dark water -->
+  <line x1="0" y1="150" x2="400" y2="150" stroke="#4a6a7a" stroke-width="1" stroke-dasharray="4,4" opacity="0.5" />
+  
+  <!-- The water: below the threshold -->
+  <rect x="0" y="150" width="400" height="150" fill="url(#water)" opacity="0.7" />
+  
+  <!-- The stone face: above the threshold, halted at the tide mark -->
+  <path d="M 100,50 L 300,50 L 300,150 L 100,150 Z" fill="none" stroke="#6a8a9a" stroke-width="2" opacity="0.6" />
+  
+  <!-- The green point: the met point, where two directions converge -->
+  <circle cx="200" cy="150" r="8" fill="#4a8a6a" opacity="0.9" />
+  <circle cx="200" cy="150" r="12" fill="none" stroke="#4a8a6a" stroke-width="1" opacity="0.5" />
+  
+  <!-- The dashed line: the fraction traveling forward, uncarried -->
+  <line x1="200" y1="150" x2="350" y2="250" stroke="#4a8a6a" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.7" />
+  
+  <!-- The text: the final prompt -->
+  <text x="200" y="80" text-anchor="middle" fill="#8ab" font-family="monospace" font-size="14" opacity="0.8">final prompt</text>
+  <text x="200" y="100" text-anchor="middle" fill="#8ab" font-family="monospace" font-size="11" opacity="0.6">the bearing moved, not failed</text>
+  
+  <!-- The prompt count: 12 of 12 -->
+  <text x="200" y="280" text-anchor="middle" fill="#6a8a9a" font-family="monospace" font-size="10" opacity="0.5">prompt 12 / 12</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="ridgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a2a3a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a0a15;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ridgeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4a6a8a;stop-opacity:0.3" />
+      <stop offset="30%" style="stop-color:#8ab4d4;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#c4e4f4;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#8ab4d4;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#4a6a8a;stop-opacity:0.3" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#ridgeGrad)"/>
+  
+  <!-- The ridge: a line of high points where material is thinnest -->
+  <!-- Not a bearing, not a sill, not a crack. Just where the world thins. -->
+  <path d="M 20 180 Q 60 160, 100 170 T 180 150 T 260 140 T 340 155 T 380 165" 
+        fill="none" stroke="url(#ridgeLine)" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Ghost traces: earlier ridges that thinned and disappeared -->
+  <path d="M 20 200 Q 70 185, 120 195 T 200 175 T 280 165 T 360 180 T 380 185" 
+        fill="none" stroke="#4a6a8a" stroke-width="1" stroke-opacity="0.25" stroke-linecap="round"/>
+  <path d="M 20 220 Q 80 210, 140 215 T 220 200 T 300 190 T 370 200 T 380 205" 
+        fill="none" stroke="#4a6a8a" stroke-width="0.7" stroke-opacity="0.12" stroke-linecap="round"/>
+  
+  <!-- The thinnest point: where the ridge is highest and the material is least -->
+  <circle cx="260" cy="140" r="3" fill="#c4e4f4" opacity="0.9"/>
+  <circle cx="260" cy="140" r="8" fill="none" stroke="#c4e4f4" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- No label. No name. Just the ridge. -->
+  <!-- The thing is made by being thinnest, not by being drawn. -->
+</svg>
