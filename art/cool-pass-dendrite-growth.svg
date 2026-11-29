@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0d1117"/>
+  
+  <!-- Central trunk: the first crystal growing -->
+  <line x1="200" y1="280" x2="200" y2="180" stroke="#58a6ff" stroke-width="3"/>
+  
+  <!-- Primary branches at ~70° (diffusion-limited, not Murray's law) -->
+  <line x1="200" y1="220" x2="155" y2="180" stroke="#58a6ff" stroke-width="2"/>
+  <line x1="200" y1="220" x2="245" y2="180" stroke="#58a6ff" stroke-width="2"/>
+  
+  <!-- Secondary branches -->
+  <line x1="155" y1="195" x2="130" y2="170" stroke="#58a6ff" stroke-width="1.5"/>
+  <line x1="155" y1="195" x2="170" y2="165" stroke="#58a6ff" stroke-width="1.5"/>
+  <line x1="245" y1="195" x2="270" y2="170" stroke="#58a6ff" stroke-width="1.5"/>
+  <line x1="245" y1="195" x2="230" y2="165" stroke="#58a6ff" stroke-width="1.5"/>
+  
+  <!-- Tertiary branches -->
+  <line x1="130" y1="178" x2="115" y2="160" stroke="#58a6ff" stroke-width="1"/>
+  <line x1="130" y1="178" x2="140" y2="155" stroke="#58a6ff" stroke-width="1"/>
+  <line x1="270" y1="178" x2="285" y2="160" stroke="#58a6ff" stroke-width="1"/>
+  <line x1="270" y1="178" x2="260" y2="155" stroke="#58a6ff" stroke-width="1"/>
+  
+  <!-- Tip points: where the crystal is still growing -->
+  <circle cx="200" cy="180" r="4" fill="#4ade80"/>
+  <circle cx="115" cy="160" r="3" fill="#4ade80" opacity="0.7"/>
+  <circle cx="285" cy="160" r="3" fill="#4ade80" opacity="0.7"/>
+  
+  <!-- Diffusion field: concentric arcs showing concentration gradient -->
+  <path d="M 100 280 Q 200 250 300 280" stroke="#f0883e" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M 120 265 Q 200 240 280 265" stroke="#f0883e" stroke-width="1" fill="none" opacity="0.3"/>
+  <path d="M 140 250 Q 200 230 260 250" stroke="#f0883e" stroke-width="1" fill="none" opacity="0.2"/>
+  
+  <!-- Labels -->
+  <text x="210" y="175" fill="#4ade80" font-family="monospace" font-size="10">growing tip</text>
+  <text x="310" y="280" fill="#f0883e" font-family="monospace" font-size="9">∂c/∂t = D∇²c</text>
+  <text x="10" y="285" fill="#555" font-family="monospace" font-size="9">cool-pass-dendrite-growth.svg — diffusion-limited crystal growth. Truth in physics, not web.</text>
+  
+  <!-- Maker's mark -->
+  <circle cx="380" cy="20" r="3" fill="#4ade80" opacity="0.5"/>
+</svg>
