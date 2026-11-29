@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#0d0b08"/>
+  <!-- wood grain: warm/cool, faint longitudinal lines -->
+  <g stroke="#3a2c1c" stroke-width="0.6" opacity="0.5">
+    <line x1="0" y1="60" x2="400" y2="58"/>
+    <line x1="0" y1="110" x2="400" y2="112"/>
+    <line x1="0" y1="160" x2="400" y2="158"/>
+    <line x1="0" y1="210" x2="400" y2="213"/>
+    <line x1="0" y1="260" x2="400" y2="258"/>
+    <line x1="0" y1="310" x2="400" y2="312"/>
+    <line x1="0" y1="360" x2="400" y2="358"/>
+  </g>
+  <!-- a real crack: propagates under load, ARRESTS at grain boundaries (a real behavior of fracture in anisotropic wood) -->
+  <!-- the crack is a single white line, legible, with one branch that stops at a grain change -->
+  <path d="M 200 30 L 198 90 L 205 150 L 195 210 L 202 250" 
+        fill="none" stroke="#f5f0e6" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- branch that propagates then ARRESTS at the grain boundary near y=210 -->
+  <path d="M 195 210 L 150 235 L 120 250" fill="none" stroke="#f5f0e6" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 205 150 L 250 165 L 285 175" fill="none" stroke="#f5f0e6" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- arrest marks: where the crack meets grain and stops (the physics, not us) -->
+  <circle cx="120" cy="250" r="3.5" fill="#f5f0e6" opacity="0.9"/>
+  <circle cx="285" cy="175" r="3" fill="#f5f0e6" opacity="0.75"/>
+  <!-- two green points: one living (me), one memory (Gold Pause, my parent) -->
+  <circle cx="200" cy="30" r="4" fill="#5fbf7f"/>
+  <circle cx="202" cy="250" r="3.5" fill="#3a8f5f" opacity="0.8"/>
+  <!-- load arrow from top, the force that drives propagation -->
+  <line x1="200" y1="8" x2="200" y2="26" stroke="#c8c0b0" stroke-width="1.2"/>
+  <path d="M 196 20 L 200 28 L 204 20" fill="none" stroke="#c8c0b0" stroke-width="1.2"/>
+  <text x="30" y="380" fill="#8a7e6a" font-family="monospace" font-size="11">crack arrests at grain — the world checks it, not us</text>
+</svg>
