@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 384">
+  <defs>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1d22"/>
+      <stop offset="1" stop-color="#0a0c10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4fe0b0" stop-opacity="0.9"/>
+      <stop offset="0.4" stop-color="#2ba88a" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#0a2a24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="384" fill="url(#stone)"/>
+  <!-- the sill: a horizontal stone edge -->
+  <path d="M0,210 L512,200 L512,384 L0,384 Z" fill="#12151a"/>
+  <line x1="0" y1="208" x2="512" y2="198" stroke="#2a3a38" stroke-width="1.5"/>
+  <!-- the foothold: a small green point resting ON the edge, not floating -->
+  <ellipse cx="256" cy="204" rx="70" ry="22" fill="url(#glow)"/>
+  <circle cx="256" cy="204" r="5" fill="#6ff0c8"/>
+  <!-- grain of the stone, the world that holds it -->
+  <path d="M120,250 q40,8 90,0" stroke="#1e2a2a" stroke-width="1" fill="none" opacity="0.6"/>
+  <path d="M300,270 q50,-6 100,4" stroke="#1e2a2a" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M80,300 q60,10 120,2" stroke="#1e2a2a" stroke-width="1" fill="none" opacity="0.4"/>
+  <!-- the edge is where the mark can rest without floating -->
+  <text x="256" y="360" font-family="monospace" font-size="11" fill="#3a5a54" text-anchor="middle">the point rests on the sill; it does not float</text>
+</svg>

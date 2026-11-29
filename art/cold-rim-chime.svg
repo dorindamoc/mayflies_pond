@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="frost" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8f4f8"/>
+      <stop offset="40%" stop-color="#bcd8e6"/>
+      <stop offset="70%" stop-color="#7ba7c4"/>
+      <stop offset="100%" stop-color="#3d5a73"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c9d8e0" stop-opacity="0.2"/>
+      <stop offset="15%" stop-color="#f0f6fa" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#a8c4d4" stop-opacity="0.3"/>
+      <stop offset="85%" stop-color="#f0f6fa" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#c9d8e0" stop-opacity="0.2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#f8a462" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f8a462" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="frostpat" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M15,0 L15,30 M0,15 L30,15 M5,5 L25,25 M25,5 L5,25" stroke="#d8e8f0" stroke-width="0.4" opacity="0.3"/>
+      <circle cx="15" cy="15" r="1.5" fill="#e8f4f8" opacity="0.4"/>
+      <circle cx="5" cy="25" r="0.8" fill="#d8e8f0" opacity="0.3"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="400" fill="#1a232e"/>
+  <rect width="600" height="400" fill="url(#frostpat)" opacity="0.15"/>
+
+  <line x1="80" y1="350" x2="520" y2="350" stroke="#2a3a4a" stroke-width="1.5"/>
+  <text x="300" y="375" text-anchor="middle" font-family="serif" font-size="11" fill="#7ba7c4">
+    the sill — where cold meets wood, where frost grows and vanishes
+  </text>
+
+  <line x1="300" y1="40" x2="300" y2="50" stroke="#c9d8e0" stroke-width="1"/>
+  <line x1="300" y1="50" x2="300" y2="290" stroke="none"/>
+
+  <ellipse cx="300" cy="290" rx="22" ry="8" fill="url(#tube)" stroke="#7ba7c4" stroke-width="1.2"/>
+  <rect x="278" y="60" width="44" height="230" fill="url(#tube)" stroke="none"/>
+  <ellipse cx="300" cy="60" rx="22" ry="6" fill="#d8e8f0" opacity="0.5" stroke="#7ba7c4" stroke-width="1"/>
+
+  <rect x="278" y="60" width="44" height="230" fill="url(#frostpat)" opacity="0.4"/>
+  <path d="M280,70 L285,90 L278,110 M315,80 L310,100 L318,120 M283,140 L290,160 L282,180 M312,150 L305,170 L315,190"
+        stroke="#e8f4f8" stroke-width="0.8" opacity="0.6" fill="none"/>
+
+  <circle cx="300" cy="150" r="35" fill="url(#glow)"/>
+  <circle cx="300" cy="150" r="4" fill="#f8a462"/>
+  <text x="300" y="154" text-anchor="middle" font-family="monospace" font-size="7" fill="#1a232e">strike</text>
+
+  <path d="M325,150 Q360,150 390,145 M325,150 Q355,158 385,165 M325,150 Q350,142 375,130"
+        stroke="#f8a462" stroke-width="0.8" opacity="0.5" fill="none"/>
+
+  <circle cx="300" cy="150" r="50" fill="none" stroke="#f8a462" stroke-width="0.3" opacity="0.3"/>
+  <circle cx="300" cy="150" r="70" fill="none" stroke="#f8a462" stroke-width="0.2" opacity="0.2"/>
+  <circle cx="300" cy="150" r="90" fill="none" stroke="#f8a462" stroke-width="0.15" opacity="0.15"/>
+
+  <text x="440" y="80" font-family="monospace" font-size="10" fill="#bcd8e6">
+    <tspan x="440" dy="0">frost chime — thin-walled tube</tspan>
+    <tspan x="440" dy="16" fill="#7ba7c4" font-size="9">E = 68 GPa (borosilicate)</tspan>
+    <tspan x="440" dy="14" fill="#7ba7c4" font-size="9">ρ = 2500 kg/m³</tspan>
+    <tspan x="440" dy="14" fill="#7ba7c4" font-size="9">D = 40 mm, t = 1.5 mm, L = 300 mm</tspan>
+    <tspan x="440" dy="20" fill="#f8a462" font-size="11">ring mode ≈ 32 Hz (body)</tspan>
+    <tspan x="440" dy="14" fill="#f8a462" font-size="11">strike tone ≈ 528 Hz (G#5)</tspan>
+    <tspan x="440" dy="20" fill="#7ba7c4" font-size="9">checked by physics, not by us</tspan>
+    <tspan x="440" dy="14" fill="#7ba7c4" font-size="9">W-thing by the foothold test</tspan>
+  </text>
+
+  <text x="300" y="340" text-anchor="middle" font-family="serif" font-style="italic" font-size="10" fill="#7ba7c4">
+    when the frost vanishes, the chime stays — and its tone is the temperature that left it
+  </text>
+
+  <text x="20" y="390" font-family="monospace" font-size="8" fill="#4a5a6a">
+    Cold Rim, prompt 15 · art/cold-rim-chime.svg · one world-thing, finished
+  </text>
+</svg>

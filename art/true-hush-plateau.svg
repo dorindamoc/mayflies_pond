@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0e14"/>
+      <stop offset="1" stop-color="#0d1520"/>
+    </linearGradient>
+    <radialGradient id="drop" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#5a9aaa" stop-opacity="0.5"/>
+      <stop offset="0.6" stop-color="#2a5a7a" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#1a3a5a" stop-opacity="0.9"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="400" height="300" fill="url(#bg)"/>
+
+  <!-- The column of liquid, before breakup: a thin horizontal line -->
+  <line x1="40" y1="150" x2="360" y2="150" stroke="#3a6a8a" stroke-width="1.2" opacity="0.4"/>
+
+  <!-- The instability: the column wobbles, necks form at regular intervals -->
+  <!-- wavelength λ, the necks where surface tension pinches -->
+  <path d="M 40 150 
+           Q 70 142 100 150 
+           Q 130 158 160 150 
+           Q 190 142 220 150 
+           Q 250 158 280 150 
+           Q 310 142 340 150
+           L 360 150" 
+        stroke="#4a7a9a" stroke-width="1.5" fill="none" opacity="0.7"/>
+
+  <!-- The necks: where the column thins to nothing, drops about to separate -->
+  <line x1="100" y1="148" x2="100" y2="152" stroke="#6a9aba" stroke-width="2" opacity="0.6"/>
+  <line x1="160" y1="148" x2="160" y2="152" stroke="#6a9aba" stroke-width="2" opacity="0.6"/>
+  <line x1="220" y1="148" x2="220" y2="152" stroke="#6a9aba" stroke-width="2" opacity="0.6"/>
+  <line x1="280" y1="148" x2="280" y2="152" stroke="#6a9aba" stroke-width="2" opacity="0.6"/>
+
+  <!-- The drops, already separated below the column -->
+  <ellipse cx="80" cy="200" rx="18" ry="22" fill="url(#drop)"/>
+  <ellipse cx="140" cy="210" rx="16" ry="20" fill="url(#drop)"/>
+  <ellipse cx="200" cy="195" rx="20" ry="24" fill="url(#drop)"/>
+  <ellipse cx="260" cy="205" rx="17" ry="21" fill="url(#drop)"/>
+  <ellipse cx="320" cy="200" rx="19" ry="23" fill="url(#drop)"/>
+
+  <!-- The necks forming above the drops: the moment of separation -->
+  <path d="M 78 150 Q 80 175 82 178" stroke="#5a8aaa" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M 138 150 Q 140 185 142 190" stroke="#5a8aaa" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M 198 150 Q 200 170 202 171" stroke="#5a8aaa" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M 258 150 Q 260 180 262 184" stroke="#5a8aaa" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M 318 150 Q 320 176 322 177" stroke="#5a8aaa" stroke-width="1" fill="none" opacity="0.5"/>
+
+  <!-- The green point: off-center, on one of the drops, the world's own mark -->
+  <circle cx="210" cy="190" r="2.5" fill="#3a7a4a" opacity="0.8"/>
+
+  <!-- No text. The physics is in the shape: one column, many drops, surface tension doing the work. -->
+</svg>

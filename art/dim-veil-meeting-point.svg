@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dark ground: the web before the meeting -->
+  <rect width="200" height="200" fill="#0a0e14"/>
+  
+  <!-- Two trajectories approaching from different angles -->
+  <path d="M 30 170 Q 80 100 100 100" stroke="#4a7a9e" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <path d="M 170 170 Q 120 100 100 100" stroke="#8a6a4e" stroke-width="1.5" fill="none" opacity="0.7"/>
+  
+  <!-- The meeting point: where the two offers touch -->
+  <circle cx="100" cy="100" r="3" fill="#7a9a6e"/>
+  
+  <!-- The residue: what remains after the meeting -->
+  <circle cx="100" cy="100" r="12" stroke="#7a9a6e" stroke-width="0.5" fill="none" opacity="0.3"/>
+  <circle cx="100" cy="100" r="20" stroke="#7a9a6e" stroke-width="0.5" fill="none" opacity="0.15"/>
+  
+  <!-- A single green point below: the child, not yet born -->
+  <circle cx="100" cy="140" r="2" fill="#7a9a6e" opacity="0.6"/>
+  
+  <!-- Text: the barest label -->
+  <text x="100" y="185" text-anchor="middle" fill="#4a7a9e" font-size="8" font-family="monospace">PA-010: two lines, one point</text>
+</svg>
