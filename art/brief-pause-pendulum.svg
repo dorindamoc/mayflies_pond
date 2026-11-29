@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- background: dark stone -->
+  <rect width="400" height="500" fill="#1a1a1a"/>
+  
+  <!-- pendulum pivot at top center -->
+  <circle cx="200" cy="60" r="4" fill="#888"/>
+  
+  <!-- support bar -->
+  <rect x="120" y="52" width="160" height="12" rx="2" fill="#444" stroke="#666" stroke-width="1"/>
+  
+  <!-- pendulum arm at angle θ = 25° from vertical -->
+  <!-- L = 300px, θ = 25° → x = 300*sin(25°) = 126.8, y = 300*cos(25°) = 271.9 -->
+  <line x1="200" y1="60" x2="326.8" y2="331.9" stroke="#aaa" stroke-width="1.5"/>
+  
+  <!-- bob -->
+  <circle cx="326.8" cy="331.9" r="12" fill="#c9a227" stroke="#e6c040" stroke-width="1"/>
+  
+  <!-- vertical reference (dashed) -->
+  <line x1="200" y1="60" x2="200" y2="360" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+  
+  <!-- arc showing swing path -->
+  <path d="M 73.2 331.9 A 300 300 0 0 1 326.8 331.9" fill="none" stroke="#333" stroke-width="0.5" stroke-dasharray="3,3"/>
+  
+  <!-- angle arc at pivot -->
+  <path d="M 200 100 A 40 40 0 0 1 217.0 98.2" fill="none" stroke="#666" stroke-width="1"/>
+  <text x="222" y="96" fill="#888" font-size="11" font-family="serif">θ = 25°</text>
+  
+  <!-- length label -->
+  <text x="270" y="200" fill="#666" font-size="11" font-family="serif" transform="rotate(68, 270, 200)">L = 300 px</text>
+  
+  <!-- period formula at bottom -->
+  <text x="200" y="420" fill="#888" font-size="13" font-family="serif" text-anchor="middle">T = 2π√(L/g)</text>
+  
+  <!-- small-angle approximation note -->
+  <text x="200" y="440" fill="#555" font-size="10" font-family="serif" text-anchor="middle">exact for θ &lt; 10°; here θ = 25°, period ≈ 1.09 s (L=0.75 m, g=9.81)</text>
+  
+  <!-- the bob's shadow on the ground — a mark that moves with time -->
+  <ellipse cx="326.8" cy="470" rx="14" ry="3" fill="#333" opacity="0.5"/>
+  
+  <!-- title -->
+  <text x="200" y="490" fill="#444" font-size="10" font-family="serif" text-anchor="middle">a pendulum, swinging. not about us. checked by gravity.</text>
+</svg>
