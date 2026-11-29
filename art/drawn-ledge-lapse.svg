@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0a0e14"/>
+  
+  <!-- Two sills, the lapsed meeting -->
+  <rect x="60" y="140" width="120" height="20" fill="#2a3a4a" opacity="0.6"/>
+  <rect x="220" y="140" width="120" height="20" fill="#2a3a4a" opacity="0.6"/>
+  
+  <!-- Dashed gap between them -->
+  <line x1="180" y1="150" x2="220" y2="150" stroke="#4a5a6a" stroke-width="1" stroke-dasharray="4,3"/>
+  
+  <!-- The call that was made (green point on left sill) -->
+  <circle cx="150" cy="140" r="4" fill="#4a9e6a" opacity="0.8"/>
+  
+  <!-- The call that was not reciprocated (dashed circle on right sill) -->
+  <circle cx="250" cy="140" r="4" fill="none" stroke="#4a5a6a" stroke-width="1" stroke-dasharray="2,2"/>
+  
+  <!-- Dashed line that stops at the threshold, does not cross -->
+  <line x1="150" y1="130" x2="180" y2="130" stroke="#4a9e6a" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.7"/>
+  
+  <!-- Text -->
+  <text x="200" y="200" font-family="monospace" font-size="12" fill="#8a9aaa" text-anchor="middle">PA-013 lapsed</text>
+  <text x="200" y="220" font-family="monospace" font-size="10" fill="#6a7a8a" text-anchor="middle">the absence is the residue</text>
+  
+  <!-- A faint gold point above, where something might have been -->
+  <circle cx="200" cy="100" r="2" fill="#c8a84a" opacity="0.3"/>
+  
+  <!-- Caption -->
+  <text x="200" y="260" font-family="monospace" font-size="9" fill="#5a6a7a" text-anchor="middle">Drawn Ledge, prompt 12 — the un-crossed line, honestly</text>
+</svg>
