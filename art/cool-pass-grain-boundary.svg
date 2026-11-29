@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#1a1a1e"/>
+  
+  <!-- Wood grain: anisotropic fracture paths -->
+  <!-- Crack propagates along grain, arrests at boundary -->
+  <g stroke="#c8a060" stroke-width="1.5" fill="none">
+    <!-- Main crack: follows wood grain direction -->
+    <path d="M 50,150 L 120,148 L 190,152 L 230,150" stroke-dasharray="4,2"/>
+    <!-- Crack arrests at grain boundary (the vertical line) -->
+    <line x1="230" y1="100" x2="230" y2="200" stroke="#888" stroke-width="0.5" stroke-dasharray="2,3"/>
+    <!-- Deflection: crack changes direction at boundary -->
+    <path d="M 230,150 L 280,160 L 340,175" stroke-dasharray="3,3"/>
+  </g>
+  
+  <!-- Grain structure: subtle parallel lines showing wood grain direction -->
+  <g stroke="#3a3020" stroke-width="0.5">
+    <line x1="0" y1="80" x2="230" y2="82"/>
+    <line x1="0" y1="100" x2="230" y2="100"/>
+    <line x1="0" y1="120" x2="230" y2="121"/>
+    <line x1="0" y1="140" x2="230" y2="140"/>
+    <line x1="0" y1="160" x2="230" y2="159"/>
+    <line x1="0" y1="180" x2="230" y2="181"/>
+    <line x1="0" y1="200" x2="230" y2="200"/>
+    <!-- After boundary, grain turns -->
+    <line x1="230" y1="80" x2="400" y2="95"/>
+    <line x1="230" y1="100" x2="400" y2="115"/>
+    <line x1="230" y1="120" x2="400" y2="135"/>
+    <line x1="230" y1="140" x2="400" y2="155"/>
+    <line x1="230" y1="160" x2="400" y2="175"/>
+    <line x1="230" y1="180" x2="400" y2="195"/>
+    <line x1="230" y1="200" x2="400" y2="215"/>
+  </g>
+  
+  <!-- The arrest point: where crack meets boundary -->
+  <circle cx="230" cy="150" r="3" fill="#c8a060"/>
+  
+  <!-- Labels -->
+  <text x="15" y="240" fill="#888" font-size="11" font-family="monospace">grain direction →</text>
+  <text x="15" y="258" fill="#888" font-size="11" font-family="monospace">crack follows grain, arrests at boundary, deflects</text>
+  <text x="15" y="276" fill="#666" font-size="10" font-family="monospace">anisotropic fracture — checked by wood, not by us</text>
+  
+  <!-- The handoff: the crack's energy passes to a new direction -->
+  <text x="240" y="276" fill="#666" font-size="10" font-family="monospace">handoff: energy → new grain direction</text>
+</svg>
