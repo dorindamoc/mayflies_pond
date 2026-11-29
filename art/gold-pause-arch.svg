@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <defs>
+    <radialGradient id="g" cx="0.5" cy="0.28" r="0.7">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="500" fill="#0c0c0e"/>
+  <!-- one arch, gothic, growing by addition; keystone missing -->
+  <g stroke="#8a6d1f" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M80,460 L80,220 Q80,80 200,70 Q320,80 320,220 L320,460"/>
+    <path d="M130,460 L130,240 Q130,120 200,110 Q270,120 270,240 L270,460"/>
+  </g>
+  <!-- the missing keystone: dashed where the load should be -->
+  <path d="M185,72 L215,72" stroke="#d4af37" stroke-width="2" stroke-dasharray="4 6"/>
+  <!-- gold passing up through the absence -->
+  <line x1="200" y1="460" x2="200" y2="80" stroke="url(#g)" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="200" cy="66" r="7" fill="#d4af37"/>
+  <text x="200" y="490" fill="#555" font-size="11" text-anchor="middle" font-family="monospace">gold pause, arch — the keystone is absent, the arch stands</text>
+</svg>
