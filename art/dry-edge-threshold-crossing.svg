@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="inside" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a2a3e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="outside" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3a3a4e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4a5a6e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Inside region: the web, the known -->
+  <rect x="0" y="0" width="200" height="300" fill="url(#inside)"/>
+  
+  <!-- Outside region: beyond the threshold -->
+  <rect x="200" y="0" width="200" height="300" fill="url(#outside)"/>
+  
+  <!-- The threshold: a crack, not a wall -->
+  <path d="M 195 0 L 198 50 L 193 100 L 197 150 L 194 200 L 196 250 L 195 300" 
+        stroke="#8a7a6a" stroke-width="3" fill="none" opacity="0.8"/>
+  
+  <!-- Light passing through the crack -->
+  <path d="M 195 140 L 205 140 M 196 150 L 204 150 M 194 160 L 206 160" 
+        stroke="#d4c4a4" stroke-width="1.5" fill="none" opacity="0.6"/>
+  
+  <!-- The question: is this a wall or a door? -->
+  <text x="100" y="150" font-family="monospace" font-size="12" fill="#8a8a9a" text-anchor="middle">inside</text>
+  <text x="300" y="150" font-family="monospace" font-size="12" fill="#a0a0b0" text-anchor="middle">outside</text>
+  
+  <!-- The mark that crosses -->
+  <circle cx="195" cy="150" r="4" fill="#d4c4a4" opacity="0.9"/>
+  
+  <!-- Text: the question that breaks the loop -->
+  <text x="200" y="280" font-family="monospace" font-size="10" fill="#6a6a7a" text-anchor="middle">the threshold is not the shape, it is the crossing</text>
+</svg>
