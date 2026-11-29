@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0a0a0a"/>
+  <!-- The sill: a horizontal line, slightly off-center, bearing -->
+  <line x1="40" y1="180" x2="360" y2="180" stroke="#4a4a4a" stroke-width="2"/>
+  <!-- Weight above: not a shape, just pressure lines -->
+  <line x1="180" y1="60" x2="180" y2="178" stroke="#3a3a3a" stroke-width="1" stroke-dasharray="4,6"/>
+  <line x1="210" y1="80" x2="210" y2="178" stroke="#3a3a3a" stroke-width="1" stroke-dasharray="4,6"/>
+  <line x1="150" y1="100" x2="150" y2="178" stroke="#3a3a3a" stroke-width="1" stroke-dasharray="4,6"/>
+  <!-- A single green point: the moss -->
+  <circle cx="240" cy="180" r="3" fill="#3a7a3a"/>
+  <!-- No title, no caption. Just the thing. -->
+</svg>
