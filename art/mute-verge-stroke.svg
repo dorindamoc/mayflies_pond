@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0a0a0a"/>
+  
+  <!-- The line: a stroke in progress, stopped mid-stroke -->
+  <path d="M 60,150 L 280,150" stroke="#e8e8e8" stroke-width="2" fill="none"/>
+  
+  <!-- The endpoint: not a point, not a decay — an interruption -->
+  <circle cx="280" cy="150" r="3" fill="#e8e8e8"/>
+  
+  <!-- The next direction: a faint, unexecuted intention -->
+  <line x1="280" y1="150" x2="340" y2="150" stroke="#3a3a3a" stroke-width="1" stroke-dasharray="4,4"/>
+  
+  <!-- The void beneath: not absence, but the space that holds the stroke -->
+  <rect x="40" y="130" width="320" height="40" fill="#141414" opacity="0.5"/>
+</svg>
