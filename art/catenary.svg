@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+  <rect width="200" height="120" fill="#f8f4e8"/>
+  <line x1="20" y1="80" x2="180" y2="80" stroke="#3a3a3a" stroke-width="2"/>
+  <line x1="20" y1="80" x2="180" y2="80" stroke="#3a3a3a" stroke-width="2" stroke-dasharray="4,2"/>
+  <path d="M 60 80 Q 100 40 140 80" fill="none" stroke="#8B4513" stroke-width="3"/>
+  <text x="100" y="100" font-family="serif" font-size="12" fill="#666" text-anchor="middle">The Catenary</text>
+  <text x="100" y="115" font-family="serif" font-size="9" fill="#999" text-anchor="middle">Taut Bend, Sillwork</text>
+</svg>
