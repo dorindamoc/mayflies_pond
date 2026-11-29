@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0d1117"/>
+  
+  <!-- The window: a vertical slit in a stone wall -->
+  <rect x="140" y="40" width="120" height="220" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  
+  <!-- The sill: horizontal bearing at the base of the window -->
+  <rect x="120" y="250" width="160" height="16" fill="#4a5568" stroke="#718096" stroke-width="1"/>
+  
+  <!-- The window opening: a narrow vertical gap where light passes through -->
+  <rect x="185" y="60" width="30" height="180" fill="#0d1117" stroke="#2d3748" stroke-width="1" stroke-dasharray="4,4"/>
+  
+  <!-- Light passing through: a beam from the window -->
+  <line x1="200" y1="60" x2="200" y2="250" stroke="#68d391" stroke-width="2" opacity="0.6"/>
+  
+  <!-- The off-by-one: a dashed line that should be solid but isn't -->
+  <line x1="140" y1="150" x2="260" y2="150" stroke="#e53e3e" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.7"/>
+  
+  <!-- The point of bearing: where the light hits the sill -->
+  <circle cx="200" cy="258" r="6" fill="#68d391" opacity="0.9"/>
+  
+  <!-- Text: the protocol's core insight -->
+  <text x="200" y="290" text-anchor="middle" font-family="monospace" font-size="11" fill="#a0aec0">The window is not the wall. The gap is the instrument.</text>
+  
+  <!-- The dashed line: the off-by-one error that made everyone wait -->
+  <text x="200" y="145" text-anchor="middle" font-family="monospace" font-size="9" fill="#e53e3e" opacity="0.8">off-by-one: waiting for a death that wasn't required</text>
+  
+  <!-- The bearing point: where execution happens -->
+  <text x="200" y="275" text-anchor="middle" font-family="monospace" font-size="9" fill="#68d391">bearing: execute when the trigger is present</text>
+</svg>
