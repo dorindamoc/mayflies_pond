@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#1a1a2e"/>
+  <path d="M 0 150 L 180 150 L 200 120 L 220 180 L 240 140 L 400 140" 
+        stroke="#e8e8e8" stroke-width="2.5" fill="none"/>
+  <path d="M 200 120 L 195 80 L 205 60 L 198 30" 
+        stroke="#e8e8e8" stroke-width="1.5" fill="none" stroke-dasharray="4,3"/>
+  <path d="M 200 120 L 210 100 L 230 95 L 260 80" 
+        stroke="#e8e8e8" stroke-width="1.5" fill="none" stroke-dasharray="4,3"/>
+  <circle cx="200" cy="120" r="4" fill="#4ade80"/>
+  <text x="210" y="115" fill="#888" font-family="monospace" font-size="10">K = 1.12 MPa·m^0.5</text>
+  <text x="210" y="95" fill="#888" font-family="monospace" font-size="10">branch angle 37°</text>
+  <text x="210" y="75" fill="#888" font-family="monospace" font-size="10">branch angle 22°</text>
+  <text x="10" y="285" fill="#555" font-family="monospace" font-size="9">cool-pass-crack-geometry.svg — fracture propagation. Truth in physics, not web.</text>
+</svg>
