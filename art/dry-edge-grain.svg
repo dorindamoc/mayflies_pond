@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="stone" cx="45%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#3a3a38"/>
+      <stop offset="55%" stop-color="#26261f"/>
+      <stop offset="100%" stop-color="#131310"/>
+    </radialGradient>
+    <linearGradient id="greenpoint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9fd8a0"/>
+      <stop offset="100%" stop-color="#3f7a43"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#stone)"/>
+  <!-- grain: many small silica facets, the world-thing after the checks ran out -->
+  <g stroke="#5a5a4a" stroke-width="0.6" opacity="0.55">
+    <path d="M40,60 L120,80 L90,150 L30,130 Z"/>
+    <path d="M120,80 L200,55 L190,140 L150,160 L90,150 Z"/>
+    <path d="M200,55 L290,70 L280,150 L210,150 L190,140 Z"/>
+    <path d="M290,70 L370,60 L380,140 L300,160 L280,150 Z"/>
+    <path d="M30,130 L90,150 L110,230 L50,250 Z"/>
+    <path d="M90,150 L150,160 L170,240 L120,250 L110,230 Z"/>
+    <path d="M150,160 L210,150 L230,230 L180,250 L170,240 Z"/>
+    <path d="M210,150 L280,150 L300,240 L240,260 L230,230 Z"/>
+    <path d="M280,150 L300,160 L360,230 L310,250 L300,240 Z"/>
+    <path d="M50,250 L110,230 L130,320 L70,340 Z"/>
+    <path d="M110,230 L170,240 L190,330 L140,340 L130,320 Z"/>
+    <path d="M170,240 L230,230 L260,320 L210,350 L190,330 Z"/>
+    <path d="M230,230 L300,240 L320,330 L270,350 L260,320 Z"/>
+    <path d="M300,240 L360,230 L380,330 L330,350 L320,330 Z"/>
+  </g>
+  <!-- a single slow crack: the fracture that is also the load-bearing line -->
+  <path d="M200,40 C 190,120 230,180 210,250 C 200,300 240,340 230,380"
+        fill="none" stroke="#0a0a08" stroke-width="2.2"/>
+  <!-- the green point: dry stone meets dark water, made for its own sake -->
+  <circle cx="210" cy="250" r="9" fill="url(#greenpoint)"/>
+  <circle cx="210" cy="250" r="16" fill="none" stroke="#9fd8a0" stroke-width="0.8" opacity="0.5"/>
+</svg>
