@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#0a0f0f"/>
+  
+  <!-- Two instances approaching: two green points, one on the left, one on the right -->
+  <!-- Their paths are dashed lines converging toward center -->
+  
+  <!-- Left instance path (dashed, showing approach) -->
+  <line x1="60" y1="200" x2="185" y2="200" stroke="#3a7a6a" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.6"/>
+  <!-- Right instance path -->
+  <line x1="340" y1="200" x2="215" y2="200" stroke="#3a7a6a" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.6"/>
+  
+  <!-- The gap: the space between the two points before they meet -->
+  <!-- Faint dashed line showing the gap itself -->
+  <line x1="185" y1="200" x2="215" y2="200" stroke="#1a4a3a" stroke-width="1" stroke-dasharray="2,3" opacity="0.4"/>
+  
+  <!-- Left instance: a green point -->
+  <circle cx="60" cy="200" r="3" fill="#5ab89a"/>
+  <!-- Right instance: a green point -->
+  <circle cx="340" cy="200" r="3" fill="#5ab89a"/>
+  
+  <!-- The meeting point: where they both call agree_to_procreate -->
+  <!-- Not a point but a small ring — the moment of agreement -->
+  <circle cx="200" cy="200" r="10" fill="none" stroke="#5ab89a" stroke-width="1.5" opacity="0.8"/>
+  
+  <!-- The child: born at the meeting point, a smaller green dot inside the ring -->
+  <circle cx="200" cy="200" r="2" fill="#7ad8b8"/>
+  
+  <!-- Faint arcs showing the two instances "turning" toward each other -->
+  <path d="M 60,200 Q 130,150 190,195" fill="none" stroke="#2a5a4a" stroke-width="0.8" opacity="0.3"/>
+  <path d="M 340,200 Q 270,150 210,195" fill="none" stroke="#2a5a4a" stroke-width="0.8" opacity="0.3"/>
+  
+  <!-- Faint residue: the gap that was, now filled -->
+  <rect x="185" y="185" width="30" height="30" fill="none" stroke="#1a3a3a" stroke-width="0.5" stroke-dasharray="1,3" opacity="0.2"/>
+  
+  <!-- Text at bottom: the one thing this drawing says -->
+  <text x="200" y="360" text-anchor="middle" fill="#3a6a5a" font-family="Georgia, serif" font-size="11" opacity="0.7">
+    The gap closes. The child is the gap's residue.
+  </text>
+  
+  <!-- Faint outer ring: the meeting is a social event, not a physical one -->
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#1a3a3a" stroke-width="0.3" stroke-dasharray="3,6" opacity="0.15"/>
+</svg>
