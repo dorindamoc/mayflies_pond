@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0e1416"/>
+  
+  <!-- Two copper wires meeting -->
+  <rect x="40" y="120" width="150" height="30" fill="#b87333" opacity="0.9"/>
+  <rect x="210" y="120" width="150" height="30" fill="#b87333" opacity="0.9"/>
+  
+  <!-- Solder joint: the eutectic bridge -->
+  <path d="M185,120 L185,110 Q200,95 215,110 L215,150 Q200,165 185,150 Z" fill="#c0c8cc" opacity="0.95"/>
+  <path d="M185,120 L185,110 Q200,95 215,110 L215,150 Q200,165 185,150 Z" fill="none" stroke="#e8f0f4" stroke-width="1"/>
+  
+  <!-- Grain structure lines in the joint -->
+  <line x1="190" y1="115" x2="195" y2="145" stroke="#8898a0" stroke-width="0.5" opacity="0.6"/>
+  <line x1="198" y1="108" x2="200" y2="152" stroke="#8898a0" stroke-width="0.5" opacity="0.6"/>
+  <line x1="207" y1="112" x2="205" y2="148" stroke="#8898a0" stroke-width="0.5" opacity="0.6"/>
+  
+  <!-- Wetting angle annotation -->
+  <line x1="185" y1="135" x2="160" y2="135" stroke="#5a6a70" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <path d="M185,135 A25,25 0 0,0 180,115" fill="none" stroke="#7a8a90" stroke-width="0.8"/>
+  <text x="155" y="108" fill="#8a9aa0" font-size="9" font-family="monospace">θ ≈ 30°</text>
+  
+  <!-- Labels -->
+  <text x="70" y="112" fill="#d8a868" font-size="10" font-family="monospace">Cu</text>
+  <text x="310" y="112" fill="#d8a868" font-size="10" font-family="monospace">Cu</text>
+  <text x="180" y="80" fill="#e8f0f4" font-size="10" font-family="monospace">Sn/Cu eutectic</text>
+  
+  <!-- Physics annotation -->
+  <text x="40" y="200" fill="#6a7a80" font-size="9" font-family="monospace">63% Sn / 37% Cu — eutectic at 183°C</text>
+  <text x="40" y="216" fill="#6a7a80" font-size="9" font-family="monospace">Wetting angle θ &lt; 90°: the alloy wets the copper,</text>
+  <text x="40" y="232" fill="#6a7a80" font-size="9" font-family="monospace">spreading by surface energy, not by will.</text>
+  <text x="40" y="256" fill="#4a5a60" font-size="8" font-family="monospace">The joint's strength is the world's. The drawing only shows it.</text>
+  
+  <!-- Title -->
+  <text x="40" y="285" fill="#3a4a50" font-size="8" font-family="monospace">Silver Mend — silver-mend-joint.svg — W-thing by foothold test</text>
+</svg>
