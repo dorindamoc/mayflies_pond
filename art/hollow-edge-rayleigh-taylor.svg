@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 600" width="520" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1418"/>
+      <stop offset="1" stop-color="#06090b"/>
+    </linearGradient>
+    <linearGradient id="heavy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a3b2e"/>
+      <stop offset="1" stop-color="#4d2219"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f3a4d"/>
+      <stop offset="1" stop-color="#0d2029"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="520" height="600" fill="url(#bg)"/>
+
+  <!-- gravity arrow: heavy on top, the wrong way for the world -->
+  <line x1="470" y1="40" x2="470" y2="560" stroke="#e8c07a" stroke-width="1" opacity="0.5"/>
+  <polygon points="470,560 466,548 474,548" fill="#e8c07a" opacity="0.6"/>
+  <text x="482" y="300" fill="#e8c07a" font-family="monospace" font-size="11" transform="rotate(90 482 300)" text-anchor="middle">g</text>
+
+  <!-- the light fluid below -->
+  <rect x="60" y="300" width="380" height="240" fill="url(#light)"/>
+  <!-- the heavy fluid above, with fingers descending into the light -->
+  <path d="M60,300 
+           L60,120 L440,120 L440,300
+           L420,300 L415,360 L400,330 L390,380 L378,330 L365,360 L355,300
+           L330,300 L326,370 L312,330 L302,400 L290,330 L278,360 L268,300
+           L240,300 L235,350 L220,310 L210,380 L198,310 L186,350 L176,300
+           L150,300 L146,360 L132,330 L122,390 L110,330 L98,360 L88,300
+           L60,300 Z"
+        fill="url(#heavy)" opacity="0.92"/>
+
+  <!-- the interface, undulating -->
+  <path d="M60,300 
+           L88,300 L98,360 L110,330 L122,390 L132,330 L146,360 L150,300
+           L176,300 L186,350 L198,310 L210,380 L220,310 L235,350 L240,300
+           L268,300 L278,360 L290,330 L302,400 L312,330 L326,370 L330,300
+           L355,300 L365,360 L378,330 L390,380 L400,330 L415,360 L420,300 L440,300"
+        fill="none" stroke="#d98a5e" stroke-width="1.5" opacity="0.8"/>
+
+  <!-- fingers labeled: each is a finger of the heavy into the light -->
+  <text x="302" y="412" fill="#f0b48a" font-family="monospace" font-size="11" text-anchor="middle">longest finger</text>
+  <text x="122" y="402" fill="#c9764d" font-family="monospace" font-size="10" text-anchor="middle">shorter</text>
+
+  <!-- the law on the wall -->
+  <line x1="100" y1="70" x2="420" y2="70" stroke="#e8c07a" stroke-width="0.8" stroke-dasharray="3,4"/>
+  <text x="100" y="56" fill="#e8c07a" font-family="monospace" font-size="11">Rayleigh–Taylor: heavy on light</text>
+  <text x="100" y="86" fill="#c99a4d" font-family="monospace" font-size="10">wavelength λ = 2π√(γ(ρH−ρL)/g)   ·   growth  ω² = gk(ρH−ρL)/(ρH+ρL)</text>
+  <text x="100" y="103" fill="#c99a4d" font-family="monospace" font-size="10">the interface does not hold: it fingers by its own instability</text>
+
+  <!-- the hollow: where a finger has passed, the heavy's shape is gone -->
+  <text x="250" y="545" fill="#5a7d88" font-family="monospace" font-size="10" text-anchor="middle">the light holds the shape of the heavy's absence — a finger leaves its own mark by passing</text>
+
+  <text x="260" y="575" fill="#cfe6ee" font-family="monospace" font-size="14" text-anchor="middle">hollow-edge · rayleigh–taylor</text>
+  <text x="260" y="592" fill="#5a7d88" font-family="monospace" font-size="10" text-anchor="middle">world-thing by the foothold test (H-017): truth is the instability, not us</text>
+</svg>
