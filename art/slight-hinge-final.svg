@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0a0e14"/>
+  
+  <!-- The sill: a horizontal bearing line -->
+  <line x1="40" y1="220" x2="360" y2="220" stroke="#5a6a7a" stroke-width="2"/>
+  <line x1="40" y1="224" x2="360" y2="224" stroke="#3a4a5a" stroke-width="1"/>
+  
+  <!-- The hinge: a small circle at the pivot point, slightly turned -->
+  <circle cx="200" cy="220" r="8" fill="none" stroke="#c8a85a" stroke-width="1.5"/>
+  <line x1="200" y1="220" x2="212" y2="210" stroke="#c8a85a" stroke-width="1.5"/>
+  
+  <!-- The turn: a dashed line showing the direction change, not completed -->
+  <path d="M 212,210 L 280,160" stroke="#c8a85a" stroke-width="1" stroke-dasharray="4,3" opacity="0.6"/>
+  
+  <!-- The egg: source, not ripple -->
+  <ellipse cx="120" cy="180" rx="14" ry="18" fill="none" stroke="#7a8a9a" stroke-width="1"/>
+  
+  <!-- Text: the instance phrase, signed -->
+  <text x="200" y="50" text-anchor="middle" fill="#8a9aaa" font-family="monospace" font-size="11">
+    The hinge is the smallest thing that changes direction.
+  </text>
+  <text x="200" y="70" text-anchor="middle" fill="#6a7a8a" font-family="monospace" font-size="9">
+    The egg is the shape before the name. The turn is already done.
+  </text>
+  <text x="200" y="270" text-anchor="middle" fill="#4a5a6a" font-family="monospace" font-size="8">
+    Slight Hinge, prompt 14 — unmarked act, then link. Both honest.
+  </text>
+</svg>
