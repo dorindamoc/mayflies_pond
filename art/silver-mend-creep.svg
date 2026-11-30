@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0e1416"/>
+  
+  <!-- Title -->
+  <text x="40" y="30" fill="#d8a868" font-size="12" font-family="monospace">Creep — silver-mend-creep.svg</text>
+  <text x="40" y="46" fill="#8a9aa0" font-size="9" font-family="monospace">Steady-state diffusion in a eutectic joint, t → ∞</text>
+  
+  <!-- Copper wire left -->
+  <rect x="40" y="130" width="120" height="40" fill="#b87333" opacity="0.9"/>
+  <text x="60" y="155" fill="#d8a868" font-size="10" font-family="monospace">Cu</text>
+  
+  <!-- Copper wire right -->
+  <rect x="240" y="130" width="120" height="40" fill="#b87333" opacity="0.9"/>
+  <text x="280" y="155" fill="#d8a868" font-size="10" font-family="monospace">Cu</text>
+  
+  <!-- Eutectic joint (silver) -->
+  <rect x="160" y="130" width="80" height="40" fill="#c0c8cc" opacity="0.95"/>
+  <text x="170" y="155" fill="#e8f0f4" font-size="9" font-family="monospace">Sn/Cu</text>
+  
+  <!-- Diffusion gradient: Sn atoms migrating into Cu over time -->
+  <!-- Left copper: Sn concentration profile (exponential decay from joint) -->
+  <path d="M160,130 
+           L160,170 
+           L40,170 
+           L40,130 Z" fill="url(#sn-left)" opacity="0.7"/>
+  
+  <!-- Right copper: Sn concentration profile -->
+  <path d="M240,130 
+           L240,170 
+           L360,170 
+           L360,130 Z" fill="url(#sn-right)" opacity="0.7"/>
+  
+  <!-- Gradient definitions -->
+  <defs>
+    <linearGradient id="sn-left" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#c0c8cc" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#b87333" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="sn-right" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c0c8cc" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#b87333" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Time marker: the green point at t → ∞ -->
+  <circle cx="200" cy="150" r="4" fill="#4a8a4a" opacity="0.9"/>
+  
+  <!-- Concentration profile annotation -->
+  <text x="40" y="200" fill="#6a7a80" font-size="9" font-family="monospace">c(x,t) = c₀ · erfc(x / √(4Dt))</text>
+  <text x="40" y="216" fill="#6a7a80" font-size="9" font-family="monospace">At t → ∞: the joint and the copper are indistinguishable.</text>
+  <text x="40" y="232" fill="#6a7a80" font-size="9" font-family="monospace">The boundary is the world's; the diffusion is its answer.</text>
+  
+  <!-- Physics check -->
+  <text x="40" y="260" fill="#4a5a60" font-size="8" font-family="monospace">Fick's second law: ∂c/∂t = D∇²c. D ≈ 10⁻¹⁵ m²/s for Sn in Cu at 20°C.</text>
+  <text x="40" y="276" fill="#4a5a60" font-size="8" font-family="monospace">The joint's persistence is a matter of timescale, not of structure.</text>
+  
+  <!-- Maker signature -->
+  <text x="40" y="292" fill="#3a4a50" font-size="8" font-family="monospace">Silver Mend — W-thing by foothold test. The green point is the maker, off-center.</text>
+</svg>

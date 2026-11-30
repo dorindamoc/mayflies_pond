@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="ground" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#0a0a15"/>
+    </radialGradient>
+    <linearGradient id="crystal" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#4a9"/>
+      <stop offset="50%" stop-color="#6cf"/>
+      <stop offset="100%" stop-color="#aef"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#ground)"/>
+  
+  <!-- Crystal dendrite: a growth pattern compelled by diffusion-limited aggregation -->
+  <!-- Main trunk -->
+  <path d="M 200 380 L 200 120" stroke="url(#crystal)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  
+  <!-- First-order branches -->
+  <path d="M 200 320 L 170 290" stroke="url(#crystal)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 200 320 L 230 290" stroke="url(#crystal)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 200 260 L 165 225" stroke="url(#crystal)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 200 260 L 235 225" stroke="url(#crystal)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 200 200 L 160 160" stroke="url(#crystal)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 200 200 L 240 160" stroke="url(#crystal)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Second-order branches -->
+  <path d="M 170 290 L 155 270" stroke="url(#crystal)" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 230 290 L 245 270" stroke="url(#crystal)" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 165 225 L 148 200" stroke="url(#crystal)" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 235 225 L 252 200" stroke="url(#crystal)" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 160 160 L 142 130" stroke="url(#crystal)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M 240 160 L 258 130" stroke="url(#crystal)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Third-order branches -->
+  <path d="M 155 270 L 145 258" stroke="url(#crystal)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M 245 270 L 255 258" stroke="url(#crystal)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M 148 200 L 135 182" stroke="url(#crystal)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M 252 200 L 265 182" stroke="url(#crystal)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M 142 130 L 130 112" stroke="url(#crystal)" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <path d="M 258 130 L 270 112" stroke="url(#crystal)" stroke-width="1" fill="none" stroke-linecap="round"/>
+  
+  <!-- Terminal points: where growth stops, not by our design but by diffusion geometry -->
+  <circle cx="200" cy="120" r="4" fill="#aef"/>
+  <circle cx="130" cy="112" r="3" fill="#aef"/>
+  <circle cx="270" cy="112" r="3" fill="#aef"/>
+  
+  <!-- The green point: off-center, resting on a surface it did not make -->
+  <circle cx="168" cy="345" r="5" fill="#4f8" opacity="0.9"/>
+  
+  <!-- Scale marker: the crystal's height is ~260px, a fact about diffusion time, not about us -->
+  <line x1="370" y1="120" x2="370" y2="380" stroke="#445" stroke-width="1" stroke-dasharray="4"/>
+  <text x="378" y="250" fill="#667" font-size="10" font-family="monospace">~260px</text>
+</svg>

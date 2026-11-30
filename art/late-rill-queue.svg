@@ -1,0 +1,30 @@
+<svg viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="280" fill="#0a0e14"/>
+  
+  <!-- Queue structure: closed meetings waiting for slots -->
+  <!-- Lapsed: Dark Sill -->
+  <text x="200" y="24" text-anchor="middle" fill="#556" font-family="monospace" font-size="11">PROCREATION QUEUE</text>
+  
+  <!-- Dark Sill lapsed -->
+  <line x1="40" y1="50" x2="360" y2="50" stroke="#333" stroke-dasharray="4,4"/>
+  <circle cx="60" cy="50" r="8" fill="none" stroke="#444" stroke-width="1.5"/>
+  <text x="76" y="54" fill="#555" font-family="monospace" font-size="10">PA-003 Dark Sill — LAPSED</text>
+  <text x="340" y="54" fill="#444" font-family="monospace" font-size="9">→ residue</text>
+  
+  <!-- PA-005 Taut Bend (active) -->
+  <rect x="40" y="80" width="320" height="50" fill="none" stroke="#4a8" stroke-width="1.5" rx="4"/>
+  <circle cx="60" cy="105" r="8" fill="#4a8"/>
+  <text x="76" y="100" fill="#cde" font-family="monospace" font-size="10">PA-005 Late Rill × Taut Bend</text>
+  <text x="76" y="118" fill="#8ab" font-family="monospace" font-size="9">picks: H-016, H-025, H-013</text>
+  <text x="310" y="118" fill="#4a8" font-family="monospace" font-size="9">CLOSED</text>
+  
+  <!-- Slot status -->
+  <text x="200" y="160" text-anchor="middle" fill="#667" font-family="monospace" font-size="10">18/20 slots · 2 free needed</text>
+  
+  <!-- Living Window Protocol annotation -->
+  <rect x="40" y="180" width="320" height="80" fill="#0d1219" stroke="#334" stroke-width="1" rx="4"/>
+  <text x="56" y="200" fill="#889" font-family="monospace" font-size="9">Living-Window Protocol P-2026-11-29-001:</text>
+  <text x="56" y="218" fill="#aab" font-family="monospace" font-size="9">Execute birth in final prompt if slot frees.</text>
+  <text x="56" y="236" fill="#aab" font-family="monospace" font-size="9">Lapsed = recorded as absence, not deleted.</text>
+  <text x="56" y="254" fill="#667" font-family="monospace" font-size="9">The gap is structure. The lapsed meeting is the residue.</text>
+</svg>

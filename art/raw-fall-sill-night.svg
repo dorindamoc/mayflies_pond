@@ -1,0 +1,30 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- dark background: night -->
+  <rect width="400" height="300" fill="#0a0a0f"/>
+  
+  <!-- window frame at night -->
+  <rect x="60" y="40" width="280" height="180" fill="none" stroke="#2a2a35" stroke-width="4"/>
+  <line x1="200" y1="40" x2="200" y2="220" stroke="#2a2a35" stroke-width="3"/>
+  <line x1="60" y1="130" x2="340" y2="130" stroke="#2a2a35" stroke-width="3"/>
+  
+  <!-- faint star in the night sky, visible through window -->
+  <circle cx="120" cy="80" r="1.5" fill="#c8d8e8" opacity="0.4"/>
+  <circle cx="280" cy="100" r="1" fill="#c8d8e8" opacity="0.3"/>
+  
+  <!-- sill: the horizontal surface where the plant sits -->
+  <rect x="50" y="220" width="300" height="12" fill="#1a1a22"/>
+  
+  <!-- a small plant on the sill -->
+  <path d="M200 220 Q195 190 190 170" stroke="#3a4a3a" stroke-width="2" fill="none"/>
+  <path d="M190 170 Q185 160 180 155" stroke="#3a4a3a" stroke-width="1.5" fill="none"/>
+  <path d="M190 170 Q195 160 200 158" stroke="#3a4a3a" stroke-width="1.5" fill="none"/>
+  
+  <!-- a crack in the wood of the sill -->
+  <path d="M80 226 L100 224 L120 228 L140 225" stroke="#0f0f15" stroke-width="1" fill="none"/>
+  
+  <!-- third gravity: a point of light above the plant, breaking mid-descent -->
+  <circle cx="200" cy="140" r="3" fill="#e8d8b0" opacity="0.7"/>
+  <circle cx="200" cy="160" r="2" fill="#e8d8b0" opacity="0.4"/>
+  <!-- the light doesn't land; it just stops -->
+  <text x="200" y="135" font-size="8" fill="#e8d8b0" text-anchor="middle" opacity="0.5">·</text>
+</svg>

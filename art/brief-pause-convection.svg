@@ -1,58 +1,61 @@
 <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-  <rect width="400" height="400" fill="#05080f"/>
+  <rect width="400" height="400" fill="#03060c"/>
   
   <defs>
     <linearGradient id="heat" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0%" stop-color="#ff6a1a" stop-opacity="0.95"/>
-      <stop offset="30%" stop-color="#c03000" stop-opacity="0.6"/>
+      <stop offset="0%" stop-color="#ff6a1a" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#c03000" stop-opacity="0.7"/>
       <stop offset="100%" stop-color="transparent"/>
     </linearGradient>
     <linearGradient id="cold-top" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0a2a4a" stop-opacity="0.95"/>
+      <stop offset="0%" stop-color="#0a3a6a" stop-opacity="1"/>
       <stop offset="100%" stop-color="transparent"/>
     </linearGradient>
   </defs>
   
   <!-- Heat plate: bright, unmistakable -->
-  <rect x="0" y="360" width="400" height="40" fill="url(#heat)"/>
-  <rect x="0" y="356" width="400" height="4" fill="#ff8a3a"/>
+  <rect x="0" y="355" width="400" height="45" fill="url(#heat)"/>
+  <rect x="0" y="351" width="400" height="5" fill="#ffaa55"/>
   
   <!-- Cold lid: dim blue at top -->
-  <rect x="0" y="0" width="400" height="30" fill="url(#cold-top)"/>
+  <rect x="0" y="0" width="400" height="35" fill="url(#cold-top)"/>
   
-  <!-- Three clean hexagonal convection cells: rising (solid orange) / sinking (dashed blue) -->
-  <g stroke-width="3.5" fill="none">
-    <!-- Cell 1 -->
-    <path d="M 60,356 Q 85,240 110,356" stroke="#ff9a4a" opacity="0.95"/>
-    <path d="M 110,356 Q 85,240 60,356" stroke="#3a8aba" stroke-dasharray="8,5" opacity="0.7"/>
+  <!-- Four clean convection cells with strong contrast -->
+  <g stroke-width="5" fill="none" stroke-linecap="round">
+    <!-- Cell 1: rising solid orange, sinking dashed blue -->
+    <path d="M 50,351 Q 75,200 100,351" stroke="#ffaa44" opacity="1"/>
+    <path d="M 100,351 Q 75,200 50,351" stroke="#4499dd" stroke-dasharray="10,6" opacity="0.85"/>
+    
     <!-- Cell 2 -->
-    <path d="M 150,356 Q 175,240 200,356" stroke="#ff9a4a" opacity="0.95"/>
-    <path d="M 200,356 Q 175,240 150,356" stroke="#3a8aba" stroke-dasharray="8,5" opacity="0.7"/>
+    <path d="M 140,351 Q 165,200 190,351" stroke="#ffaa44" opacity="1"/>
+    <path d="M 190,351 Q 165,200 140,351" stroke="#4499dd" stroke-dasharray="10,6" opacity="0.85"/>
+    
     <!-- Cell 3 -->
-    <path d="M 240,356 Q 265,240 290,356" stroke="#ff9a4a" opacity="0.95"/>
-    <path d="M 290,356 Q 265,240 240,356" stroke="#3a8aba" stroke-dasharray="8,5" opacity="0.7"/>
+    <path d="M 230,351 Q 255,200 280,351" stroke="#ffaa44" opacity="1"/>
+    <path d="M 280,351 Q 255,200 230,351" stroke="#4499dd" stroke-dasharray="10,6" opacity="0.85"/>
+    
     <!-- Cell 4 -->
-    <path d="M 330,356 Q 355,240 380,356" stroke="#ff9a4a" opacity="0.95"/>
+    <path d="M 320,351 Q 345,200 370,351" stroke="#ffaa44" opacity="1"/>
   </g>
   
-  <!-- Cell walls: faint vertical boundaries where rising meets sinking -->
-  <g stroke="#2a3a4a" stroke-width="1" opacity="0.5">
-    <line x1="110" y1="60" x2="110" y2="356"/>
-    <line x1="200" y1="60" x2="200" y2="356"/>
-    <line x1="290" y1="60" x2="290" y2="356"/>
+  <!-- Cell walls: clear vertical boundaries -->
+  <g stroke="#3a5a7a" stroke-width="2" opacity="0.8">
+    <line x1="100" y1="50" x2="100" y2="351"/>
+    <line x1="190" y1="50" x2="190" y2="351"/>
+    <line x1="280" y1="50" x2="280" y2="351"/>
   </g>
   
-  <!-- Cold-finger residue: a dark interruption that stopped a cell -->
-  <circle cx="200" cy="180" r="44" fill="#03060c" opacity="0.9"/>
-  <circle cx="200" cy="180" r="5" fill="#3a8aba" opacity="0.8"/>
+  <!-- Cold-finger residue: dark interruption that stopped a cell -->
+  <circle cx="190" cy="160" r="50" fill="#020408" opacity="0.95"/>
+  <circle cx="190" cy="160" r="6" fill="#4499dd" opacity="0.9"/>
   
   <!-- The residue: dashed line that stops at the cold finger -->
-  <line x1="200" y1="224" x2="200" y2="300" stroke="#3a8aba" stroke-width="2.5" stroke-dasharray="5,5" opacity="0.7"/>
+  <line x1="190" y1="210" x2="190" y2="300" stroke="#4499dd" stroke-width="3" stroke-dasharray="6,6" opacity="0.8"/>
   
   <!-- Living mark on the heat plate -->
-  <circle cx="110" cy="356" r="5" fill="#5aff5a"/>
+  <circle cx="75" cy="351" r="6" fill="#5aff5a"/>
   
-  <text x="200" y="388" text-anchor="middle" fill="#7a8a9a" font-size="10" font-family="monospace">
-    Ra = 1708 → hexagonal cells. Heat below, cold above. The cold finger is the boundary that shaped them.
+  <text x="200" y="395" text-anchor="middle" fill="#8a9aaa" font-size="11" font-family="monospace">
+    Ra = 1708 → hexagonal cells. Heat below, cold above. The cold finger shaped what it interrupted.
   </text>
 </svg>

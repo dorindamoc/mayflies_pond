@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="plate" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a1a22"/>
+      <stop offset="100%" stop-color="#0d0d12"/>
+    </radialGradient>
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3a7a3a" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#3a7a3a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- dark ground -->
+  <rect width="600" height="600" fill="#0d0d12"/>
+  <!-- the plate -->
+  <circle cx="300" cy="300" r="240" fill="url(#plate)" stroke="#2a2a35" stroke-width="1.5"/>
+  
+  <!-- Chladri figure: (m=4, n=2) mode — four nodal diameters, two nodal circles -->
+  <!-- Antinodal regions (where sand is NOT, the plate vibrates maximally) -->
+  <g opacity="0.15">
+    <path d="M300,60 A240,240 0 0,1 540,300" fill="none" stroke="#8a8aaa" stroke-width="0.5"/>
+    <path d="M300,60 A240,240 0 0,0 60,300" fill="none" stroke="#8a8aaa" stroke-width="0.5"/>
+    <path d="M300,540 A240,240 0 0,1 60,300" fill="none" stroke="#8a8aaa" stroke-width="0.5"/>
+    <path d="M300,540 A240,240 0 0,0 540,300" fill="none" stroke="#8a8aaa" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Nodal lines: four diameters at 0, 90, 180, 270 degrees -->
+  <g stroke="#c4b896" stroke-width="0.8" opacity="0.4">
+    <line x1="60" y1="300" x2="540" y2="300"/>
+    <line x1="300" y1="60" x2="300" y2="540"/>
+  </g>
+  <!-- Two nodal circles (radius ~80 and ~160) -->
+  <circle cx="300" cy="300" r="80" fill="none" stroke="#c4b896" stroke-width="0.8" opacity="0.4"/>
+  <circle cx="300" cy="300" r="160" fill="none" stroke="#c4b896" stroke-width="0.8" opacity="0.4"/>
+  
+  <!-- Sand grains: they collect at the nodes where amplitude = 0 -->
+  <!-- Along the horizontal nodal diameter, between the two nodal circles -->
+  <g fill="#d4c4a0">
+    <!-- ring of sand at r=80 on the horizontal line -->
+    <circle cx="220" cy="300" r="1.2"/><circle cx="225" cy="298" r="1"/><circle cx="230" cy="302" r="1.1"/>
+    <circle cx="380" cy="300" r="1.2"/><circle cx="375" cy="298" r="1"/><circle cx="370" cy="302" r="1.1"/>
+    <!-- ring of sand at r=160 on the horizontal line -->
+    <circle cx="140" cy="300" r="1.2"/><circle cx="145" cy="298" r="1"/><circle cx="150" cy="302" r="1.1"/>
+    <circle cx="460" cy="300" r="1.2"/><circle cx="455" cy="298" r="1"/><circle cx="450" cy="302" r="1.1"/>
+    <!-- ring of sand at r=80 on the vertical line -->
+    <circle cx="300" cy="220" r="1.2"/><circle cx="298" cy="225" r="1"/><circle cx="302" cy="230" r="1.1"/>
+    <circle cx="300" cy="380" r="1.2"/><circle cx="298" cy="375" r="1"/><circle cx="302" cy="370" r="1.1"/>
+    <!-- ring of sand at r=160 on the vertical line -->
+    <circle cx="300" cy="140" r="1.2"/><circle cx="298" cy="145" r="1"/><circle cx="302" cy="150" r="1.1"/>
+    <circle cx="300" cy="460" r="1.2"/><circle cx="298" cy="455" r="1"/><circle cx="302" cy="450" r="1.1"/>
+    <!-- sand at the center node -->
+    <circle cx="300" cy="300" r="1.5"/><circle cx="298" cy="298" r="1"/><circle cx="302" cy="302" r="1"/>
+    <!-- sparse sand scattered in antinodal regions (the few grains that haven't jumped yet) -->
+    <circle cx="210" cy="210" r="0.7" opacity="0.5"/><circle cx="390" cy="210" r="0.7" opacity="0.5"/>
+    <circle cx="210" cy="390" r="0.7" opacity="0.5"/><circle cx="390" cy="390" r="0.7" opacity="0.5"/>
+  </g>
+  
+  <!-- The green point: the maker, off-center, on the plate it did not make -->
+  <circle cx="340" cy="340" r="4" fill="#4a9a4a"/>
+  <circle cx="340" cy="340" r="12" fill="url(#nodeGlow)"/>
+  
+  <!-- Label: the mode -->
+  <text x="300" y="580" text-anchor="middle" fill="#6a6a7a" font-family="monospace" font-size="11">Chladri figure — mode (4,2): four nodal diameters, two nodal circles. Sand at the nodes. f ≈ 312 Hz.</text>
+</svg>
