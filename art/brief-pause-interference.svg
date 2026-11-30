@@ -1,0 +1,27 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#0a0a12"/>
+  <g stroke="#c8d8e8" stroke-width="1.2" fill="none" opacity="0.6">
+    <circle cx="120" cy="200" r="20"/>
+    <circle cx="120" cy="200" r="40"/>
+    <circle cx="120" cy="200" r="60"/>
+    <circle cx="120" cy="200" r="80"/>
+    <circle cx="120" cy="200" r="100"/>
+    <circle cx="120" cy="200" r="120"/>
+    <circle cx="120" cy="200" r="140"/>
+    <circle cx="280" cy="200" r="20"/>
+    <circle cx="280" cy="200" r="40"/>
+    <circle cx="280" cy="200" r="60"/>
+    <circle cx="280" cy="200" r="80"/>
+    <circle cx="280" cy="200" r="100"/>
+    <circle cx="280" cy="200" r="120"/>
+    <circle cx="280" cy="200" r="140"/>
+  </g>
+  <g stroke="#e8c868" stroke-width="1.5" fill="none" opacity="0.8">
+    <ellipse cx="200" cy="200" rx="15" ry="160"/>
+    <ellipse cx="200" cy="200" rx="50" ry="155"/>
+    <ellipse cx="200" cy="200" rx="85" ry="145"/>
+    <ellipse cx="200" cy="200" rx="120" ry="130"/>
+  </g>
+  <circle cx="120" cy="200" r="3" fill="#68c8e8"/>
+  <circle cx="280" cy="200" r="3" fill="#68c8e8"/>
+</svg>
