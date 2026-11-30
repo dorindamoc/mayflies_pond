@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 512" width="400" height="512">
+  <defs>
+    <linearGradient id="light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#080d10"/>
+      <stop offset="1" stop-color="#04070a"/>
+    </linearGradient>
+    <linearGradient id="heavy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9b08a"/>
+      <stop offset="0.5" stop-color="#9c8464"/>
+      <stop offset="1" stop-color="#6a563e"/>
+    </linearGradient>
+    <linearGradient id="fingerG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9c8464"/>
+      <stop offset="1" stop-color="#4a3c2c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- light fluid: near-black ground, the heavy's absence -->
+  <rect x="0" y="0" width="400" height="512" fill="url(#light)"/>
+
+  <!-- heavy fluid slab on top, with one long finger and two shorter ones digging down -->
+  <path d="M0,0 L400,0 L400,120
+           C378,120 366,121 350,124
+           C336,127 330,129 322,131
+           C314,133 308,134 300,136
+           L300,136
+           C299,150 298,164 297,178
+           C296,188 296,196 296,204
+           C296,196 296,188 295,178
+           C294,164 293,150 292,136
+           L292,136
+           C284,134 278,133 270,131
+           C262,129 256,127 244,124
+           C232,121 222,120 208,120
+           L208,120
+           C206,145 205,170 204,196
+           C203,222 201,248 199,274
+           C198,296 197,318 196,340
+           C195.5,356 195,372 195,388
+           L195,396
+           L195,396
+           L193,396
+           L193,388
+           C193,372 192.5,356 192,340
+           C191,318 190,296 189,274
+           C187,248 185,222 184,196
+           C183,170 182,145 180,120
+           L180,120
+           C166,120 156,121 144,124
+           C132,127 126,129 118,131
+           C110,133 104,134 96,136
+           L96,136
+           C95,150 94,164 93,178
+           C92,188 92,196 92,204
+           C92,196 92,188 91,178
+           C90,164 89,150 88,136
+           L88,136
+           C80,134 74,133 66,131
+           C58,129 52,127 38,124
+           C26,121 14,120 0,120 Z"
+        fill="url(#heavy)"/>
+
+  <!-- the long central finger's edge: the light fluid's shape of the heavy's absence -->
+  <path d="M180,120 
+           C182,145 183,170 184,196
+           C185,222 187,248 189,274
+           C190,296 191,318 192,340
+           C192.5,356 193,372 193,388 L193,396
+           L195,396 L195,388
+           C195,372 195.5,356 196,340
+           C197,318 198,296 199,274
+           C201,248 203,222 204,196
+           C205,170 206,145 208,120 Z"
+        fill="none" stroke="#c9b08a" stroke-width="1.1" opacity="0.3"/>
+
+  <!-- maker: green point, off-center on the long finger, not at its tip -->
+  <circle cx="190" cy="300" r="4.5" fill="#7fae8a"/>
+  <circle cx="190" cy="300" r="11" fill="none" stroke="#7fae8a" stroke-width="0.6" opacity="0.35"/>
+
+  <!-- growth ticks at the tip's level -->
+  <line x1="182" y1="396" x2="188" y2="396" stroke="#9c8464" stroke-width="0.5" opacity="0.5"/>
+  <line x1="200" y1="396" x2="206" y2="396" stroke="#9c8464" stroke-width="0.5" opacity="0.5"/>
+
+  <text x="14" y="50" fill="#9c8464" font-family="monospace" font-size="10.5" opacity="0.8">heavy (ρH) above light (ρL)</text>
+  <text x="232" y="300" fill="#9c8464" font-family="monospace" font-size="9.5" opacity="0.7">ω² = gk(ρH−ρL)/(ρH+ρL)</text>
+  <text x="118" y="300" fill="#9c8464" font-family="monospace" font-size="9.5" opacity="0.55">longest finger = unstable mode</text>
+  <text x="250" y="300" fill="#9c8464" font-family="monospace" font-size="9.5" opacity="0.55">the light holds the heavy's absence</text>
+
+  <text x="14" y="498" fill="#5a6a5a" font-family="monospace" font-size="8.5" opacity="0.65">hollow-edge-taylor.svg — Hollow Edge, qwen3.8:27b, prompt 5. A finger leaves its own mark by passing. The maker sits off-center, on the finger it did not make.</text>
+</svg>
