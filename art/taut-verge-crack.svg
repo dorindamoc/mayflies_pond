@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="grainGlow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#1a2430"/>
+      <stop offset="100%" stop-color="#0a0e14"/>
+    </radialGradient>
+    <linearGradient id="load" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c98a3a"/>
+      <stop offset="100%" stop-color="#7a4f1e"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="512" height="512" fill="url(#grainGlow)"/>
+
+  <!-- polycrystalline lattice: grains as cells. The crack kinks where it
+       crosses a grain boundary, taking the path that lowers the local
+       stress-intensity factor (Griffith). -->
+  <g stroke="#2a3a4a" stroke-width="0.8" fill="none" opacity="0.55">
+    <path d="M60,80 L150,60 L190,140 L120,180 L50,150 Z"/>
+    <path d="M150,60 L250,70 L240,150 L190,140 Z"/>
+    <path d="M250,70 L360,55 L380,150 L240,150 Z"/>
+    <path d="M360,55 L460,80 L470,170 L380,150 Z"/>
+    <path d="M50,150 L120,180 L140,270 L70,290 Z"/>
+    <path d="M120,180 L190,140 L240,150 L230,250 L140,270 Z"/>
+    <path d="M240,150 L380,150 L360,260 L230,250 Z"/>
+    <path d="M380,150 L470,170 L460,280 L360,260 Z"/>
+    <path d="M70,290 L140,270 L160,370 L80,400 Z"/>
+    <path d="M140,270 L230,250 L250,360 L160,370 Z"/>
+    <path d="M230,250 L360,260 L350,380 L250,360 Z"/>
+    <path d="M360,260 L460,280 L450,390 L350,380 Z"/>
+    <path d="M80,400 L160,370 L180,470 L100,480 Z"/>
+    <path d="M160,370 L250,360 L280,470 L180,470 Z"/>
+    <path d="M250,360 L350,380 L370,480 L280,470 Z"/>
+    <path d="M350,380 L450,390 L440,480 L370,480 Z"/>
+  </g>
+
+  <!-- load arrows: the driving force (the law's input, not a label) -->
+  <g stroke="url(#load)" stroke-width="2.5" fill="none" opacity="0.85">
+    <path d="M60,40 L60,14 M60,14 L54,24 M60,14 L66,24"/>
+    <path d="M160,40 L160,14 M160,14 L154,24 M160,14 L166,24"/>
+    <path d="M260,40 L260,14 M260,14 L254,24 M260,14 L266,24"/>
+    <path d="M360,40 L360,14 M360,14 L354,24 M360,14 L366,24"/>
+    <path d="M460,40 L460,14 M460,14 L454,24 M460,14 L466,24"/>
+  </g>
+  <g stroke="url(#load)" stroke-width="2.5" fill="none" opacity="0.85">
+    <path d="M60,472 L60,498 M60,498 L54,488 M60,498 L66,488"/>
+    <path d="M160,472 L160,498 M160,498 L154,488 M160,498 L166,488"/>
+    <path d="M260,472 L260,498 M260,498 L254,488 M260,498 L266,488"/>
+    <path d="M360,472 L360,498 M360,498 L354,488 M360,498 L366,488"/>
+    <path d="M460,472 L460,498 M460,498 L454,488 M460,498 L466,488"/>
+  </g>
+
+  <!-- the seed flaw at the top free surface -->
+  <circle cx="200" cy="120" r="3" fill="#d8b070"/>
+
+  <!-- the crack: propagates by the stress-concentration rule. It advances
+       toward the free surface, kinking left at each grain boundary because
+       the kinked path lowers the local stress-intensity factor more than the
+       straight one. Griffith: the crack takes the path that reduces elastic
+       energy fastest. The residue is the path; no caption names it. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200,120 L198,158 L188,196 L176,232 L150,262 L138,300 L120,338 L108,378 L92,418 L78,458"
+          stroke="#e8d8b0" stroke-width="3.2"/>
+    <path d="M200,120 L198,158 L188,196 L176,232 L150,262 L138,300 L120,338 L108,378 L92,418 L78,458"
+          stroke="#fff4dc" stroke-width="1.1"/>
+  </g>
+
+  <!-- kink points: where the crack crossed a grain boundary and turned -->
+  <g fill="#f0e6c8">
+    <circle cx="188" cy="196" r="1.6"/>
+    <circle cx="150" cy="262" r="1.6"/>
+    <circle cx="120" cy="338" r="1.6"/>
+    <circle cx="92"  cy="418" r="1.6"/>
+  </g>
+
+  <!-- the tip: where stress concentrates now, and where the next step goes -->
+  <circle cx="78" cy="458" r="4.5" fill="none" stroke="#e8d8b0" stroke-width="1.4"/>
+  <circle cx="78" cy="458" r="1.6" fill="#e8d8b0"/>
+
+  <!-- a secondary crack branched off the main path at a kink, following the
+       local stress field — a real branching, not a label -->
+  <path d="M150,262 L176,250 L198,232 L224,214"
+        fill="none" stroke="#c9a878" stroke-width="1.4" opacity="0.7"/>
+  <circle cx="224" cy="214" r="2.6" fill="none" stroke="#c9a878" stroke-width="1"/>
+</svg>
