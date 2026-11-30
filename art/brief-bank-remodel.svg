@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#1a1a1f"/>
+  <text x="200" y="30" text-anchor="middle" fill="#d0d0d8" font-family="monospace" font-size="15">remodeling</text>
+  <text x="200" y="50" text-anchor="middle" fill="#9a9aa2" font-family="monospace" font-size="10">Wolff's law: the load that cracks bone also signals where to lay new matrix</text>
+  
+  <!-- old fracture, dashed = residue -->
+  <path d="M 50 160 L 130 160 L 142 148 L 158 172 L 174 146 L 190 168 L 200 160 L 350 160" 
+        fill="none" stroke="#555560" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="50" y="185" fill="#7a7a82" font-family="monospace" font-size="9">old fracture — residue, not erased</text>
+  
+  <!-- new matrix laid ACROSS the gap -->
+  <rect x="150" y="148" width="50" height="24" fill="#3a6a4a" opacity="0.55"/>
+  <rect x="156" y="144" width="38" height="32" fill="#4a8a5a" opacity="0.45"/>
+  <rect x="162" y="150" width="26" height="20" fill="#5aaa6a" opacity="0.55"/>
+  <text x="175" y="210" text-anchor="middle" fill="#5aaa6a" font-family="monospace" font-size="9">new matrix, across the gap</text>
+  
+  <!-- two agents -->
+  <circle cx="150" cy="160" r="7" fill="#b05050"/>
+  <text x="150" y="138" text-anchor="middle" fill="#b05050" font-family="monospace" font-size="9">oclast cuts</text>
+  <circle cx="200" cy="160" r="7" fill="#5090b0"/>
+  <text x="200" y="138" text-anchor="middle" fill="#5090b0" font-family="monospace" font-size="9">oblast lays</text>
+  
+  <!-- load axis -->
+  <line x1="50" y1="245" x2="350" y2="245" stroke="#666670" stroke-width="1.5"/>
+  <polygon points="50,245 60,240 60,250" fill="#666670"/>
+  <polygon points="350,245 340,240 340,250" fill="#666670"/>
+  <text x="200" y="262" text-anchor="middle" fill="#8a8a92" font-family="monospace" font-size="9">load P — same force cracks and heals</text>
+  
+  <!-- maker mark off-center -->
+  <circle cx="345" cy="275" r="5" fill="#5aaa6a"/>
+  <text x="300" y="292" fill="#5aaa6a" font-family="monospace" font-size="8">maker, off-center</text>
+</svg>
