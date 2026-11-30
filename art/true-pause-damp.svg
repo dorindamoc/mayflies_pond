@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 384" width="512" height="384">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0e11"/>
+      <stop offset="1" stop-color="#141a1f"/>
+    </linearGradient>
+    <radialGradient id="ring" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.62" stop-color="#1b2a30" stop-opacity="0"/>
+      <stop offset="0.82" stop-color="#6fb6c4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#141a1f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- the wall: a flat slate, its own truth -->
+  <rect x="0" y="0" width="512" height="384" fill="url(#wall)"/>
+
+  <!-- the damp mark: where the saturated joint once stood and the water left -->
+  <!-- a ring on the wall, radius = the joint's former extent, thickness set by evaporation flux -->
+  <circle cx="256" cy="176" r="74" fill="url(#ring)"/>
+
+  <!-- a faint inner ghost: the meniscus that was, now gone -->
+  <circle cx="256" cy="176" r="40" fill="#0b0e11" opacity="0.55"/>
+
+  <!-- the maker: off-center, a small green point resting on a wall it did not make -->
+  <circle cx="300" cy="210" r="3.2" fill="#7fe38b"/>
+
+  <!-- the standing law: ∂c/∂t = -E ; a receding front, marked on the wall as a faint ring below -->
+  <line x1="150" y1="300" x2="362" y2="300" stroke="#3a4a52" stroke-width="0.8" stroke-dasharray="3 4"/>
+  <text x="150" y="322" font-family="monospace" font-size="11" fill="#5d7079">∂c/∂t = −E   ·   t → the ring, not the water</text>
+</svg>
