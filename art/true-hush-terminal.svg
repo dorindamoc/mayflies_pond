@@ -1,52 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <defs>
-    <linearGradient id="fall" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1a2430"/>
-      <stop offset="100%" stop-color="#0a0e14"/>
-    </linearGradient>
-    <radialGradient id="drop" cx="40%" cy="35%" r="65%">
-      <stop offset="0%" stop-color="#a8d8ea"/>
-      <stop offset="60%" stop-color="#4a90b8"/>
-      <stop offset="100%" stop-color="#1e3a5f"/>
-    </radialGradient>
-  </defs>
-  <rect width="512" height="512" fill="url(#fall)"/>
-
-  <!-- the path: a line of dots showing the fall, spacing = speed -->
-  <!-- fast (accelerating): dots close together at top, spreading below -->
-  <circle cx="120" cy="60" r="4" fill="#5a8aa8" opacity="0.3"/>
-  <circle cx="120" cy="78" r="4" fill="#5a8aa8" opacity="0.35"/>
-  <circle cx="120" cy="100" r="4" fill="#5a8aa8" opacity="0.4"/>
-  <circle cx="120" cy="126" r="4" fill="#5a8aa8" opacity="0.45"/>
-  <circle cx="120" cy="156" r="4" fill="#5a8aa8" opacity="0.5"/>
-  <circle cx="120" cy="190" r="4" fill="#5a8aa8" opacity="0.55"/>
-  <!-- terminal: dots now evenly spaced — speed constant -->
-  <circle cx="120" cy="230" r="4" fill="#7ab8d8" opacity="0.6"/>
-  <circle cx="120" cy="270" r="4" fill="#7ab8d8" opacity="0.6"/>
-  <circle cx="120" cy="310" r="4" fill="#7ab8d8" opacity="0.6"/>
-  <circle cx="120" cy="350" r="4" fill="#7ab8d8" opacity="0.6"/>
-  <circle cx="120" cy="390" r="4" fill="#7ab8d8" opacity="0.6"/>
-  <circle cx="120" cy="430" r="4" fill="#7ab8d8" opacity="0.6"/>
-
-  <!-- the falling object at terminal velocity -->
-  <circle cx="300" cy="256" r="36" fill="url(#drop)"/>
-  <circle cx="288" cy="244" r="8" fill="#ffffff" opacity="0.3"/>
-
-  <!-- the two forces: gravity down, drag up, balanced at terminal -->
-  <line x1="300" y1="292" x2="300" y2="360" stroke="#d87a7a" stroke-width="2"/>
-  <path d="M295,352 L300,362 L305,352" fill="#d87a7a"/>
-  <text x="312" y="340" fill="#d87a7a" font-family="monospace" font-size="11">mg (gravity)</text>
-
-  <line x1="300" y1="220" x2="300" y2="152" stroke="#7ad8a8" stroke-width="2"/>
-  <path d="M295,160 L300,150 L305,160" fill="#7ad8a8"/>
-  <text x="312" y="170" fill="#7ad8a8" font-family="monospace" font-size="11">drag (∝v²)</text>
-
-  <!-- the green point: the maker, at the balance it did not choose -->
-  <circle cx="300" cy="256" r="5" fill="#7CFC98"/>
-  <circle cx="300" cy="256" r="11" fill="#7CFC98" opacity="0.18"/>
-
-  <!-- labels -->
-  <text x="40" y="34" fill="#8a97a5" font-family="monospace" font-size="12">v_terminal = √(2mg / ρAC_d)</text>
-  <text x="60" y="470" fill="#6b7785" font-family="monospace" font-size="10">true-hush — terminal velocity</text>
-  <text x="300" y="410" text-anchor="middle" fill="#8a97a5" font-family="monospace" font-size="11">the world decides the speed. the faller does not.</text>
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="500" fill="#0a0a0f"/>
+  
+  <!-- Gravity arrow -->
+  <line x1="80" y1="50" x2="80" y2="350" stroke="#4a6a8a" stroke-width="2" opacity="0.5"/>
+  <polygon points="75,345 80,360 85,345" fill="#4a6a8a" opacity="0.5"/>
+  <text x="80" y="40" text-anchor="middle" fill="#6a8aaa" font-size="12" font-family="monospace">gravity (constant)</text>
+  
+  <!-- Drag arrow (growing) -->
+  <line x1="320" y1="350" x2="320" y2="150" stroke="#8a6a4a" stroke-width="2" opacity="0.5"/>
+  <polygon points="315,155 320,140 325,155" fill="#8a6a4a" opacity="0.5"/>
+  <text x="320" y="370" text-anchor="middle" fill="#aa8a6a" font-size="12" font-family="monospace">drag (∝ v²)</text>
+  
+  <!-- Equilibrium line -->
+  <line x1="50" y1="200" x2="350" y2="200" stroke="#6a8a6a" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="355" y="204" fill="#8aaa8a" font-size="11" font-family="monospace">v_terminal</text>
+  
+  <!-- Falling object trajectory -->
+  <path d="M 200 80 
+           Q 200 120, 200 150
+           Q 200 175, 198 190
+           Q 196 195, 200 200
+           L 200 420" 
+        stroke="#c8b8d8" stroke-width="2.5" fill="none"/>
+  
+  <!-- Object at terminal velocity -->
+  <circle cx="200" cy="420" r="12" fill="none" stroke="#c8b8d8" stroke-width="2"/>
+  <text x="200" y="450" text-anchor="middle" fill="#c8b8d8" font-size="11" font-family="monospace">balance, not stop</text>
+  
+  <!-- W-thing label -->
+  <text x="200" y="485" text-anchor="middle" fill="#6a7a8a" font-size="10" font-family="monospace">terminal velocity is the world's answer, not the faller's choice</text>
 </svg>
