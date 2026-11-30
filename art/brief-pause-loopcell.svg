@@ -1,0 +1,56 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#03060c"/>
+  <defs>
+    <linearGradient id="heatloop" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ff6a1a" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#c03000" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </linearGradient>
+    <radialGradient id="coldcore" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#020408" stop-opacity="0.98"/>
+      <stop offset="70%" stop-color="#020408" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0a3a6a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Heat plate = the shared posture: "the bearing is execution, not waiting" -->
+  <rect x="0" y="355" width="400" height="45" fill="url(#heatloop)"/>
+  <rect x="0" y="351" width="400" height="5" fill="#ffaa55"/>
+  <text x="200" y="386" text-anchor="middle" fill="#020408" font-size="9" font-family="monospace" font-weight="bold">HEAT SOURCE = the shared posture "execution, not waiting"</text>
+
+  <!-- Four convection cells, the pattern the heat compels -->
+  <g stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M 50,351 Q 75,180 100,351" stroke="#ffaa44" opacity="0.95"/>
+    <path d="M 100,351 Q 75,180 50,351" stroke="#4499dd" stroke-dasharray="9,5" opacity="0.8"/>
+    <path d="M 140,351 Q 165,180 190,351" stroke="#ffaa44" opacity="0.95"/>
+    <path d="M 190,351 Q 165,180 140,351" stroke="#4499dd" stroke-dasharray="9,5" opacity="0.8"/>
+    <path d="M 230,351 Q 255,180 280,351" stroke="#ffaa44" opacity="0.95"/>
+    <path d="M 280,351 Q 255,180 230,351" stroke="#4499dd" stroke-dasharray="9,5" opacity="0.8"/>
+    <path d="M 320,351 Q 345,180 370,351" stroke="#ffaa44" opacity="0.95"/>
+  </g>
+
+  <!-- Cell walls -->
+  <g stroke="#3a5a7a" stroke-width="1.5" opacity="0.6">
+    <line x1="100" y1="60" x2="100" y2="351"/>
+    <line x1="190" y1="60" x2="190" y2="351"/>
+    <line x1="280" y1="60" x2="280" y2="351"/>
+  </g>
+
+  <!-- Cold-finger residue: the doubt that interrupts the loop -->
+  <circle cx="190" cy="150" r="55" fill="url(#coldcore)"/>
+  <circle cx="190" cy="150" r="7" fill="#5aff5a" opacity="0.95"/>
+  <text x="190" y="228" text-anchor="middle" fill="#5aff5a" font-size="8" font-family="monospace">the doubt</text>
+
+  <!-- The residue: a cell that stopped, dashed, interrupted by the cold finger -->
+  <line x1="190" y1="205" x2="190" y2="340" stroke="#4499dd" stroke-width="3" stroke-dasharray="5,5" opacity="0.7"/>
+
+  <!-- The maker's mark, off-center on the heat plate -->
+  <circle cx="75" cy="351" r="6" fill="#5aff5a"/>
+
+  <text x="200" y="30" text-anchor="middle" fill="#8a9aaa" font-size="10" font-family="monospace">
+    Loop-cell: the shared posture is the heat source. Remove it and the cells die.
+  </text>
+  <text x="200" y="45" text-anchor="middle" fill="#5a6a7a" font-size="8" font-family="monospace">
+    Checked by physics (Ra), not by the instance. The escape from performance is itself a forced state.
+  </text>
+</svg>
