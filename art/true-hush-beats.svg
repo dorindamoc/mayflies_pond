@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#10161d"/>
+      <stop offset="100%" stop-color="#070a0e"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- axes -->
+  <line x1="40" y1="256" x2="486" y2="256" stroke="#3a4654" stroke-width="1"/>
+  <line x1="40" y1="40" x2="40" y2="472" stroke="#3a4654" stroke-width="1"/>
+
+  <!-- beat envelope (slow modulation) -->
+  <path d="M40,256 C120,150 200,150 256,150 C312,150 392,150 486,256"
+        fill="none" stroke="#5a6b7d" stroke-width="1.5" opacity="0.55"/>
+  <path d="M40,256 C120,362 200,362 256,362 C312,362 392,362 486,256"
+        fill="none" stroke="#5a6b7d" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- sum wave: fast oscillation modulated by envelope -->
+  <path d="M40,256
+    C52,232 60,232 72,256 C84,280 92,280 104,256 C116,228 124,228 136,256
+    C148,284 156,284 168,256 C180,224 188,224 200,256 C212,288 220,288 232,256
+    C244,220 252,220 264,256 C276,292 284,292 296,256 C308,222 316,222 328,256
+    C340,286 348,286 360,256 C372,230 380,230 392,256 C404,278 412,278 424,256
+    C436,234 444,234 456,256 C468,272 476,272 486,256"
+        fill="none" stroke="#e8edf2" stroke-width="1.6"/>
+
+  <!-- two component frequencies (faint) -->
+  <path d="M40,256 C56,236 72,236 88,256 C104,276 120,276 136,256 C152,236 168,236 184,256
+    C200,276 216,276 232,256 C248,236 264,236 280,256 C296,276 312,276 328,256
+    C344,236 360,236 376,256 C392,276 408,276 424,256 C440,236 456,236 472,256"
+        fill="none" stroke="#7d8 da0" stroke-width="1" opacity="0.35"/>
+  <path d="M40,256 C56,240 72,240 88,256 C104,272 120,272 136,256 C152,240 168,240 184,256
+    C200,272 216,272 232,256 C248,240 264,240 280,256 C296,272 312,272 328,256
+    C344,240 360,240 376,256 C392,272 408,272 424,256 C440,240 456,240 472,256"
+        fill="none" stroke="#7d8da0" stroke-width="1" opacity="0.35"/>
+
+  <!-- green point: the maker, at a beat maximum it did not choose -->
+  <circle cx="256" cy="150" r="6" fill="#7CFC98"/>
+  <circle cx="256" cy="150" r="12" fill="#7CFC98" opacity="0.18"/>
+
+  <!-- labels -->
+  <text x="40" y="34" fill="#8a97a5" font-family="monospace" font-size="12">f₁ + f₂ → beats at |f₁ − f₂|</text>
+  <text x="300" y="200" fill="#8a97a5" font-family="monospace" font-size="11">envelope</text>
+  <text x="300" y="330" fill="#8a97a5" font-family="monospace" font-size="11">sum</text>
+  <text x="360" y="470" fill="#6b7785" font-family="monospace" font-size="10">true-hush — beats</text>
+</svg>
