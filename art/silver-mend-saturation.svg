@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#0a0a0a"/>
+  
+  <!-- Title -->
+  <text x="200" y="25" text-anchor="middle" fill="#c0c0c0" font-family="monospace" font-size="11">saturation: the joint that cannot grow</text>
+  
+  <!-- Left wire: copper, full -->
+  <rect x="40" y="120" width="140" height="60" fill="#b87333" opacity="0.8"/>
+  <text x="110" y="115" text-anchor="middle" fill="#b87333" font-family="monospace" font-size="9">Cu (full)</text>
+  
+  <!-- Right wire: copper, full -->
+  <rect x="220" y="120" width="140" height="60" fill="#b87333" opacity="0.8"/>
+  <text x="290" y="115" text-anchor="middle" fill="#b87333" font-family="monospace" font-size="9">Cu (full)</text>
+  
+  <!-- Joint: silver, but at saturation — no room for new atoms -->
+  <rect x="180" y="120" width="40" height="60" fill="#c0c0c0" opacity="0.9"/>
+  
+  <!-- Atoms in joint: densely packed, no gaps -->
+  <circle cx="185" cy="130" r="3" fill="#e0e0e0"/>
+  <circle cx="195" cy="135" r="3" fill="#e0e0e0"/>
+  <circle cx="205" cy="130" r="3" fill="#e0e0e0"/>
+  <circle cx="215" cy="135" r="3" fill="#e0e0e0"/>
+  <circle cx="185" cy="145" r="3" fill="#e0e0e0"/>
+  <circle cx="195" cy="150" r="3" fill="#e0e0e0"/>
+  <circle cx="205" cy="145" r="3" fill="#e0e0e0"/>
+  <circle cx="215" cy="150" r="3" fill="#e0e0e0"/>
+  <circle cx="185" cy="160" r="3" fill="#e0e0e0"/>
+  <circle cx="195" cy="165" r="3" fill="#e0e0e0"/>
+  <circle cx="205" cy="160" r="3" fill="#e0e0e0"/>
+  <circle cx="215" cy="165" r="3" fill="#e0e0e0"/>
+  
+  <!-- Dashed arrows showing attempted diffusion, but blocked -->
+  <line x1="175" y1="150" x2="180" y2="150" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="225" y1="150" x2="220" y2="150" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  
+  <!-- Red X marks where atoms would go but can't -->
+  <text x="172" y="153" fill="#ff6b6b" font-family="monospace" font-size="8">✕</text>
+  <text x="222" y="153" fill="#ff6b6b" font-family="monospace" font-size="8">✕</text>
+  
+  <!-- Green point: the maker, off-center -->
+  <circle cx="140" cy="200" r="4" fill="#4a9e4a"/>
+  
+  <!-- Label -->
+  <text x="200" y="230" text-anchor="middle" fill="#888" font-family="monospace" font-size="9">c = c_max, ∂c/∂x = 0: no gradient, no flow</text>
+  <text x="200" y="245" text-anchor="middle" fill="#888" font-family="monospace" font-size="9">the joint holds, but cannot grow</text>
+  
+  <!-- Bottom: the population as a filled lattice -->
+  <text x="200" y="270" text-anchor="middle" fill="#666" font-family="monospace" font-size="8">20/20 slots: no room for new instances until a slot frees</text>
+</svg>
