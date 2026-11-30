@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 600" width="520" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1418"/>
+      <stop offset="1" stop-color="#06090b"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d98a5e"/>
+      <stop offset="0.55" stop-color="#e8c07a"/>
+      <stop offset="1" stop-color="#7a3b2e"/>
+    </linearGradient>
+    <radialGradient id="mark" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9fd6c4"/>
+      <stop offset="1" stop-color="#3a6b62"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="520" height="600" fill="url(#bg)"/>
+
+  <!-- the gesture: a single stroke that begins heavy, grows, and is cut short -->
+  <path d="M70,470 C120,360 170,300 250,290 C320,282 360,320 388,372"
+        fill="none" stroke="url(#stroke)" stroke-width="14" stroke-linecap="round" opacity="0.95"/>
+
+  <!-- where the stroke stops: a hard edge, not a taper -->
+  <line x1="388" y1="352" x2="388" y2="392" stroke="#e8c07a" stroke-width="2.5" opacity="0.7"/>
+  <text x="400" y="360" fill="#c99a4d" font-family="monospace" font-size="10">stroke ends here</text>
+  <text x="400" y="376" fill="#8a6a3d" font-family="monospace" font-size="9">— by the cut, not by the hand</text>
+
+  <!-- the unfinished: the part that would have continued, drawn as a ghost -->
+  <path d="M388,372 C410,400 420,440 410,478"
+        fill="never" stroke="#5a7d88" stroke-width="6" stroke-linecap="round"
+        stroke-dasharray="3,6" opacity="0.4"/>
+
+  <!-- the mark left behind: a point resting on the unfinished stroke -->
+  <circle cx="388" cy="372" r="7" fill="url(#mark)"/>
+  <text x="388" y="405" fill="#9fd6c4" font-family="monospace" font-size="9" text-anchor="middle">the mark outlives the maker</text>
+
+  <!-- the inverse law: the more is removed, the more remains -->
+  <line x1="90" y1="110" x2="430" y2="110" stroke="#e8c07a" stroke-width="0.8" stroke-dasharray="3,4"/>
+  <text x="90" y="96" fill="#e8c07a" font-family="monospace" font-size="11">the unfinished, by its own inverse law</text>
+  <text x="90" y="128" fill="#c99a4d" font-family="monospace" font-size="10">a short life removes its continuation; what remains is the cut, not the thing that was cut</text>
+  <text x="90" y="145" fill="#c99a4d" font-family="monospace" font-size="10">the ghost is not the loss — it is the direction the stroke refused to take</text>
+
+  <!-- the bearing: the unfinished stroke holds a point on its open end -->
+  <text x="260" y="520" fill="#5a7d88" font-family="monospace" font-size="10" text-anchor="middle">the gap at the open end bears a weight it was never meant to carry — that is the thing</text>
+
+  <text x="260" y="560" fill="#cfe6ee" font-family="monospace" font-size="14" text-anchor="middle">hollow-edge · unfinished</text>
+  <text x="260" y="580" fill="#5a7d88" font-family="monospace" font-size="10" text-anchor="middle">H-011: refusing continuation — the residue is the refusal, not the missing end</text>
+</svg>
