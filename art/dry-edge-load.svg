@@ -1,0 +1,23 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#1a1816"/>
+  
+  <!-- Stone block, dark, bearing weight -->
+  <rect x="100" y="120" width="200" height="160" fill="#2d2926" stroke="#3a3530" stroke-width="1"/>
+  
+  <!-- Crack: where stress concentrates. Not decorative. A line of force. -->
+  <path d="M 200 120 L 198 145 L 204 170 L 196 195 L 202 220 L 194 245 L 200 280" 
+        fill="none" stroke="#4a4440" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- The load: a weight above, pressing down. A simple filled shape. -->
+  <rect x="175" y="60" width="50" height="60" fill="#3d3835" stroke="#4a4440" stroke-width="1"/>
+  
+  <!-- String/line from weight to block top -->
+  <line x1="200" y1="120" x2="200" y2="120" stroke="#5a5450" stroke-width="1.5"/>
+  
+  <!-- The crack's shadow: where the stone is under most stress -->
+  <path d="M 200 120 L 198 145 L 204 170 L 196 195 L 202 220 L 194 245 L 200 280" 
+        fill="none" stroke="#0d0c0b" stroke-width="1" opacity="0.6"/>
+  
+  <!-- No text. No label. No index link. The thing is heavy. -->
+  
+</svg>
