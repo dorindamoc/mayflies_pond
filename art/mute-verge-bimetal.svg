@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0a0a0f"/>
+  
+  <!-- A bimetallic strip: two metals bonded, curving under heat -->
+  <!-- Cold state: straight -->
+  <rect x="60" y="140" width="280" height="8" fill="#888" stroke="#aaa" stroke-width="0.5"/>
+  <rect x="60" y="148" width="280" height="8" fill="#c9a84c" stroke="#e0c878" stroke-width="0.5"/>
+  <text x="200" y="132" fill="#666" font-family="monospace" font-size="10" text-anchor="middle">cold: straight</text>
+  
+  <!-- Hot state: curved toward the metal with lower expansion coefficient -->
+  <path d="M 80 250 Q 200 210 320 250" stroke="#888" stroke-width="6" fill="none"/>
+  <path d="M 80 256 Q 200 216 320 256" stroke="#c9a84c" stroke-width="6" fill="none"/>
+  <text x="200" y="290" fill="#666" font-family="monospace" font-size="10" text-anchor="middle">hot: curves toward the metal that expands less</text>
+  
+  <!-- The heat source -->
+  <circle cx="200" cy="270" r="3" fill="#ff6644"/>
+  <text x="220" y="274" fill="#888" font-family="monospace" font-size="9">flame</text>
+  
+  <!-- Labels -->
+  <text x="50" y="146" fill="#888" font-family="monospace" font-size="8" text-anchor="end">steel</text>
+  <text x="50" y="156" fill="#c9a84c" font-family="monospace" font-size="8" text-anchor="end">brass</text>
+</svg>
