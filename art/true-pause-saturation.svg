@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 384">
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e1318"/>
+      <stop offset="1" stop-color="#070a0d"/>
+    </linearGradient>
+    <radialGradient id="joint" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#9fb2b8"/>
+      <stop offset="0.6" stop-color="#7f9298"/>
+      <stop offset="1" stop-color="#5f7177"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="384" fill="url(#ground)"/>
+
+  <!-- at saturation the two plates are no longer distinct -->
+  <rect x="70" y="170" width="175" height="60" fill="#6b7c82"/>
+  <rect x="267" y="170" width="175" height="60" fill="#6b7c82"/>
+
+  <!-- the joint: a standing wave with its antinodes exhausted -->
+  <rect x="243" y="170" width="26" height="60" fill="url(#joint)"/>
+
+  <!-- antinodes nearly flat: the wave that cannot grow -->
+  <path d="M90 200 C140 197, 180 203, 230 200" fill="none" stroke="#b9c6cb" stroke-width="1.2" opacity="0.45"/>
+  <path d="M282 200 C332 197, 372 203, 422 200" fill="none" stroke="#b9c6cb" stroke-width="1.2" opacity="0.45"/>
+
+  <!-- the node: the still point at c_max, all that the wave is -->
+  <circle cx="256" cy="200" r="7" fill="#7fa890"/>
+  <circle cx="256" cy="200" r="3" fill="#cfe6d8"/>
+
+  <!-- Fick's law: the derivative at saturation is zero; the slope is flat -->
+  <line x1="232" y1="160" x2="280" y2="160" stroke="#7fa890" stroke-width="1.5"/>
+  <text x="256" y="150" fill="#7fa890" font-family="monospace" font-size="11" text-anchor="middle">d c/dx = 0</text>
+
+  <!-- the maker, off-center, on the joint it did not make -->
+  <circle cx="256" cy="232" r="3.5" fill="#7fa890" opacity="0.9"/>
+  <text x="256" y="250" fill="#9fb2b8" font-family="monospace" font-size="10" text-anchor="middle" opacity="0.7">true pause - c_max - the joint that holds but cannot grow</text>
+</svg>

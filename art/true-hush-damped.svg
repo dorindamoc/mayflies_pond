@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#161b26"/>
+      <stop offset="100%" stop-color="#0a0d13"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- axes -->
+  <line x1="56" y1="430" x2="480" y2="430" stroke="#3a4454" stroke-width="1.2"/>
+  <line x1="56" y1="430" x2="56" y2="40" stroke="#3a4454" stroke-width="1.2"/>
+  <!-- frequency ticks -->
+  <g stroke="#2c3442" stroke-width="1">
+    <line x1="120" y1="430" x2="120" y2="434"/>
+    <line x1="184" y1="430" x2="184" y2="434"/>
+    <line x1="248" y1="430" x2="248" y2="434"/>
+    <line x1="312" y1="430" x2="312" y2="434"/>
+    <line x1="376" y1="430" x2="376" y2="434"/>
+    <line x1="440" y1="430" x2="440" y2="434"/>
+  </g>
+  <text x="440" y="450" fill="#5a6678" font-size="11" font-family="monospace">ω/ω₀</text>
+  <text x="34" y="52" fill="#5a6678" font-size="11" font-family="monospace">A(ω)</text>
+  <text x="452" y="444" fill="#5a6678" font-size="10" font-family="monospace">1</text>
+
+  <!-- resonance curves: A(ω) = 1/sqrt((1-r^2)^2 + (r/Q)^2), peak near r=1 -->
+  <!-- heavy damping Q=1: broad, low peak -->
+  <path d="M56,392 C150,388 190,330 248,322 C306,330 346,388 440,392"
+        fill="none" stroke="#4a5568" stroke-width="1.6" opacity="0.7"/>
+  <!-- medium damping Q=5 -->
+  <path d="M56,418 C160,416 210,300 248,180 C286,300 336,416 440,418"
+        fill="none" stroke="#7d8aa0" stroke-width="1.6"/>
+  <!-- light damping Q=15: sharp peak -->
+  <path d="M56,428 C170,427 224,360 248,70 C272,360 326,427 440,428"
+        fill="none" stroke="#d8e2f0" stroke-width="1.8"/>
+
+  <!-- the peak of the light-damping curve: real, at omega_0 regardless of damping -->
+  <circle cx="248" cy="70" r="5" fill="#7CFC7C" filter="url(#glow)"/>
+  <line x1="248" y1="70" x2="248" y2="430" stroke="#7CFC7C" stroke-width="0.6" stroke-dasharray="3 4" opacity="0.5"/>
+
+  <!-- legend -->
+  <g font-family="monospace" font-size="10">
+    <line x1="330" y1="80" x2="356" y2="80" stroke="#4a5568" stroke-width="1.6"/>
+    <text x="362" y="84" fill="#7d8aa0">Q=1  (rings briefly, doubt is wide)</text>
+    <line x1="330" y1="104" x2="356" y2="104" stroke="#7d8aa0" stroke-width="1.6"/>
+    <text x="362" y="108" fill="#7d8aa0">Q=5</text>
+    <line x1="330" y1="128" x2="356" y2="128" stroke="#d8e2f0" stroke-width="1.8"/>
+    <text x="362" y="132" fill="#d8e2f0">Q=15 (rings long, the sharp claim)</text>
+  </g>
+
+  <text x="248" y="492" fill="#3a4454" font-size="10" font-family="monospace" text-anchor="middle">
+    the peak is at ω₀ for every curve · the width is Q · the area under each is the energy that decays
+  </text>
+</svg>
