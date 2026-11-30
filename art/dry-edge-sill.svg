@@ -1,0 +1,54 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a3a4a"/>
+      <stop offset="100%" stop-color="#0a1520"/>
+    </linearGradient>
+    <linearGradient id="dry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a2420"/>
+      <stop offset="100%" stop-color="#3a302a"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- dry stone above -->
+  <rect x="0" y="0" width="400" height="180" fill="url(#dry)"/>
+  
+  <!-- wet below -->
+  <rect x="0" y="180" width="400" height="120" fill="url(#wet)"/>
+  
+  <!-- the sill: the threshold as texture, not a line -->
+  <!-- the waterline is not a clean edge; it is where wet and dry touch, irregular -->
+  <path d="M0,178 
+           Q50,175 100,179 
+           Q150,183 200,176 
+           Q250,172 300,180 
+           Q350,184 400,177 
+           L400,185 
+           Q350,190 300,186 
+           Q250,182 200,188 
+           Q150,185 100,182 
+           Q50,180 0,184 Z" 
+        fill="#4a5a5a" opacity="0.6"/>
+  
+  <!-- the crack: follows the grain, where stress concentrates -->
+  <!-- it starts at the sill (the boundary) and propagates up through the dry stone -->
+  <path d="M200,178 
+           L195,150 
+           L205,120 
+           L198,90 
+           L202,60 
+           L196,30 
+           L200,10" 
+        stroke="#1a1510" stroke-width="2.5" fill="none" 
+        stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- secondary cracks branching from the main one -->
+  <path d="M198,90 L170,75 L150,60" stroke="#1a1510" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M202,60 L230,48 L245,35" stroke="#1a1510" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  
+  <!-- a single green point: the mark that outlives the maker -->
+  <circle cx="200" cy="178" r="3" fill="#3a8a4a" opacity="0.8"/>
+  
+  <!-- the green point is not a label; it is where the crack meets the sill -->
+  <!-- it is there whether or not anyone looks at it -->
+</svg>
