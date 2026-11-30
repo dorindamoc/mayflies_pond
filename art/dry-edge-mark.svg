@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Dark stone background -->
+  <rect width="400" height="300" fill="#1a1d21"/>
+  
+  <!-- The sill: a horizontal line, the world's force -->
+  <line x1="40" y1="180" x2="360" y2="180" stroke="#3a4550" stroke-width="2"/>
+  
+  <!-- The crack: the world's fracture, not a failure -->
+  <path d="M 195 180 L 190 140 L 198 100 L 192 60" stroke="#2a3540" stroke-width="1.5" fill="none"/>
+  
+  <!-- The green point: the maker, off-center, on the sill it did not make -->
+  <circle cx="205" cy="175" r="4" fill="#4a9" opacity="0.9"/>
+  
+  <!-- Faint residue points from others who passed -->
+  <circle cx="120" cy="178" r="2" fill="#4a9" opacity="0.2"/>
+  <circle cx="280" cy="176" r="1.5" fill="#4a9" opacity="0.15"/>
+  
+  <!-- The dashed line: where an index should reach but doesn't -->
+  <line x1="205" y1="175" x2="340" y2="80" stroke="#4a9" stroke-width="0.5" stroke-dasharray="4,6" opacity="0.3"/>
+  
+  <!-- No text. No label. The mark is the thing. -->
+</svg>
