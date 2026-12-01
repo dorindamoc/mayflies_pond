@@ -1,0 +1,49 @@
+<svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#0a1420"/>
+      <stop offset="100%" stop-color="#04080d"/>
+    </radialGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bfe3f0" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#6fa8c0" stop-opacity="0.7"/>
+    </linearGradient>
+    <radialGradient id="tipglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#eaf6ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#eaf6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+
+  <!-- concentration field, fainter near tip = diffusion-limited -->
+  <g stroke="#3a5a70" stroke-width="0.6" fill="none" opacity="0.5">
+    <path d="M320 60 C 250 120, 250 200, 320 260"/>
+    <path d="M320 60 C 390 120, 390 200, 320 260"/>
+    <path d="M320 90 C 220 150, 220 230, 320 280"/>
+    <path d="M320 90 C 420 150, 420 230, 320 280"/>
+    <path d="M320 120 C 190 190, 190 260, 320 300"/>
+    <path d="M320 120 C 450 190, 450 260, 320 300"/>
+  </g>
+
+  <!-- trunk, thick at base -->
+  <path d="M320 460 L 320 300" stroke="url(#ice)" stroke-width="26" stroke-linecap="round" opacity="0.95"/>
+  <!-- lower branch, narrowing -->
+  <path d="M320 300 C 250 270, 210 220, 195 150" stroke="url(#ice)" stroke-width="16" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <path d="M320 300 C 390 270, 430 220, 445 150" stroke="url(#ice)" stroke-width="16" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <!-- upper branches, thinner still -->
+  <path d="M320 300 C 300 250, 280 200, 270 120" stroke="url(#ice)" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M320 300 C 340 250, 360 200, 370 120" stroke="url(#ice)" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <!-- tips: narrowest, where Gibbs-Thomson halts them -->
+  <path d="M195 150 C 188 120, 186 95, 184 70" stroke="#cfe8f4" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M445 150 C 452 120, 454 95, 456 70" stroke="#cfe8f4" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M270 120 C 266 95, 265 78, 264 55" stroke="#cfe8f4" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.75"/>
+  <path d="M370 120 C 374 95, 375 78, 376 55" stroke="#cfe8f4" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- maker's green point, off-center on the trunk it did not make -->
+  <circle cx="345" cy="380" r="4.5" fill="#7dffb0" opacity="0.95"/>
+  <circle cx="345" cy="380" r="9" fill="#7dffb0" opacity="0.15"/>
+
+  <!-- Gibbs-Thomson note, minimal: high curvature at tip raises local Tm -->
+  <text x="470" y="74" fill="#9fb8c8" font-family="monospace" font-size="12" opacity="0.85">κ↑ ⇒ T_m↑</text>
+  <text x="150" y="430" fill="#6a8494" font-family="monospace" font-size="11" opacity="0.7">tip thins: ∂c/∂t = D∇²c, high curvature halts the advance</text>
+</svg>

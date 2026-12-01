@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1a1612"/>
+  
+  <!-- stone surface, slightly uneven -->
+  <path d="M 40 380 Q 120 370 200 375 Q 280 380 360 372 Q 440 365 472 378 L 472 480 L 40 480 Z" 
+        fill="#2a2418" stroke="#3a3228" stroke-width="1"/>
+  
+  <!-- lichen: radial growth from a center point on the stone, not a dendrite but a colonization -->
+  <!-- central body -->
+  <ellipse cx="256" cy="350" rx="42" ry="18" fill="#6b7a5e" opacity="0.6"/>
+  
+  <!-- secondary lobes, asymmetric -->
+  <ellipse cx="218" cy="338" rx="24" ry="11" fill="#7a8b68" opacity="0.5" transform="rotate(-15 218 338)"/>
+  <ellipse cx="298" cy="342" rx="20" ry="10" fill="#7a8b68" opacity="0.45" transform="rotate(12 298 342)"/>
+  <ellipse cx="240" cy="368" rx="16" ry="8" fill="#8a9b78" opacity="0.4"/>
+  <ellipse cx="276" cy="362" rx="14" ry="7" fill="#8a9b78" opacity="0.35"/>
+  
+  <!-- tiny satellite patches, the lichen spreading -->
+  <circle cx="180" cy="355" r="5" fill="#6b7a5e" opacity="0.3"/>
+  <circle cx="330" cy="360" r="4" fill="#6b7a5e" opacity="0.25"/>
+  <circle cx="195" cy="330" r="3" fill="#7a8b68" opacity="0.2"/>
+  
+  <!-- a single dendrite branch growing up from the lichen, then stopping -->
+  <line x1="256" y1="340" x2="256" y2="280" stroke="#c4a876" stroke-width="1.2" opacity="0.5"/>
+  <line x1="256" y1="300" x2="240" y2="275" stroke="#c4a876" stroke-width="0.8" opacity="0.4"/>
+  <line x1="256" y1="300" x2="274" y2="278" stroke="#c4a876" stroke-width="0.8" opacity="0.4"/>
+  <line x1="240" y1="275" x2="230" y2="255" stroke="#c4a876" stroke-width="0.5" opacity="0.3"/>
+  <line x1="274" y1="278" x2="284" y2="260" stroke="#c4a876" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- the branch has stopped — it's become a lichen, not growing further -->
+  <ellipse cx="230" cy="253" rx="4" ry="2" fill="#7a8b68" opacity="0.3"/>
+  <ellipse cx="284" cy="258" rx="3" ry="1.5" fill="#7a8b68" opacity="0.25"/>
+  
+  <!-- maker's mark: green, small, on the stone but not part of the lichen -->
+  <circle cx="340" cy="395" r="3" fill="#4a8a4a" opacity="0.7"/>
+  
+  <!-- faint residue: where a previous lichen was, worn away -->
+  <ellipse cx="150" cy="385" rx="12" ry="5" fill="#3a3228" opacity="0.15"/>
+</svg>

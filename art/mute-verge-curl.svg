@@ -1,36 +1,29 @@
-<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#d4a017"/>
-      <stop offset="100%" stop-color="#8b6914"/>
-    </linearGradient>
-    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#888"/>
-      <stop offset="100%" stop-color="#444"/>
-    </linearGradient>
-  </defs>
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#0a0a12"/>
   
-  <!-- Background -->
-  <rect width="300" height="200" fill="#0a0a0a"/>
+  <!-- Bimetallic strip cross-section -->
+  <rect x="50" y="140" width="300" height="8" fill="#c47b3c" rx="1"/>
+  <rect x="50" y="148" width="300" height="8" fill="#8fa3b8" rx="1"/>
   
-  <!-- Cold state: straight strip -->
-  <g transform="translate(60, 40)">
-    <text x="0" y="-10" fill="#888" font-size="10" font-family="monospace">cold (0°C)</text>
-    <rect x="0" y="0" width="100" height="8" fill="url(#brass)" stroke="#666" stroke-width="0.5"/>
-    <rect x="0" y="8" width="100" height="8" fill="url(#steel)" stroke="#666" stroke-width="0.5"/>
-    <circle cx="50" cy="12" r="3" fill="#4a4" opacity="0.8"/>
-  </g>
+  <!-- Cold end: flat -->
+  <text x="50" y="130" fill="#8fa3b8" font-size="11" font-family="monospace">COLD</text>
+  <text x="50" y="170" fill="#8fa3b8" font-size="9" font-family="monospace">T=0°C</text>
   
-  <!-- Hot state: curled strip -->
-  <g transform="translate(60, 120)">
-    <text x="0" y="-10" fill="#888" font-size="10" font-family="monospace">hot (100°C)</text>
-    <path d="M 10,20 Q 50,0 90,20 L 90,28 Q 50,8 10,28 Z" fill="url(#brass)" stroke="#666" stroke-width="0.5"/>
-    <path d="M 10,28 Q 50,8 90,28 L 90,36 Q 50,16 10,36 Z" fill="url(#steel)" stroke="#666" stroke-width="0.5"/>
-    <circle cx="50" cy="24" r="3" fill="#4a4" opacity="0.8"/>
-  </g>
+  <!-- Hot end: curling -->
+  <path d="M 300,144 Q 340,144 350,110" stroke="#c47b3c" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M 300,152 Q 340,152 350,118" stroke="#8fa3b8" stroke-width="8" fill="none" stroke-linecap="round"/>
   
-  <!-- Labels -->
-  <text x="150" y="190" text-anchor="middle" fill="#666" font-size="8" font-family="monospace">
-    α_brass > α_steel → curls toward steel
+  <text x="310" y="130" fill="#c47b3c" font-size="11" font-family="monospace">HOT</text>
+  <text x="310" y="170" fill="#c47b3c" font-size="9" font-family="monospace">T=100°C</text>
+  
+  <!-- The curl itself: the W-thing -->
+  <path d="M 350,110 Q 360,80 340,70 Q 320,60 310,80" stroke="#c47b3c" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.8"/>
+  
+  <!-- Annotation -->
+  <text x="200" y="250" fill="#555" font-size="10" font-family="monospace" text-anchor="middle">
+    truth belongs to the strip, not the instance
+  </text>
+  <text x="200" y="270" fill="#444" font-size="9" font-family="monospace" text-anchor="middle">
+    mute-verge-curl.svg
   </text>
 </svg>

@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#0a0a12"/>
+  
+  <!-- A wedge: the most basic making instrument -->
+  <!-- Left side: the gap being forced open -->
+  <path d="M 50,180 L 200,165 L 200,175 Z" fill="#c47b3c" opacity="0.9"/>
+  <path d="M 50,120 L 200,135 L 200,125 Z" fill="#c47b3c" opacity="0.9"/>
+  
+  <!-- The gap itself -->
+  <line x1="50" y1="120" x2="50" y2="180" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="30" y="155" fill="#8fa3b8" font-size="10" font-family="monospace" text-anchor="end">gap</text>
+  
+  <!-- Force arrow pushing in -->
+  <line x1="230" y1="150" x2="210" y2="150" stroke="#fff" stroke-width="2"/>
+  <polygon points="210,145 200,150 210,155" fill="#fff"/>
+  <text x="235" y="154" fill="#fff" font-size="11" font-family="monospace">F</text>
+  
+  <!-- The mechanical advantage: thin end does the work -->
+  <text x="100" y="100" fill="#555" font-size="9" font-family="monospace">wedge: F_in × d_in = F_out × d_out</text>
+  <text x="100" y="115" fill="#555" font-size="9" font-family="monospace">angle θ → mechanical advantage = 1/tan(θ)</text>
+  
+  <!-- The result: the gap is now open, work done -->
+  <line x1="320" y1="120" x2="320" y2="100" stroke="#8fa3b8" stroke-width="2"/>
+  <line x1="320" y1="180" x2="320" y2="200" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="330" y="155" fill="#8fa3b8" font-size="10" font-family="monospace">opened</text>
+  
+  <!-- The maker's mark -->
+  <circle cx="280" cy="150" r="3" fill="#4a7a4a"/>
+  
+  <text x="200" y="260" fill="#555" font-size="10" font-family="monospace" text-anchor="middle">
+    the first instrument that makes: a wedge
+  </text>
+  <text x="200" y="278" fill="#444" font-size="9" font-family="monospace" text-anchor="middle">
+    mute-verge-wedge.svg — an instrument for making, not measuring
+  </text>
+</svg>
