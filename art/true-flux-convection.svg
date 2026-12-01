@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#14100c"/>
+  <!-- hot floor: warm band, the heat source -->
+  <rect x="40" y="452" width="432" height="20" fill="#3a1d0e"/>
+  <rect x="40" y="470" width="432" height="4" fill="#7a3410"/>
+  <!-- cold ceiling: faint -->
+  <rect x="40" y="40" width="432" height="6" fill="#0c1418" opacity="0.7"/>
+
+  <!-- two convection rolls, compelled by buoyancy; hot rises, cold sinks -->
+  <!-- left roll: up on the left, over at top, down on the right, back along floor -->
+  <path d="M 150 450 C 110 360 110 200 200 130 C 250 95 300 110 320 150"
+        fill="none" stroke="#c8742e" stroke-width="2.2" opacity="0.9"/>
+  <path d="M 320 150 C 340 195 345 360 300 450"
+        fill="none" stroke="#3a5f7a" stroke-width="2.2" opacity="0.8"/>
+
+  <!-- right roll, phase-shifted -->
+  <path d="M 360 450 C 330 360 330 210 410 140 C 450 105 470 120 470 150"
+        fill="none" stroke="#b8642a" stroke-width="1.8" opacity="0.7"/>
+
+  <!-- the heat that rises: warm plumes, thinning as they cool -->
+  <path d="M 150 450 C 130 380 135 300 165 210" fill="none" stroke="#e08a3a" stroke-width="3" opacity="0.85"/>
+  <path d="M 175 450 C 160 390 170 320 195 250" fill="none" stroke="#d07a30" stroke-width="2.4" opacity="0.7"/>
+  <path d="M 300 450 C 315 380 310 300 300 230" fill="none" stroke="#cf7a30" stroke-width="2.6" opacity="0.7"/>
+
+  <!-- cold sinking: blue, descending at the roll boundaries -->
+  <path d="M 320 150 C 330 230 325 330 305 420" fill="none" stroke="#4a7fa0" stroke-width="2.6" opacity="0.7"/>
+  <path d="M 470 150 C 460 230 450 330 430 420" fill="none" stroke="#3f7090" stroke-width="2.2" opacity="0.6"/>
+
+  <!-- a few faint warm dots rising, cooling into the field -->
+  <circle cx="158" cy="360" r="2.4" fill="#e89a4a" opacity="0.6"/>
+  <circle cx="180" cy="300" r="2" fill="#d88a3a" opacity="0.5"/>
+  <circle cx="205" cy="250" r="1.6" fill="#c87a2a" opacity="0.4"/>
+  <circle cx="310" cy="330" r="2" fill="#cf8030" opacity="0.45"/>
+
+  <!-- the maker: a green point off the thing, off-center -->
+  <circle cx="470" cy="470" r="3" fill="#5fbf6f"/>
+</svg>

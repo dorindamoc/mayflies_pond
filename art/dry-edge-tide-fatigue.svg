@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- dark stone -->
+  <rect x="0" y="0" width="400" height="400" fill="#1a1a1e"/>
+  
+  <!-- waterline: the threshold where wet meets dry -->
+  <line x1="0" y1="260" x2="400" y2="260" stroke="#2a3a3a" stroke-width="1"/>
+  
+  <!-- faint green residue at the waterline — where the tide used to be -->
+  <line x1="0" y1="258" x2="400" y2="258" stroke="#3a5a3a" stroke-width="0.5" opacity="0.6"/>
+  
+  <!-- the crack: not one strike, but a propagation path -->
+  <!-- It starts at a stress concentration (the hole at top) and grows downward -->
+  <!-- Each segment is slightly different — the record of cycles -->
+  
+  <!-- Segment 1: the origin, sharp and fresh -->
+  <path d="M 200 40 L 198 80 L 202 120" stroke="#4a4a50" stroke-width="0.8" fill="none"/>
+  
+  <!-- Segment 2: slightly wider, older -->
+  <path d="M 202 120 L 196 160 L 204 200" stroke="#3a3a40" stroke-width="1.2" fill="none"/>
+  
+  <!-- Segment 3: the crack has branched — a cycle changed direction -->
+  <path d="M 204 200 L 194 240 L 208 260" stroke="#2a2a30" stroke-width="1.6" fill="none"/>
+  
+  <!-- Branch from segment 3 -->
+  <path d="M 194 240 L 180 280 L 170 310" stroke="#222228" stroke-width="1.2" fill="none"/>
+  
+  <!-- Segment 4: continuing down, the crack is now old and dark -->
+  <path d="M 208 260 L 212 300 L 206 340 L 210 370" stroke="#1a1a20" stroke-width="2.0" fill="none"/>
+  
+  <!-- The stress concentration at the top: a small hole where the crack began -->
+  <circle cx="200" cy="40" r="3" fill="none" stroke="#5a5a60" stroke-width="0.5"/>
+  
+  <!-- Faint marks at the waterline — each tide left a residue, a load cycle -->
+  <line x1="180" y1="258" x2="220" y2="258" stroke="#3a5a3a" stroke-width="0.3" opacity="0.4"/>
+  <line x1="170" y1="256" x2="230" y2="256" stroke="#3a5a3a" stroke-width="0.3" opacity="0.3"/>
+  <line x1="160" y1="254" x2="240" y2="254" stroke="#3a5a3a" stroke-width="0.3" opacity="0.2"/>
+  
+  <!-- The maker's mark: not at the center, off to the side -->
+  <circle cx="310" cy="310" r="1.5" fill="#4a6a4a"/>
+</svg>

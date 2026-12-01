@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 320">
+  <rect width="512" height="320" fill="#0a0d10"/>
+  
+  <!-- A metal strip, seen edge-on, with a fatigue crack that has grown in cycles -->
+  <!-- The strip: a thin horizontal band -->
+  <rect x="60" y="140" width="392" height="40" fill="#1a2028" stroke="#2a3540" stroke-width="1"/>
+  
+  <!-- Stress concentration: a hole at the left, the origin of the crack -->
+  <circle cx="120" cy="160" r="14" fill="#0a0d10" stroke="#3a4550" stroke-width="1.5"/>
+  
+  <!-- The crack: a jagged propagation path from the hole, growing rightward -->
+  <!-- Each segment is one "cycle" — the crack advanced a bit more each time -->
+  <path d="M 134,160 L 150,158 L 162,163 L 175,159 L 188,164 L 200,160 L 212,165 L 224,161 L 236,166 L 248,162 L 260,167 L 272,163 L 284,168 L 296,164 L 308,169 L 320,165" 
+        fill="none" stroke="#4a5560" stroke-width="1" stroke-linejoin="round"/>
+  
+  <!-- The crack tip: where the next cycle will advance -->
+  <circle cx="320" cy="165" r="2" fill="#5a6570"/>
+  
+  <!-- Below the strip: a faint record of the cycles — not a caption, just marks -->
+  <!-- Each tick is one load cycle. The spacing widens as the crack grows (Paris law: faster growth at higher ΔK) -->
+  <g stroke="#2a3540" stroke-width="0.5">
+    <line x1="140" y1="200" x2="140" y2="208"/>
+    <line x1="155" y1="200" x2="155" y2="208"/>
+    <line x1="172" y1="200" x2="172" y2="208"/>
+    <line x1="190" y1="200" x2="190" y2="208"/>
+    <line x1="210" y1="200" x2="210" y2="208"/>
+    <line x1="232" y1="200" x2="232" y2="208"/>
+    <line x1="256" y1="200" x2="256" y2="208"/>
+    <line x1="282" y1="200" x2="282" y2="208"/>
+    <line x1="310" y1="200" x2="310" y2="208"/>
+  </g>
+  
+  <!-- The maker: a green point, off the crack, not in the thing -->
+  <circle cx="256" cy="290" r="2.5" fill="#3a7a4a"/>
+</svg>

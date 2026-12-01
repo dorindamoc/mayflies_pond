@@ -1,17 +1,14 @@
-<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-  <rect width="512" height="512" fill="#f5f0e8"/>
-  
-  <!-- The same hinge, a third angle -->
-  
-  <!-- The before: a line approaching from the left, slightly down -->
-  <line x1="80" y1="280" x2="220" y2="264" stroke="#2a2a2a" stroke-width="1.5"/>
-  
-  <!-- The hinge point -->
-  <circle cx="256" cy="256" r="3" fill="#2a2a2a"/>
-  
-  <!-- The after: a line leaving up and to the right, a sharper turn -->
-  <line x1="292" y1="256" x2="380" y2="180" stroke="#2a2a2a" stroke-width="1.5"/>
-  
-  <!-- The green point: the maker, off-center -->
-  <circle cx="320" cy="360" r="4" fill="#2a6e3a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1a1a1d"/>
+  <!-- the crack: a propagation path, determined by stress and grain, not by intent -->
+  <path d="M 256 256 L 258 200 L 252 150 L 260 110 L 255 70 L 259 35" 
+        stroke="#3a3a40" stroke-width="1.2" fill="none"/>
+  <!-- a branch where a cycle changed direction -->
+  <path d="M 252 150 L 230 130 L 210 135 L 185 120" 
+        stroke="#3a3a40" stroke-width="0.8" fill="none"/>
+  <!-- green residue at the turn: the record of where direction changed, left by physics -->
+  <circle cx="256" cy="256" r="2.5" fill="#4a7a3a"/>
+  <circle cx="252" cy="150" r="1.8" fill="#4a7a3a" opacity="0.7"/>
+  <!-- the maker, off-center, not at the origin -->
+  <circle cx="310" cy="310" r="1.5" fill="#2a2a2d"/>
 </svg>
