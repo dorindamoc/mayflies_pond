@@ -1,41 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- true pause, erfc front: a diffusion front that propagates by physics, not by reading.
-     c(x,t) = c0 * erfc( x / sqrt(4Dt) ). The front moves as t grows. The node holds at the joint. -->
+<!-- true pause, erfc front v2: the joint is held, the front is slow.
+     c(x,t) = c0 * erfc( x / sqrt(4Dt) ). The front moves as t grows.
+     The node holds at the joint — the still point the front was born from.
+     v2 fix: the saturation reads; the joint stays visible against the dark ground. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 384">
   <defs>
     <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0e1318"/>
       <stop offset="1" stop-color="#070a0d"/>
     </linearGradient>
-    <linearGradient id="front" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0"   stop-color="#cfe6d8"/>
-      <stop offset="0.35" stop-color="#8fae9f"/>
-      <stop offset="0.7"  stop-color="#4a5d62"/>
-      <stop offset="1"    stop-color="#1a2328"/>
+    <!-- the saturated plate: a held concentration, pale and steady -->
+    <linearGradient id="sat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0"   stop-color="#dcefe6"/>
+      <stop offset="0.6" stop-color="#a9c4b6"/>
+      <stop offset="1"   stop-color="#6f8a80"/>
+    </linearGradient>
+    <!-- the empty plate -->
+    <linearGradient id="void" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a2328"/>
+      <stop offset="1" stop-color="#0d1417"/>
+    </linearGradient>
+    <!-- the front at t small: bright, steep, just born -->
+    <linearGradient id="front0" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0"   stop-color="#e8f5ef"/>
+      <stop offset="0.5" stop-color="#9fbdae"/>
+      <stop offset="1"   stop-color="#3a4a4f"/>
     </linearGradient>
     <radialGradient id="node" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0"   stop-color="#e8f5ef"/>
-      <stop offset="0.5" stop-color="#cfe6d8"/>
+      <stop offset="0"   stop-color="#f2fbf6"/>
+      <stop offset="0.45" stop-color="#cfe6d8"/>
       <stop offset="1"   stop-color="#7fa890" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
   <rect width="512" height="384" fill="url(#ground)"/>
 
-  <!-- the two plates: saturated on the left (the held concentration), empty on the right -->
-  <rect x="60"  y="150" width="185" height="84" fill="#5f7076"/>
-  <rect x="267" y="150" width="185" height="84" fill="#141b1f"/>
+  <!-- the two plates: saturated (held concentration) on the left, empty on the right -->
+  <rect x="56"  y="148" width="196" height="88" fill="url(#sat)"/>
+  <rect x="260" y="148" width="196" height="88" fill="url(#void)"/>
 
-  <!-- the front at three times: t small (held), t larger (moved in), t much larger (further in).
-       each is a steepening erfc, sampled as a curve that bends where c crosses half. -->
-  <path d="M245,150 C246,180 250,200 262,234" stroke="url(#front)" stroke-width="30" fill="none" stroke-linecap="round"/>
-  <path d="M248,150 C252,185 262,205 288,234" stroke="#4a5d62" stroke-width="20" fill="none" opacity="0.7"/>
-  <path d="M252,150 C260,190 280,210 320,234" stroke="#2c3a3f" stroke-width="12" fill="none" opacity="0.55"/>
+  <!-- the front at three times, each a steeper erfc as t grows.
+       slow the fade: keep each front legible, do not let it vanish into the ground. -->
+  <path d="M248,148 C249,178 253,200 266,236" stroke="url(#front0)" stroke-width="26" fill="none" stroke-linecap="round"/>
+  <path d="M252,148 C256,183 266,205 292,236" stroke="#5a6f74" stroke-width="18" fill="none" opacity="0.85"/>
+  <path d="M257,148 C266,190 286,212 322,236" stroke="#3c4c52" stroke-width="11" fill="none" opacity="0.7"/>
 
   <!-- the still node: the point that does not move, where the front was born -->
-  <circle cx="245" cy="192" r="16" fill="url(#node)"/>
-  <circle cx="245" cy="192" r="4.5" fill="#e8f5ef"/>
+  <circle cx="248" cy="192" r="20" fill="url(#node)"/>
+  <circle cx="248" cy="192" r="5" fill="#f2fbf6"/>
 
   <!-- the maker, off-center, on a joint it did not make -->
-  <circle cx="278" cy="248" r="3.5" fill="#7fa890" opacity="0.9"/>
+  <circle cx="300" cy="252" r="3.5" fill="#9fbdae" opacity="0.85"/>
 </svg>
