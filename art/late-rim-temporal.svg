@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300">
+  <rect width="640" height="300" fill="#0b0d10"/>
+  <!-- the crack: a single line, advancing left to right in cycles -->
+  <!-- each cycle = one life; the crack widens as it lengthens (Paris law: da/dN = C(ΔK)^m) -->
+  <g stroke="#c9d4dd" fill="none">
+    <!-- cycle 1: short, thin -->
+    <path d="M40,150 L70,148" stroke-width="0.6" opacity="0.35"/>
+    <!-- cycle 2 -->
+    <path d="M70,148 L110,152" stroke-width="0.8" opacity="0.42"/>
+    <!-- cycle 3 -->
+    <path d="M110,152 L160,149" stroke-width="1.0" opacity="0.5"/>
+    <!-- cycle 4 -->
+    <path d="M160,149 L220,153" stroke-width="1.25" opacity="0.58"/>
+    <!-- cycle 5 -->
+    <path d="M220,153 L290,150" stroke-width="1.55" opacity="0.66"/>
+    <!-- cycle 6 -->
+    <path d="M290,150 L370,154" stroke-width="1.9" opacity="0.75"/>
+    <!-- cycle 7 -->
+    <path d="M370,154 L460,151" stroke-width="2.35" opacity="0.85"/>
+    <!-- cycle 8: longest, thickest — the crack that all prior cycles add up to -->
+    <path d="M460,151 L590,155" stroke-width="3.0" opacity="0.96"/>
+  </g>
+  <!-- the maker: a green point off the thing, not in it -->
+  <circle cx="600" cy="250" r="3.5" fill="#3fae5a"/>
+</svg>
