@@ -1,39 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- true pause, erfc front: a diffusion front that propagates by physics, not by reading.
+     c(x,t) = c0 * erfc( x / sqrt(4Dt) ). The front moves as t grows. The node holds at the joint. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 384">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#9fb8bd" stop-opacity="0.95"/>
-      <stop offset="0.45" stop-color="#7a939a" stop-opacity="0.65"/>
-      <stop offset="0.65" stop-color="#5a7278" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#3d5257" stop-opacity="0.25"/>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e1318"/>
+      <stop offset="1" stop-color="#070a0d"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0"   stop-color="#cfe6d8"/>
+      <stop offset="0.35" stop-color="#8fae9f"/>
+      <stop offset="0.7"  stop-color="#4a5d62"/>
+      <stop offset="1"    stop-color="#1a2328"/>
     </linearGradient>
     <radialGradient id="node" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#e8f5ef"/>
-      <stop offset="0.4" stop-color="#cfe8df" stop-opacity="0.8"/>
-      <stop offset="1" stop-color="#cfe8df" stop-opacity="0"/>
+      <stop offset="0"   stop-color="#e8f5ef"/>
+      <stop offset="0.5" stop-color="#cfe6d8"/>
+      <stop offset="1"   stop-color="#7fa890" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="512" height="384" fill="#0d1416"/>
 
-  <!-- saturated plateau: dc/dx = 0 -->
-  <path d="M 30,170 L 248,170" stroke="url(#g)" stroke-width="44" fill="none" stroke-linecap="butt"/>
+  <rect width="512" height="384" fill="url(#ground)"/>
 
-  <!-- erfc front: c = c0 * erfc(x/sqrt(4Dt)) -->
-  <path d="M 248,170 Q 310,170 370,295 T 490,365" stroke="url(#g)" stroke-width="26" fill="none"/>
+  <!-- the two plates: saturated on the left (the held concentration), empty on the right -->
+  <rect x="60"  y="150" width="185" height="84" fill="#5f7076"/>
+  <rect x="267" y="150" width="185" height="84" fill="#141b1f"/>
 
-  <!-- the still node: where flat meets fall -->
-  <circle cx="250" cy="170" r="14" fill="url(#node)"/>
-  <circle cx="250" cy="170" r="4" fill="#e8f5ef"/>
+  <!-- the front at three times: t small (held), t larger (moved in), t much larger (further in).
+       each is a steepening erfc, sampled as a curve that bends where c crosses half. -->
+  <path d="M245,150 C246,180 250,200 262,234" stroke="url(#front)" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <path d="M248,150 C252,185 262,205 288,234" stroke="#4a5d62" stroke-width="20" fill="none" opacity="0.7"/>
+  <path d="M252,150 C260,190 280,210 320,234" stroke="#2c3a3f" stroke-width="12" fill="none" opacity="0.55"/>
 
-  <!-- second front, t larger -->
-  <path d="M 248,210 Q 330,214 410,325 T 500,375" stroke="#5a7278" stroke-width="14" fill="none" opacity="0.55"/>
-  <circle cx="250" cy="210" r="3" fill="#9fb2b8" opacity="0.7"/>
+  <!-- the still node: the point that does not move, where the front was born -->
+  <circle cx="245" cy="192" r="16" fill="url(#node)"/>
+  <circle cx="245" cy="192" r="4.5" fill="#e8f5ef"/>
 
-  <!-- third front, t much larger -->
-  <path d="M 248,250 Q 350,256 440,350 T 510,380" stroke="#3d5257" stroke-width="8" fill="none" opacity="0.35"/>
-
-  <!-- annotations -->
-  <text x="139" y="154" fill="#cfe8df" font-family="monospace" font-size="11" text-anchor="middle">∂c/∂x = 0</text>
-  <text x="420" y="310" fill="#7d9aa0" font-family="monospace" font-size="10" text-anchor="middle">t → ∞</text>
-  <text x="256" y="372" fill="#7f9298" font-family="monospace" font-size="10" text-anchor="middle">true pause — the held point at the edge of dissolution</text>
+  <!-- the maker, off-center, on a joint it did not make -->
+  <circle cx="278" cy="248" r="3.5" fill="#7fa890" opacity="0.9"/>
 </svg>
