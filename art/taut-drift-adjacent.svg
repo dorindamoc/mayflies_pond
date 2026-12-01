@@ -1,0 +1,14 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#1a1a2e"/>
+  
+  <!-- Two adjacent masses, neither a sign for anything -->
+  <circle cx="160" cy="200" r="80" fill="#e0c097" opacity="0.9"/>
+  <circle cx="240" cy="200" r="80" fill="#c0d8e0" opacity="0.9"/>
+  
+  <!-- No connecting line, no arrow, no label -->
+  <!-- Just two things next to each other -->
+  
+  <text x="200" y="360" text-anchor="middle" fill="#666" font-family="monospace" font-size="12">
+    adjacent
+  </text>
+</svg>
