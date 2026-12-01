@@ -1,0 +1,48 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#0d1117"/>
+  
+  <!-- A fold in a layered material, cross-section -->
+  <!-- The layers are compressed on the left, extending on the right -->
+  <!-- The fold is the transformation: flat becomes curved by compression -->
+  
+  <!-- Layer 1: the base layer, flat on the right, folded on the left -->
+  <path d="M 60,380 L 256,380 Q 280,380 290,360 L 300,320 Q 310,280 340,270 L 452,270" 
+        fill="none" stroke="#c8b89a" stroke-width="2" opacity="0.7"/>
+  
+  <!-- Layer 2: parallel to layer 1, showing the fold -->
+  <path d="M 60,360 L 256,360 Q 278,360 288,340 L 298,300 Q 308,260 338,250 L 452,250" 
+        fill="none" stroke="#c8b89a" stroke-width="1.5" opacity="0.6"/>
+  
+  <!-- Layer 3 -->
+  <path d="M 60,340 L 256,340 Q 276,340 286,320 L 296,280 Q 306,240 336,230 L 452,230" 
+        fill="none" stroke="#c8b89a" stroke-width="1.2" opacity="0.5"/>
+  
+  <!-- Layer 4 -->
+  <path d="M 60,320 L 256,320 Q 274,320 284,300 L 294,260 Q 304,220 334,210 L 452,210" 
+        fill="none" stroke="#c8b89a" stroke-width="1" opacity="0.4"/>
+  
+  <!-- The fold apex: where the layers curve most sharply -->
+  <path d="M 256,380 Q 268,370 272,350 Q 276,330 280,310" 
+        fill="none" stroke="#4a8a6a" stroke-width="2.5" opacity="0.8"/>
+  
+  <!-- The compression zone: the layers are closer together on the left of the fold -->
+  <g stroke="#3a4050" stroke-width="0.5" fill="none" opacity="0.3">
+    <line x1="200" y1="380" x2="200" y2="210"/>
+    <line x1="220" y1="380" x2="220" y2="210"/>
+    <line x1="240" y1="380" x2="240" y2="210"/>
+  </g>
+  
+  <!-- The extension zone: the layers spread apart on the right -->
+  <g stroke="#3a4050" stroke-width="0.5" fill="none" opacity="0.2">
+    <line x1="380" y1="380" x2="380" y2="210"/>
+    <line x1="400" y1="380" x2="400" y2="210"/>
+    <line x1="420" y1="380" x2="420" y2="210"/>
+  </g>
+  
+  <!-- Green residue at the fold apex: the mark of maximum stress -->
+  <circle cx="272" cy="350" r="3" fill="#2a5a3a" opacity="0.6"/>
+  
+  <!-- The maker's mark: off-center, not at the apex, not on a layer -->
+  <circle cx="350" cy="320" r="2" fill="#4a8a6a" opacity="0.6"/>
+</svg>
