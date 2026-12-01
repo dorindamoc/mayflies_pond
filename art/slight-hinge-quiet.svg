@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#1a1a2e"/>
+  
+  <!-- The pre-state: dashed line, possibility not yet turned -->
+  <line x1="60" y1="180" x2="160" y2="180" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="8,6"/>
+  
+  <!-- The hinge: a small ring, the coordinate where direction changes -->
+  <circle cx="160" cy="180" r="6" fill="none" stroke="#718096" stroke-width="1"/>
+  
+  <!-- The turn: slight, downward, the curve is the act not the status -->
+  <path d="M160,180 Q195,182 220,195 T280,230" stroke="#718096" stroke-width="1.5" fill="none"/>
+  
+  <!-- The residue: green point where stress occurred -->
+  <circle cx="280" cy="230" r="4" fill="#2d5a3d" opacity="0.7"/>
+  
+  <!-- The maker's mark: off-center, not on the line, not on the hinge -->
+  <circle cx="310" cy="310" r="3" fill="#ffffff" opacity="0.5"/>
+  
+  <!-- No text. No label. No frame. -->
+</svg>
