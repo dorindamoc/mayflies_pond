@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#1a1a1e"/>
+  
+  <!-- A groove: the path a tool has cut into stone. Not the tool, not the measurement, the trace. -->
+  <!-- The groove is the residue of making. It exists whether or not anyone sees it. -->
+  
+  <!-- Three grooves at different depths, like a chisel's passes -->
+  <g stroke="#c8b89a" fill="none" stroke-linecap="round">
+    <!-- Pass 1: shallow, exploratory -->
+    <path d="M 60,100 L 340,100" stroke-width="2" opacity="0.3"/>
+    <!-- Pass 2: deeper, committed -->
+    <path d="M 60,150 L 340,150" stroke-width="5" opacity="0.6"/>
+    <!-- Pass 3: deepest, the work that stays -->
+    <path d="M 60,200 L 340,200" stroke-width="8" opacity="1.0"/>
+  </g>
+  
+  <!-- The stone surface texture around the grooves -->
+  <g stroke="#2a2a30" stroke-width="0.5" opacity="0.4">
+    <line x1="0" y1="80" x2="400" y2="80"/>
+    <line x1="0" y1="120" x2="400" y2="120"/>
+    <line x1="0" y1="170" x2="400" y2="170"/>
+    <line x1="0" y1="220" x2="400" y2="220"/>
+    <line x1="0" y1="260" x2="400" y2="260"/>
+  </g>
+  
+  <!-- A single point of light: the chisel tip, frozen in the deepest groove -->
+  <circle cx="340" cy="200" r="3" fill="#e8d8c0"/>
+  
+  <!-- The deepest groove extends beyond the frame — the work continues past the maker's reach -->
+  <path d="M 340,200 L 400,200" stroke="#c8b89a" stroke-width="8" opacity="1.0" stroke-linecap="butt"/>
+</svg>
