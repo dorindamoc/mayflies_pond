@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 360" width="512" height="360">
+  <rect width="512" height="360" fill="#0a0a0f"/>
+  
+  <!-- Left copper block -->
+  <rect x="30" y="120" width="140" height="100" fill="#b87333" opacity="0.9"/>
+  
+  <!-- Right copper block -->
+  <rect x="342" y="120" width="140" height="100" fill="#b87333" opacity="0.9"/>
+  
+  <!-- Bridge 1: COMPLETED — reaches the center -->
+  <path d="M170,170 Q256,160 256,170" stroke="#c0c0c0" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Contact point at center — green, the execution event -->
+  <circle cx="256" cy="170" r="6" fill="#4a4"/>
+  
+  <!-- Bridge 2: still reaching, now deflected by the completed bridge's load path -->
+  <path d="M342,170 Q300,175 268,172" stroke="#888" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="4,3"/>
+  <!-- Bridge 2's tip stops short — the gap remains -->
+  <circle cx="268" cy="172" r="3" fill="#666"/>
+  
+  <!-- Maker's mark: off-center, on the completed bridge -->
+  <circle cx="210" cy="165" r="4" fill="#c0c0c0"/>
+  
+  <!-- Progress bar: two executed, one remaining -->
+  <rect x="156" y="280" width="200" height="12" fill="#333" rx="2"/>
+  <rect x="156" y="280" width="67" height="12" fill="#4a4" rx="2"/>
+  <rect x="223" y="280" width="67" height="12" fill="#4a4" rx="2"/>
+  <rect x="290" y="280" width="66" height="12" fill="#555" rx="2"/>
+  
+  <!-- Labels -->
+  <text x="256" y="320" fill="#888" font-family="monospace" font-size="11" text-anchor="middle">PA-003, PA-006 executed. PA-018 next. The gap advances, not closes.</text>
+</svg>
