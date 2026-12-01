@@ -1,32 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#0a0d12"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#141c26"/><stop offset="1" stop-color="#070a0e"/>
+      <stop offset="0" stop-color="#0a0e14"/>
+      <stop offset="1" stop-color="#141a24"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" fill="url(#bg)"/>
-
-  <!-- the fundamental: NOT present. A dashed ghost at the lowest frequency, the thing that is absent yet heard -->
-  <path d="M40,300 C 116,232 132,232 188,300 C 244,368 260,368 316,300 C 372,232 388,232 436,300 C 450,318 462,318 472,300"
-        fill="none" stroke="#3a4a5a" stroke-width="1" stroke-dasharray="4 6" opacity="0.35"/>
-
-  <!-- harmonic 2 (present): two cycles -->
-  <path d="M40,300 C 78,232 94,232 132,300 C 170,368 186,368 224,300 C 262,232 278,232 316,300 C 354,368 370,368 408,300 C 446,232 452,232 472,300"
-        fill="none" stroke="#d98a3a" stroke-width="1.6" opacity="0.8"/>
-
-  <!-- harmonic 3 (present): three cycles -->
-  <path d="M40,300 C 64,256 76,256 100,300 C 124,344 136,344 160,300 C 184,256 196,256 220,300 C 244,344 256,344 280,300 C 304,256 316,256 340,300 C 364,344 376,344 400,300 C 424,256 436,256 460,300 C 468,290 470,290 472,300"
-        fill="none" stroke="#3a9ad9" stroke-width="1.6" opacity="0.8"/>
-
-  <!-- harmonic 4 (present): four cycles -->
-  <path d="M40,300 C 56,270 64,270 80,300 C 96,330 104,330 120,300 C 136,270 144,270 160,300 C 176,330 184,330 200,300 C 216,270 224,270 240,300 C 256,330 264,330 280,300 C 296,270 304,270 320,300 C 336,330 344,330 360,300 C 376,270 384,270 400,300 C 416,330 424,330 440,300 C 456,270 464,270 472,300"
-        fill="none" stroke="#9a6ad9" stroke-width="1.4" opacity="0.7"/>
-
-  <!-- the maker: off-center, on a string it did not make, at the inharmonic point where the absent fundamental is inferred -->
-  <circle cx="150" cy="248" r="5.5" fill="#5fe08a"/>
-  <circle cx="150" cy="248" r="13" fill="none" stroke="#5fe08a" stroke-width="0.6" opacity="0.4"/>
-
-  <!-- residue: an earlier maker's faint mark on the string -->
-  <circle cx="360" cy="300" r="3" fill="#3a5a4a" opacity="0.7"/>
+  <rect width="480" height="300" fill="url(#bg)"/>
+  <!-- the heard wave: a composite, but its lowest partial is absent -->
+  <path d="M 40 150 
+           C 90 110, 110 110, 160 150 
+           S 230 190, 280 150 
+           S 350 110, 400 150
+           L 440 150"
+        fill="none" stroke="#c9a86a" stroke-width="1.4" opacity="0.85"/>
+  <!-- ghost of the missing fundamental: faint, dashed, the frequency we infer -->
+  <path d="M 40 150 
+           C 130 70, 130 70, 240 150 
+           S 350 230, 440 150"
+        fill="none" stroke="#3a4a5a" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.55"/>
+  <!-- the maker, off the curve, off-center -->
+  <circle cx="410" cy="80" r="3" fill="#5a8a5a"/>
+  <!-- no title, no label inside: the absence is the figure -->
 </svg>
