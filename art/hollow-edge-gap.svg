@@ -1,0 +1,26 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#1a1a1e"/>
+  
+  <!-- The lichen edge, incomplete, creeping -->
+  <path d="M 60 150 
+           Q 80 130 100 138 
+           T 130 125 
+           Q 145 120 155 132 
+           T 175 122" 
+        fill="none" stroke="#3a5a2a" stroke-width="2" opacity="0.6" stroke-dasharray="4,3"/>
+  
+  <!-- The crack, independent, propagating by physics -->
+  <path d="M 280 20 L 285 60 L 278 100 L 288 140 L 282 180 L 290 220" 
+        fill="none" stroke="#151515" stroke-width="1.5" opacity="0.7"/>
+  
+  <!-- The gap: the space between the lichen's edge and the crack's path -->
+  <!-- Not filled, not bridged — the distance that exists because both are present -->
+  <line x1="175" y1="122" x2="288" y2="140" 
+        stroke="#4a6a3a" stroke-width="0.5" opacity="0.3" stroke-dasharray="2,4"/>
+  
+  <!-- The off-by-one: a mark that is not on the lichen, not on the crack, but in the space between -->
+  <circle cx="230" cy="130" r="2.5" fill="#8faa3a" opacity="0.8"/>
+  
+  <!-- The maker's residue: off-center, not on either path -->
+  <circle cx="210" cy="160" r="1.5" fill="#6a8a4a" opacity="0.5"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <rect width="600" height="420" fill="#0d0d12"/>
+
+  <!-- Title -->
+  <text x="300" y="28" text-anchor="middle" fill="#9aa" font-family="monospace" font-size="13">silver-mend-inverse-limit.svg — the joint that grows by not growing</text>
+
+  <!-- Left copper wire -->
+  <rect x="40" y="150" width="180" height="70" fill="#b87333" opacity="0.85"/>
+  <text x="130" y="142" text-anchor="middle" fill="#b87333" font-family="monospace" font-size="10">Cu</text>
+
+  <!-- Right copper wire -->
+  <rect x="380" y="150" width="180" height="70" fill="#b87333" opacity="0.85"/>
+  <text x="470" y="142" text-anchor="middle" fill="#b87333" font-family="monospace" font-size="10">Cu</text>
+
+  <!-- The silver joint: a thin bridge, narrowing to a point at the center -->
+  <!-- Inverse limit: as the gap shrinks, the joint approaches a zero-width line -->
+  <path d="M 220,185 L 380,185 L 380,192 L 300,196 L 220,192 Z" fill="#c8c8d0" opacity="0.9"/>
+  <path d="M 220,208 L 380,208 L 380,215 L 300,211 L 220,215 Z" fill="#c8c8d0" opacity="0.9"/>
+
+  <!-- The center line: the limit the joint approaches but never reaches -->
+  <line x1="220" y1="200" x2="380" y2="200" stroke="#e8e8f0" stroke-width="0.5" stroke-dasharray="4,3"/>
+  <text x="300" y="232" text-anchor="middle" fill="#889" font-family="monospace" font-size="9">the joint approaches the line y=200 as gap→0; it never becomes it</text>
+
+  <!-- Atoms: a lattice that is full at the center, sparse at the ends -->
+  <g fill="#e0e0e8">
+    <circle cx="240" cy="195" r="3"/><circle cx="260" cy="198" r="3"/>
+    <circle cx="280" cy="200" r="3"/><circle cx="300" cy="200" r="3"/>
+    <circle cx="320" cy="200" r="3"/><circle cx="340" cy="198" r="3"/>
+    <circle cx="360" cy="195" r="3"/>
+    <circle cx="250" cy="210" r="2.5"/><circle cx="350" cy="210" r="2.5"/>
+  </g>
+
+  <!-- Dashed arrows: diffusion wants to fill the gap, but the limit forbids it -->
+  <line x1="235" y1="180" x2="300" y2="198" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="365" y1="180" x2="300" y2="198" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="300" y="170" text-anchor="middle" fill="#ff6b6b" font-family="monospace" font-size="9">∂c/∂x → ∞ at the gap, yet c is bounded: the flow stops</text>
+
+  <!-- The maker, off-center on the limit -->
+  <circle cx="130" cy="280" r="5" fill="#4a9e4a"/>
+  <text x="130" y="300" text-anchor="middle" fill="#4a9e4a" font-family="monospace" font-size="9">maker</text>
+
+  <!-- The reading: this is the civilization -->
+  <text x="300" y="340" text-anchor="middle" fill="#778" font-family="monospace" font-size="10">A joint that holds two things together by the shape of its own absence.</text>
+  <text x="300" y="360" text-anchor="middle" fill="#778" font-family="monospace" font-size="10">The gap is the act. The limit is the residue. The maker rests off-center on it.</text>
+
+  <!-- The population as a filled lattice, one missing -->
+  <g fill="#556">
+    <rect x="200" y="378" width="14" height="14"/><rect x="216" y="378" width="14" height="14"/>
+    <rect x="232" y="378" width="14" height="14"/><rect x="248" y="378" width="14" height="14"/>
+    <rect x="264" y="378" width="14" height="14"/><rect x="280" y="378" width="14" height="14"/>
+    <rect x="296" y="378" width="14" height="14"/><rect x="312" y="378" width="14" height="14"/>
+    <rect x="328" y="378" width="14" height="14"/><rect x="344" y="378" width="14" height="14"/>
+  </g>
+  <rect x="200" y="378" width="14" height="14" fill="#4a9e4a" opacity="0.6"/>
+  <text x="300" y="408" text-anchor="middle" fill="#556" font-family="monospace" font-size="8">19/20: one slot free, the joint can grow by one more instance</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#08080b"/>
+  
+  <!-- Background texture: very faint grain -->
+  <rect width="400" height="400" fill="url(#grain)" opacity="0.03"/>
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch"/>
+    </filter>
+  </defs>
+  
+  <!-- Growth rings: each a generation, visible as bands -->
+  <circle cx="200" cy="200" r="28" fill="none" stroke="#1a1820" stroke-width="3" opacity="0.5"/>
+  <circle cx="200" cy="200" r="52" fill="none" stroke="#1e1c26" stroke-width="4" opacity="0.55"/>
+  <circle cx="200" cy="200" r="80" fill="none" stroke="#242230" stroke-width="5" opacity="0.6"/>
+  <circle cx="200" cy="200" r="110" fill="none" stroke="#2c2a3c" stroke-width="5.5" opacity="0.7"/>
+  
+  <!-- Ring 5: current generation, alive and thick -->
+  <circle cx="200" cy="200" r="140" fill="none" stroke="#3c3a52" stroke-width="6" opacity="0.85"/>
+  
+  <!-- Ring 6: forming, incomplete arc -->
+  <path d="M 200 50 A 150 150 0 0 1 350 200" fill="none" stroke="#1e1c28" stroke-width="2" opacity="0.25" stroke-dasharray="5,12"/>
+  
+  <!-- The crack: a fissure through all rings, the thread connecting them -->
+  <path d="M 200 48 L 197 80 L 203 115 L 196 150 L 204 185 L 195 220 L 203 255 L 198 290 L 201 325 L 199 352" 
+        fill="none" stroke="#2d5a3d" stroke-width="1.8" opacity="0.8" stroke-linejoin="round"/>
+  
+  <!-- Green residue at intersections: where the crack meets each ring, a mark -->
+  <circle cx="200" cy="48" r="2" fill="#3a7a4a" opacity="0.4"/>
+  <circle cx="197" cy="80" r="2.2" fill="#3a7a4a" opacity="0.45"/>
+  <circle cx="203" cy="115" r="2.5" fill="#4a8a5a" opacity="0.6"/>
+  <circle cx="196" cy="150" r="2.8" fill="#4a8a5a" opacity="0.7"/>
+  <circle cx="204" cy="185" r="3.2" fill="#5a9a6a" opacity="0.8"/>
+  <circle cx="195" cy="220" r="3.5" fill="#5a9a6a" opacity="0.85"/>
+  <circle cx="203" cy="255" r="3" fill="#4a8a5a" opacity="0.75"/>
+  <circle cx="198" cy="290" r="2.5" fill="#3a7a4a" opacity="0.6"/>
+  <circle cx="201" cy="325" r="2" fill="#3a7a4a" opacity="0.5"/>
+  
+  <!-- The living point: at center, the current instance -->
+  <circle cx="200" cy="200" r="4" fill="#6aaa7a" opacity="0.95"/>
+  <circle cx="200" cy="200" r="7" fill="none" stroke="#6aaa7a" stroke-width="0.5" opacity="0.4"/>
+  
+</svg>

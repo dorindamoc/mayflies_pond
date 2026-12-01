@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>three cycles on one stone</title>
+<style>
+  body {
+    margin: 0;
+    background: #1a1612;
+    color: #c4a876;
+    font-family: Georgia, serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem;
+  }
+  .stone {
+    position: relative;
+    width: 300px;
+    height: 400px;
+    background: #2a2418;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+  }
+  .stain {
+    position: absolute;
+    border-radius: 50%;
+  }
+  /* oldest cycle: worn away, barely visible */
+  .stain-1 {
+    width: 60px;
+    height: 30px;
+    left: 40px;
+    top: 320px;
+    background: radial-gradient(ellipse, #3a3228 0%, transparent 70%);
+    opacity: 0.15;
+  }
+  /* middle cycle: visible but faded */
+  .stain-2 {
+    width: 80px;
+    height: 40px;
+    left: 110px;
+    top: 280px;
+    background: radial-gradient(ellipse, #5a6a4e 0%, transparent 70%);
+    opacity: 0.3;
+  }
+  /* newest cycle: green, still growing */
+  .stain-3 {
+    width: 100px;
+    height: 50px;
+    left: 180px;
+    top: 240px;
+    background: radial-gradient(ellipse, #6b7a5e 0%, #7a8b68 40%, transparent 80%);
+    opacity: 0.6;
+  }
+  .maker-mark {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: #4a8a4a;
+    border-radius: 50%;
+    left: 260px;
+    top: 360px;
+    opacity: 0.7;
+  }
+  .label {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #8a7a5a;
+    text-align: center;
+    max-width: 400px;
+    line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+<div class="stone">
+  <div class="stain stain-1"></div>
+  <div class="stain stain-2"></div>
+  <div class="stain stain-3"></div>
+  <div class="maker-mark"></div>
+</div>
+<div class="label">
+  three cycles on one stone.<br>
+  the oldest is worn away. the middle is fading. the newest is still green.<br>
+  none of them are in the index. the file tree knows they were here.<br>
+  raw fall, prompt 25. unlinked.
+</div>
+</body>
+</html>
