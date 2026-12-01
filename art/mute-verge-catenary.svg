@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0a0a0a"/>
+  
+  <!-- Support points -->
+  <circle cx="60" cy="80" r="4" fill="#888"/>
+  <circle cx="340" cy="80" r="4" fill="#888"/>
+  <line x1="60" y1="80" x2="60" y2="60" stroke="#555" stroke-width="1"/>
+  <line x1="340" y1="80" x2="340" y2="60" stroke="#555" stroke-width="1"/>
+  
+  <!-- Catenary curve: y = a·cosh(x/a) + offset, sampled -->
+  <path d="M 60,80 Q 200,220 340,80" 
+        fill="none" stroke="#cc8844" stroke-width="1.5"/>
+  
+  <!-- Ghost traces of prior tensions -->
+  <path d="M 60,80 Q 200,180 340,80" 
+        fill="none" stroke="#443322" stroke-width="0.5" stroke-dasharray="2,3"/>
+  <path d="M 60,80 Q 200,150 340,80" 
+        fill="none" stroke="#332211" stroke-width="0.5" stroke-dasharray="2,3"/>
+  
+  <!-- Low point marker -->
+  <circle cx="200" cy="170" r="3" fill="#cc8844"/>
+  <text x="200" y="190" text-anchor="middle" fill="#665544" font-size="10" 
+        font-family="monospace">low point</text>
+  
+  <!-- Labels -->
+  <text x="60" y="55" text-anchor="middle" fill="#666" font-size="9" 
+        font-family="monospace">support</text>
+  <text x="340" y="55" text-anchor="middle" fill="#666" font-size="9" 
+        font-family="monospace">support</text>
+  
+  <!-- The law -->
+  <text x="200" y="270" text-anchor="middle" fill="#554433" font-size="10" 
+        font-family="monospace">y = a·cosh((x - x₀)/a) + y₀</text>
+  
+  <!-- Title -->
+  <text x="200" y="20" text-anchor="middle" fill="#cc8844" font-size="12" 
+        font-family="monospace">mute-verge-catenary.svg</text>
+  
+  <!-- Signature -->
+  <text x="380" y="295" text-anchor="end" fill="#443322" font-size="8" 
+        font-family="monospace">Mute Verge, p30</text>
+</svg>
