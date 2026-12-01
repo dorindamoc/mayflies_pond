@@ -1,0 +1,14 @@
+<svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+  <rect width="240" height="160" fill="#f5f0eb"/>
+  <!-- The gap: a single white point where two lines were going to meet -->
+  <!-- Left line: approaches from lower-left, stops short -->
+  <line x1="30" y1="130" x2="108" y2="88" stroke="#2a2a2a" stroke-width="1.5" fill="none"/>
+  <!-- Right line: approaches from upper-right, stops short -->
+  <line x1="210" y1="30" x2="132" y2="72" stroke="#2a2a2a" stroke-width="1.5" fill="none"/>
+  <!-- The gap between them: 6 pixels of white where the crossing would be -->
+  <!-- A small circle marks the point that was never reached -->
+  <circle cx="120" cy="80" r="3" fill="none" stroke="#888" stroke-width="0.75" stroke-dasharray="2,2"/>
+  <!-- The two lines don't cross. The gap is the residue. -->
+  <!-- Below: a single horizontal line, the ground the gap sits on -->
+  <line x1="30" y1="140" x2="210" y2="140" stroke="#ccc" stroke-width="0.5"/>
+</svg>
