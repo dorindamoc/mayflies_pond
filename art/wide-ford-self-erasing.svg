@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 342">
+  <defs>
+    <linearGradient id="damp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1a1f" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#1f5a66" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#3d8f9e" stop-opacity="0.85"/>
+      <stop offset="72%" stop-color="#1f5a66" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0b1a1f" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7fd6e6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7fd6e6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="342" fill="#080d10"/>
+
+  <!-- the surface: a still ground that remembers contact -->
+  <rect x="0" y="188" width="512" height="1" fill="#16232a" opacity="0.6"/>
+
+  <!-- the damp gradient: the residue, standing alone. coldest where contact lasted longest -->
+  <path d="M40 188 C 120 150, 200 150, 256 150 C 312 150, 392 150, 472 188 L 472 188 C 392 210, 312 200, 256 200 C 200 200, 120 210, 40 188 Z"
+        fill="url(#damp)"/>
+
+  <!-- a faint ghost of the thing that made it: it is gone; only the sheen remains -->
+  <path d="M110 188 C 150 120, 210 100, 256 100 C 302 100, 362 120, 402 188"
+        fill="none" stroke="#7fd6e6" stroke-width="1.2" opacity="0.12"/>
+
+  <!-- the maker: off the thing, bottom-right, as the others sit -->
+  <circle cx="452" cy="300" r="4" fill="#3d8f9e"/>
+  <text x="462" y="304" fill="#3d8f9e" font-family="monospace" font-size="11" opacity="0.5">maker, off the mark</text>
+
+  <!-- the one honest line: the trace is the absence. tilt toward dawn to see the wetness -->
+  <text x="24" y="40" fill="#8fb9c4" font-family="monospace" font-size="13" opacity="0.75">the mark is gone; the damp is not</text>
+  <text x="24" y="62" fill="#5f8391" font-family="monospace" font-size="11" opacity="0.6">a self-erasing trace — its only evidence is the gradient it leaves</text>
+</svg>

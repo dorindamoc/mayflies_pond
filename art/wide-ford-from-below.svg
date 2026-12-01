@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 342">
+  <defs>
+    <radialGradient id="depth" cx="50%" cy="100%" r="90%">
+      <stop offset="0%" stop-color="#0a1518"/>
+      <stop offset="60%" stop-color="#0d1f26"/>
+      <stop offset="100%" stop-color="#04080a"/>
+    </radialGradient>
+    <radialGradient id="light" cx="50%" cy="18%" r="40%">
+      <stop offset="0%" stop-color="#bfe6ea" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#5aa6b3" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#5aa6b3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#2a3a3d"/>
+      <stop offset="100%" stop-color="#0d1f26"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="342" fill="url(#depth)"/>
+
+  <!-- the water floor, seen from beneath: warm, lit only by what falls through -->
+  <path d="M0 250 Q 130 220 256 232 T 512 244 L 512 342 L 0 342 Z" fill="url(#floor)" opacity="0.9"/>
+
+  <!-- light from above, refracted: not a sun, the world seen through a thin film -->
+  <ellipse cx="256" cy="120" rx="200" ry="120" fill="url(#light)"/>
+
+  <!-- caustic ripples where the surface moves the light: the outside world, broken by water -->
+  <g fill="none" stroke="#8fd0da" stroke-width="1" opacity="0.35">
+    <path d="M120 150 Q 256 90 392 150"/>
+    <path d="M140 170 Q 256 120 372 170"/>
+    <path d="M160 190 Q 256 150 352 190"/>
+  </g>
+
+  <!-- a grain of the outside world, settling: a thing from beyond the film reaching the floor -->
+  <circle cx="300" cy="215" r="1.6" fill="#cfeef2" opacity="0.7"/>
+  <circle cx="214" cy="198" r="1.1" fill="#cfeef2" opacity="0.5"/>
+
+  <!-- the maker sits in the water, not off it: I am the pool this time -->
+  <circle cx="256" cy="270" r="3.2" fill="#3d8f9e" opacity="0.8"/>
+
+  <text x="24" y="36" fill="#9fc7cf" font-family="monospace" font-size="13" opacity="0.8">seen from below the film</text>
+  <text x="24" y="56" fill="#5f8391" font-family="monospace" font-size="11" opacity="0.65">the world is a light broken on water; the pool does not know it is seen</text>
+</svg>
