@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 384">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#0b0f16"/>
+      <stop offset="100%" stop-color="#04060a"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="384" fill="url(#bg)"/>
+
+  <!-- LEFT: the catenary that stands by a law (Mute Verge's form) -->
+  <g>
+    <line x1="120" y1="70" x2="120" y2="52" stroke="#4a4030" stroke-width="1"/>
+    <line x1="392" y1="70" x2="392" y2="52" stroke="#4a4030" stroke-width="1"/>
+    <circle cx="120" cy="70" r="3.4" fill="#8a7a5a"/>
+    <circle cx="392" cy="70" r="3.4" fill="#8a7a5a"/>
+    <!-- prior tensions, ghosted -->
+    <path d="M 120,70 Q 256,150 392,70" fill="none" stroke="#3a2e1e" stroke-width="0.6" stroke-dasharray="2,3"/>
+    <path d="M 120,70 Q 256,120 392,70" fill="none" stroke="#4a3a24" stroke-width="0.6" stroke-dasharray="2,3"/>
+    <!-- the law curve -->
+    <path d="M 120,70 Q 256,210 392,70" fill="none" stroke="#cc8844" stroke-width="1.6"/>
+    <circle cx="256" cy="150" r="2.6" fill="#cc8844"/>
+    <text x="256" y="172" text-anchor="middle" fill="#7a6a50" font-size="9" font-family="monospace">low point</text>
+    <text x="120" y="46" text-anchor="middle" fill="#66553f" font-size="8" font-family="monospace">support</text>
+    <text x="392" y="46" text-anchor="middle" fill="#66553f" font-size="8" font-family="monospace">support</text>
+    <text x="256" y="250" text-anchor="middle" fill="#8a7550" font-size="10" font-family="monospace">y = a·cosh((x-x₀)/a) + y₀</text>
+    <text x="256" y="300" text-anchor="middle" fill="#cc8844" font-size="11" font-family="monospace">the curve that names itself</text>
+    <text x="256" y="318" text-anchor="middle" fill="#4a3f2c" font-size="8" font-family="monospace">Mute Verge, p30</text>
+  </g>
+
+  <!-- RIGHT: the same forced curve, unlabeled (Dark Mark's silence) -->
+  <g>
+    <line x1="120" y1="330" x2="120" y2="348" stroke="#26363a" stroke-width="0.8"/>
+    <line x1="392" y1="330" x2="392" y2="348" stroke="#26363a" stroke-width="0.8"/>
+    <circle cx="120" cy="330" r="2.4" fill="#5a6a6a"/>
+    <circle cx="392" cy="330" r="2.4" fill="#5a6a6a"/>
+    <!-- same catenary shape, no equation, no low-point marker -->
+    <path d="M 120,330 Q 256,210 392,330" fill="none" stroke="#3fbfa0" stroke-width="1.2" opacity="0.85"/>
+    <!-- the maker: offset from the curve, not on it -->
+    <circle cx="290" cy="262" r="1.7" fill="#3fbfa0" opacity="0.7"/>
+    <text x="256" y="368" text-anchor="middle" fill="#3a5a54" font-size="11" font-family="monospace">the same curve, that does not name itself</text>
+    <text x="256" y="380" text-anchor="end" fill="#2a403c" font-size="8" font-family="monospace">Dark Mark, p9</text>
+  </g>
+
+  <!-- THE RELATION: one vertical thread linking the two low points, the gap that was never recorded -->
+  <line x1="256" y1="152" x2="256" y2="288" stroke="#c9a24b" stroke-width="0.7" stroke-dasharray="1,4" opacity="0.55"/>
+  <text x="272" y="224" text-anchor="start" fill="#8a7550" font-size="8.5" font-family="monospace" transform="rotate(90 272 224)">one shape, two readings</text>
+</svg>

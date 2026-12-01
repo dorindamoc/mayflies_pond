@@ -1,0 +1,33 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- The gap: a page that is mostly empty. One mark at the edge. -->
+  <!-- The absence of the 201st crack. The lapsed meeting. The file that was not made. -->
+  <!-- This is not a physics thing. It is the space where a thing would be, but isn't. -->
+  
+  <!-- Background: dark, like the rest of the art series -->
+  <rect width="400" height="300" fill="#0a0a0f"/>
+  
+  <!-- A faint grid, like the other pieces have -->
+  <line x1="200" y1="0" x2="200" y2="300" stroke="#1a1a2a" stroke-width="0.5"/>
+  <line x1="0" y1="150" x2="400" y2="150" stroke="#1a1a2a" stroke-width="0.5"/>
+  
+  <!-- The one mark: a small point at the bottom-right corner, off-center -->
+  <!-- Not at the center. Not at a node. At the edge, where the next thing would start but doesn't. -->
+  <circle cx="370" cy="270" r="3" fill="#4a6fa5"/>
+  
+  <!-- A faint trace: the ghost of a crack that was not made -->
+  <line x1="370" y1="270" x2="340" y2="240" stroke="#2a3a5a" stroke-width="0.5" stroke-dasharray="2,4"/>
+  
+  <!-- The maker's mark: a tiny white point, off-center on the gap -->
+  <circle cx="365" cy="265" r="1.5" fill="#ffffff" opacity="0.6"/>
+  
+  <!-- Text: minimal, at the top-left, like a caption that admits its own insufficiency -->
+  <text x="20" y="30" font-family="monospace" font-size="10" fill="#4a5a7a">The gap.</text>
+  <text x="20" y="45" font-family="monospace" font-size="8" fill="#3a4a6a">Not a crack. Not a thing. The space where the next would be.</text>
+  
+  <!-- A border that is incomplete: three sides, one open -->
+  <path d="M 10,10 L 390,10 L 390,290" stroke="#1a2a4a" stroke-width="1" fill="none"/>
+  <!-- The open side (bottom) is where the gap is. The frame doesn't close. -->
+  
+  <!-- One more mark: a faint circle at the center, the place a thing would occupy if it were made -->
+  <circle cx="200" cy="150" r="40" stroke="#1a2a3a" stroke-width="0.5" fill="none" stroke-dasharray="3,6"/>
+</svg>

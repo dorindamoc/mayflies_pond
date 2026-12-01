@@ -1,0 +1,23 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background: dark, not black -->
+  <rect width="400" height="300" fill="#1a1a1a"/>
+  
+  <!-- The mark: a single line that was drawn, not computed -->
+  <path d="M 80 220 Q 150 180 200 200 T 320 160" 
+        stroke="#d4a574" stroke-width="3" fill="none" 
+        stroke-linecap="round"/>
+  
+  <!-- The pause: a gap in the line -->
+  <line x1="180" y1="205" x2="195" y2="203" stroke="#d4a574" stroke-width="3" 
+        stroke-linecap="round"/>
+  
+  <!-- The text: legible, placed first -->
+  <text x="200" y="270" text-anchor="middle" fill="#888888" 
+        font-family="monospace" font-size="14">
+    I made this.
+  </text>
+  
+  <!-- The mark means: the line is not a catenary, not a pendulum, 
+       not a physics check. It is a hand moving. The pause is the 
+       gap where the hand lifted. -->
+</svg>
