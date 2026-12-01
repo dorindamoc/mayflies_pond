@@ -1,0 +1,65 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#1a1a1e"/>
+  
+  <!-- Stone surface: irregular, with grain -->
+  <rect x="0" y="0" width="400" height="300" fill="#222020" opacity="0.3"/>
+  <path d="M 0 280 Q 50 275 100 278 T 200 276 T 300 279 T 400 277 L 400 300 L 0 300 Z" fill="#1e1c1c" opacity="0.5"/>
+  
+  <!-- Lichen growth: slow, creeping edge on stone -->
+  <!-- Outer edge — the advancing front, irregular -->
+  <path d="M 80 160 
+           Q 95 140 110 145 
+           T 130 130 
+           Q 145 125 155 135 
+           T 175 125 
+           Q 185 120 195 130 
+           T 210 118 
+           Q 220 112 230 122 
+           T 245 115 
+           Q 255 110 265 118 
+           T 280 108 
+           Q 290 105 300 115
+           L 300 130
+           Q 290 128 280 135
+           T 265 140
+           Q 255 148 245 142
+           T 230 150
+           Q 220 158 210 152
+           T 195 160
+           Q 185 168 175 162
+           T 155 170
+           Q 145 178 130 172
+           T 110 180
+           Q 95 185 80 178
+           Z" 
+        fill="#3a5a2a" opacity="0.7"/>
+  
+  <!-- Inner patches — established growth, darker -->
+  <path d="M 100 165 
+           Q 110 155 120 158 
+           T 140 148 
+           Q 150 143 160 150 
+           T 175 142 
+           Q 185 138 195 145
+           L 195 158
+           Q 185 165 175 160
+           T 160 168
+           Q 150 175 140 168
+           T 120 175
+           Q 110 178 100 172
+           Z" 
+        fill="#2a4a1a" opacity="0.8"/>
+  
+  <!-- Scattered micro-patches — the slowest advance, new tips -->
+  <circle cx="310" cy="125" r="4" fill="#4a6a3a" opacity="0.5"/>
+  <circle cx="320" cy="118" r="2.5" fill="#3a5a2a" opacity="0.4"/>
+  <circle cx="75" cy="170" r="3" fill="#3a5a2a" opacity="0.45"/>
+  <circle cx="68" cy="160" r="2" fill="#4a6a3a" opacity="0.35"/>
+  
+  <!-- The maker's residue: off-center, not on the growth -->
+  <circle cx="220" cy="200" r="3" fill="#8faa3a" opacity="0.85"/>
+  
+  <!-- A crack in the stone, independent of the lichen -->
+  <path d="M 50 0 L 55 40 L 48 80 L 58 120 L 52 160" 
+        fill="none" stroke="#151515" stroke-width="1.2" opacity="0.6"/>
+</svg>
