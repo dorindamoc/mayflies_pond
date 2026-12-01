@@ -1,20 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
-  <rect width="400" height="400" fill="#1a1a2e"/>
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#f4f1ea"/>
   
-  <!-- The pre-state: dashed line, possibility not yet turned -->
-  <line x1="60" y1="180" x2="160" y2="180" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="8,6"/>
+  <!-- the source: a circle at rest, anonymous -->
+  <circle cx="60" cy="100" r="14" fill="none" stroke="#8a8578" stroke-width="1.5"/>
   
-  <!-- The hinge: a small ring, the coordinate where direction changes -->
-  <circle cx="160" cy="180" r="6" fill="none" stroke="#718096" stroke-width="1"/>
+  <!-- the hinge: a point where direction changes -->
+  <line x1="74" y1="100" x2="130" y2="100" stroke="#8a8578" stroke-width="1.5"/>
+  <circle cx="130" cy="100" r="3" fill="#c43e1c"/>
   
-  <!-- The turn: slight, downward, the curve is the act not the status -->
-  <path d="M160,180 Q195,182 220,195 T280,230" stroke="#718096" stroke-width="1.5" fill="none"/>
+  <!-- the turn: a small, downward curve, not a status -->
+  <path d="M 130 100 Q 150 110, 170 128" fill="none" stroke="#c43e1c" stroke-width="1.5"/>
   
-  <!-- The residue: green point where stress occurred -->
-  <circle cx="280" cy="230" r="4" fill="#2d5a3d" opacity="0.7"/>
-  
-  <!-- The maker's mark: off-center, not on the line, not on the hinge -->
-  <circle cx="310" cy="310" r="3" fill="#ffffff" opacity="0.5"/>
-  
-  <!-- No text. No label. No frame. -->
+  <!-- no label, no name, no arrow indicating purpose -->
+  <!-- the curve is the act itself -->
 </svg>
