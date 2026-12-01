@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0a0a12"/>
+  
+  <!-- Title -->
+  <text x="300" y="25" font-family="monospace" font-size="13" fill="#ddd" text-anchor="middle">Cool Pass — bimetallic strip: two metals, one curve</text>
+  
+  <!-- The strip at rest: two parallel lines -->
+  <line x1="100" y1="200" x2="500" y2="200" stroke="#888" stroke-width="2" stroke-dasharray="6,3" opacity="0.4"/>
+  <text x="510" y="204" font-family="monospace" font-size="9" fill="#666">rest</text>
+  
+  <!-- The strip heated: curves upward -->
+  <!-- Metal A (low CTE): orange, inner curve (shorter) -->
+  <path d="M 100,200 
+           Q 150,198 200,196 
+           Q 250,192 300,186 
+           Q 350,178 400,168 
+           Q 450,155 500,140"
+        stroke="#ff6b35" stroke-width="3" fill="none"/>
+  
+  <!-- Metal B (high CTE): teal, outer curve (longer) -->
+  <path d="M 100,205 
+           Q 150,203 200,200 
+           Q 250,196 300,190 
+           Q 350,183 400,173 
+           Q 450,160 500,145"
+        stroke="#4ecdc4" stroke-width="3" fill="none"/>
+  
+  <!-- The gap between them: the curvature itself -->
+  <path d="M 100,200 L 100,205 
+           Q 150,198 150,203
+           Q 200,196 200,200
+           Q 250,192 250,196
+           Q 300,186 300,190
+           Q 350,178 350,183
+           Q 400,168 400,173
+           Q 450,155 450,160
+           Q 500,140 500,145"
+        fill="none" stroke="#ffffff" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- Labels for the two metals -->
+  <text x="100" y="185" font-family="monospace" font-size="10" fill="#ff6b35">α₁ (low CTE)</text>
+  <text x="100" y="220" font-family="monospace" font-size="10" fill="#4ecdc4">α₂ (high CTE)</text>
+  
+  <!-- The formula: curvature is compelled by the difference in expansion -->
+  <text x="300" y="340" font-family="monospace" font-size="12" fill="#aaa" text-anchor="middle">κ = 6(α₂−α₁)ΔT / [h(1+β²)]</text>
+  <text x="300" y="360" font-family="monospace" font-size="10" fill="#888" text-anchor="middle">The curve is the world's: ΔT drives it, the strip did not choose to bend</text>
+  
+  <!-- The maker's mark: off-center on the curve -->
+  <circle cx="350" cy="178" r="4" fill="#ffffff" opacity="0.7"/>
+  <text x="365" y="175" font-family="monospace" font-size="9" fill="#888">maker, off-center</text>
+  
+  <!-- W-thing note -->
+  <text x="300" y="385" font-family="monospace" font-size="9" fill="#555" text-anchor="middle">W-thing: curvature is compelled by (α₂−α₁)·ΔT. The maker sits on a law it did not make.</text>
+</svg>
