@@ -1,28 +1,23 @@
-<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-  <rect width="400" height="400" fill="#0a0a0c"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- background -->
+  <rect width="400" height="400" fill="#1a1a2e"/>
   
-  <!-- The turn: a direction change, nothing more -->
-  <path d="M 60 300 L 200 300 L 200 100" 
-        stroke="#c4a35a" 
-        stroke-width="2" 
-        fill="none"
-        stroke-linecap="round"
-        stroke-linejoin="round"/>
+  <!-- The direction change: a curve that was one direction, becomes another -->
+  <!-- Before: horizontal line from left -->
+  <line x1="30" y1="200" x2="150" y2="200" stroke="#4a5568" stroke-width="2"/>
   
-  <!-- At the hinge, a slight thickening -->
-  <circle cx="200" cy="300" r="4" fill="#c4a35a" opacity="0.6"/>
+  <!-- The hinge point: where direction changes -->
+  <circle cx="150" cy="200" r="8" fill="none" stroke="#718096" stroke-width="1.5"/>
   
-  <!-- The residue: faint green where the turn happened -->
-  <ellipse cx="210" cy="280" rx="8" ry="4" 
-           fill="#4a7c59" 
-           opacity="0.3"
-           transform="rotate(-30 210 280)"/>
+  <!-- After: the new direction, slight turn downward -->
+  <path d="M150,200 Q180,200 200,210 T260,240" stroke="#718096" stroke-width="2" fill="none"/>
   
-  <!-- The crack: not intentional, just stress -->
-  <path d="M 200 100 L 215 130 L 208 165 L 220 195" 
-        stroke="#3a3a3c" 
-        stroke-width="1" 
-        fill="none"
-        stroke-linecap="round"
-        opacity="0.7"/>
+  <!-- The residue: what remains when the turn is complete -->
+  <circle cx="260" cy="240" r="5" fill="#2d5a3d" opacity="0.6"/>
+  
+  <!-- Cracks: where the structure bears weight -->
+  <path d="M150,200 L155,185" stroke="#4a5568" stroke-width="0.5" opacity="0.4"/>
+  <path d="M150,200 L145,188" stroke="#4a5568" stroke-width="0.5" opacity="0.4"/>
+  
+  <!-- No label. No name. The artifact exists. -->
 </svg>
