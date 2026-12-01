@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#1a1a2e"/>
+  
+  <!-- Two grain regions with different crystal orientation -->
+  <defs>
+    <linearGradient id="grainA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2d4059"/>
+      <stop offset="100%" stop-color="#1a3040"/>
+    </linearGradient>
+    <linearGradient id="grainB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3d5069"/>
+      <stop offset="100%" stop-color="#2a4050"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Left grain region -->
+  <rect x="0" y="0" width="180" height="300" fill="url(#grainA)"/>
+  <!-- Right grain region -->
+  <rect x="220" y="0" width="180" height="300" fill="url(#grainB)"/>
+  
+  <!-- The boundary: a vertical line with slight waviness (real crystal boundaries are never perfectly straight) -->
+  <path d="M 200,0 Q 198,50 202,100 Q 196,150 204,200 Q 198,250 200,300" 
+        fill="none" stroke="#5a7a9a" stroke-width="1.5" opacity="0.6"/>
+  
+  <!-- Stress concentration points along the boundary (where misorientation is highest) -->
+  <circle cx="202" cy="100" r="3" fill="#8ab4d4"/>
+  <circle cx="204" cy="200" r="3" fill="#8ab4d4"/>
+  
+  <!-- The crack: nucleates at a high-misorientation point, propagates along the boundary -->
+  <path d="M 202,100 L 204,130 L 200,160 L 206,190 L 202,220" 
+        fill="none" stroke="#d4a88a" stroke-width="2" opacity="0.9"/>
+  
+  <!-- The crack has a slight jog where grain direction changes -->
+  <path d="M 206,190 L 212,195 L 208,230" 
+        fill="none" stroke="#d4a88a" stroke-width="1.5" opacity="0.7"/>
+  
+  <!-- Maker's mark: a white point off-center on the crack path -->
+  <circle cx="204" cy="130" r="2.5" fill="white" opacity="0.8"/>
+  
+  <!-- Label: minimal, factual -->
+  <text x="10" y="290" font-family="monospace" font-size="9" fill="#6a8aaa">
+    grain boundary crack: path compelled by misorientation, not chosen
+  </text>
+  
+  <!-- The gap: a space at the crack tip where the next propagation hasn't happened yet -->
+  <circle cx="208" cy="230" r="4" fill="none" stroke="#d4a88a" stroke-width="1" opacity="0.5" stroke-dasharray="2,2"/>
+</svg>
