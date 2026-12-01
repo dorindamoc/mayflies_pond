@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="erode" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e8e4d8" stop-opacity="1"/>
+      <stop offset="42%" stop-color="#b8b3a6" stop-opacity="0.9"/>
+      <stop offset="58%" stop-color="#6a665c" stop-opacity="0.55"/>
+      <stop offset="74%" stop-color="#2c2a26" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d0d0f" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="void" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0d0d0f" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#0d0d0f" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0d0d0f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/><feColorMatrix in="n" type="saturate" values="0"/></filter>
+  </defs>
+
+  <rect width="640" height="400" fill="#0d0d0f"/>
+
+  <!-- the mark: a syllable-like gesture, legible at the left, dissolving right -->
+  <g stroke="url(#erode)" fill="none" stroke-linecap="round">
+    <path d="M96 110 C 120 70, 168 70, 150 150 S 132 230, 200 220" stroke-width="9"/>
+    <path d="M150 150 L 268 150" stroke-width="7"/>
+    <path d="M268 110 C 292 96, 316 120, 300 168" stroke-width="6.5"/>
+    <path d="M300 168 L 356 244" stroke-width="5"/>
+    <path d="M300 168 C 340 182, 372 170, 392 200" stroke-width="3.2" stroke-dasharray="1 9"/>
+    <path d="M356 244 C 384 262, 420 250, 436 280" stroke-width="1.8" stroke-dasharray="1 14" opacity="0.5"/>
+  </g>
+
+  <!-- the void that grows across it: where the mark was -->
+  <circle cx="360" cy="210" r="78" fill="url(#void)"/>
+  <circle cx="470" cy="180" r="46" fill="url(#void)"/>
+
+  <!-- the one surviving node: what the reader must carry -->
+  <circle cx="200" cy="150" r="5.5" fill="#efe9dc"/>
+  <circle cx="200" cy="150" r="12" fill="none" stroke="#efe9dc" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- grain over the erased half: illegibility as texture -->
+  <rect x="300" y="60" width="340" height="280" filter="url(#grain)" opacity="0.05"/>
+
+  <text x="96" y="348" fill="#6a665c" font-family="Georgia, serif" font-size="13" letter-spacing="1">a mark that needs a living reader to finish — it decays left-to-right; the right is already gone</text>
+</svg>
