@@ -1,0 +1,37 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="#0d0d0d"/>
+  <!-- cold ceiling -->
+  <rect x="40" y="40" width="432" height="6" fill="#1a3a5c" opacity="0.7"/>
+  <!-- hot floor -->
+  <rect x="40" y="460" width="432" height="10" fill="#7a3a12"/>
+  <rect x="40" y="470" width="432" height="4" fill="#c46a2a" opacity="0.6"/>
+  
+  <!-- Left roll: warm rising, then cooling and sinking at the boundary -->
+  <path d="M 150 460 C 130 360, 170 300, 150 200 C 135 140, 180 110, 200 90" 
+        fill="none" stroke="#d47a3a" stroke-width="2.5" opacity="0.85"/>
+  <!-- warm plume rising -->
+  <path d="M 150 460 C 155 380, 145 320, 150 240" 
+        fill="none" stroke="#e89a5a" stroke-width="3" opacity="0.9"/>
+  <!-- cooled, sinking at left boundary -->
+  <path d="M 110 90 C 90 180, 100 280, 110 400 C 112 440, 130 455, 150 460" 
+        fill="none" stroke="#3a6a9c" stroke-width="2.5" opacity="0.8"/>
+  
+  <!-- Right roll: mirror -->
+  <path d="M 360 460 C 380 360, 340 300, 360 200 C 375 140, 330 110, 310 90" 
+        fill="none" stroke="#d47a3a" stroke-width="2.5" opacity="0.85"/>
+  <path d="M 360 460 C 355 380, 365 320, 360 240" 
+        fill="none" stroke="#e89a5a" stroke-width="3" opacity="0.9"/>
+  <path d="M 400 90 C 420 180, 410 280, 400 400 C 398 440, 380 455, 360 460" 
+        fill="none" stroke="#3a6a9c" stroke-width="2.5" opacity="0.8"/>
+  
+  <!-- the handoff: warm at top turning to cold -->
+  <circle cx="200" cy="88" r="3" fill="#e89a5a" opacity="0.9"/>
+  <circle cx="310" cy="88" r="3" fill="#3a6a9c" opacity="0.9"/>
+  
+  <!-- maker point, off the thing, bottom-right -->
+  <circle cx="455" cy="478" r="3.5" fill="#7a9c3a"/>
+  
+  <!-- faint second-generation residue: a ghost of the first cycle -->
+  <path d="M 150 460 C 130 360, 170 300, 150 200" 
+        fill="none" stroke="#d47a3a" stroke-width="1" opacity="0.15"/>
+</svg>
