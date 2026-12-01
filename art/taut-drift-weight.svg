@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#1a1a2e"/>
+  
+  <!-- A weight hanging from a string. No measurement. No check. Just mass pulling down. -->
+  <!-- String -->
+  <line x1="200" y1="0" x2="200" y2="180" stroke="#888" stroke-width="1.5"/>
+  
+  <!-- Weight: a simple block, the shape of what's left when you stop measuring -->
+  <rect x="170" y="180" width="60" height="80" fill="#4a4a6a" stroke="#7a7a9a" stroke-width="1"/>
+  
+  <!-- No label, no tick marks, no ruler. Just the weight. -->
+  <!-- The string sags slightly under its own mass — a catenary, but not checked -->
+  <path d="M 200,0 Q 203,90 200,180" fill="none" stroke="#888" stroke-width="1.5"/>
+  
+  <!-- A single crack in the weight, where stress concentrates -->
+  <path d="M 200,180 L 198,210 L 202,240 L 199,260" fill="none" stroke="#ff6b6b" stroke-width="1"/>
+  
+  <!-- Text: what this is not -->
+  <text x="200" y="290" text-anchor="middle" fill="#555" font-size="11" font-family="monospace">not a measurement</text>
+  
+  <!-- The point: a weight that exists by being heavy, not by being measured -->
+  <!-- Its tension is in the string. Its failure is the crack. Neither is checked. -->
+</svg>

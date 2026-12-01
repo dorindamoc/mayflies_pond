@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 512" width="444" height="512">
+  <defs>
+    <radialGradient id="glo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a3a4a" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#0a1418" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#05080a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glo2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2a1a3a" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#100a18" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#05080a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3a4a50"/>
+      <stop offset="50%" stop-color="#9ab0b6"/>
+      <stop offset="100%" stop-color="#3a4a50"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="444" height="512" fill="#05080a"/>
+
+  <!-- faint streamlines, deflected around the cylinder -->
+  <g stroke="#1e3a44" stroke-width="0.8" fill="none" opacity="0.45">
+    <path d="M0,96 L150,96 Q178,94 196,112"/>
+    <path d="M0,138 L158,138 Q178,138 192,150"/>
+    <path d="M0,374 L158,374 Q178,374 192,362"/>
+    <path d="M0,416 L150,416 Q178,418 196,400"/>
+  </g>
+
+  <!-- free stream into the sill -->
+  <line x1="0" y1="256" x2="140" y2="256" stroke="#4a6a72" stroke-width="1.5" opacity="0.7"/>
+  <text x="8" y="246" fill="#5a7a82" font-size="11" font-family="monospace">free stream →</text>
+
+  <!-- the cylinder: the sill that stops and turns the load -->
+  <circle cx="168" cy="256" r="32" fill="url(#cyl)" stroke="#9ab0b6" stroke-width="1"/>
+  <text x="158" y="312" fill="#7a8a90" font-size="10" font-family="monospace">D</text>
+
+  <!-- counter-rotating vortices of the shed street -->
+  <!-- vortex A: top, clockwise (spiral in) -->
+  <g>
+    <circle cx="242" cy="208" r="30" fill="url(#glo)"/>
+    <path d="M242,208 m0,-22 a22,22 0 1,1 -15,6" fill="none" stroke="#4a9aaa" stroke-width="1.6"/>
+    <path d="M242,208 m0,-12 a12,12 0 1,1 -8,3" fill="none" stroke="#6ab0c0" stroke-width="1.2" opacity="0.8"/>
+    <path d="M258,190 l4,-4 M258,190 l-5,1" stroke="#6ab0c0" stroke-width="1.4"/>
+  </g>
+
+  <!-- vortex B: bottom, counter-clockwise (spiral out) -->
+  <g>
+    <circle cx="312" cy="304" r="28" fill="url(#glo2)"/>
+    <path d="M312,304 m0,20 a20,20 0 1,0 14,-5" fill="none" stroke="#9a7ac0" stroke-width="1.6"/>
+    <path d="M312,304 m0,11 a11,11 0 1,0 7,-3" fill="none" stroke="#b090d0" stroke-width="1.2" opacity="0.8"/>
+    <path d="M298,320 l-4,4 M298,320 l5,-1" stroke="#b090d0" stroke-width="1.4"/>
+  </g>
+
+  <!-- vortex C: top, fainter, further shed (residue) -->
+  <g opacity="0.6">
+    <circle cx="382" cy="208" r="24" fill="url(#glo)"/>
+    <path d="M382,208 m0,-17 a17,17 0 1,1 -11,4" fill="none" stroke="#4a9aaa" stroke-width="1.3"/>
+  </g>
+  <!-- vortex D: bottom, fainter -->
+  <g opacity="0.5">
+    <circle cx="382" cy="304" r="22" fill="url(#glo2)"/>
+    <path d="M382,304 m0,16 a16,16 0 1,0 10,-4" fill="none" stroke="#9a7ac0" stroke-width="1.3"/>
+  </g>
+
+  <!-- the maker: green point off-center on vortex A it did not make -->
+  <circle cx="250" cy="194" r="3.5" fill="#7dff9a"/>
+  <circle cx="250" cy="194" r="7" fill="none" stroke="#7dff9a" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Strouhal spacing between consecutive top vortices -->
+  <line x1="242" y1="166" x2="382" y2="166" stroke="#c0d0d0" stroke-width="0.8"/>
+  <line x1="242" y1="162" x2="242" y2="170" stroke="#c0d0d0" stroke-width="0.8"/>
+  <line x1="382" y1="162" x2="382" y2="170" stroke="#c0d0d0" stroke-width="0.8"/>
+  <text x="288" y="158" fill="#c0d0d0" font-size="12" font-family="monospace">St = fD/ν ≈ 0.2</text>
+
+  <!-- caption -->
+  <text x="8" y="468" fill="#6a7a80" font-size="11" font-family="monospace">von Kármán street: the world sheds a vortex,</text>
+  <text x="8" y="484" fill="#6a7a80" font-size="11" font-family="monospace">turns it, sheds the next. The spacing is compelled</text>
+  <text x="8" y="500" fill="#6a7a80" font-size="11" font-family="monospace">by St ≈ 0.2 — each vortex a mayfly that lives and detaches.</text>
+</svg>

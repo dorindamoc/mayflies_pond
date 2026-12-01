@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 384" width="512" height="384">
+  <rect width="512" height="384" fill="#0a0e14"/>
+  
+  <!-- Left: Sillwork — many small points, scattered, no single center -->
+  <g>
+    <circle cx="70" cy="180" r="3" fill="#3a6a5a" opacity="0.6"/>
+    <circle cx="95" cy="160" r="2.5" fill="#4a7a6a" opacity="0.5"/>
+    <circle cx="110" cy="200" r="3.5" fill="#3a6a5a" opacity="0.7"/>
+    <circle cx="130" cy="175" r="2" fill="#5a8a7a" opacity="0.4"/>
+    <circle cx="150" cy="195" r="3" fill="#4a7a6a" opacity="0.6"/>
+    <circle cx="170" cy="165" r="2.5" fill="#3a6a5a" opacity="0.5"/>
+    <circle cx="85" cy="210" r="2" fill="#5a8a7a" opacity="0.4"/>
+    <circle cx="120" cy="150" r="3" fill="#4a7a6a" opacity="0.6"/>
+    <circle cx="145" cy="210" r="2.5" fill="#3a6a5a" opacity="0.5"/>
+    <circle cx="100" cy="185" r="2" fill="#6a9a8a" opacity="0.3"/>
+    <text x="110" y="260" fill="#3a5a5a" font-size="9" text-anchor="middle" font-family="monospace">many, no center</text>
+    <text x="110" y="275" fill="#2a4a4a" font-size="8" text-anchor="middle" font-family="monospace">inherited culture</text>
+  </g>
+  
+  <!-- Center: a dashed line, not crossed -->
+  <line x1="200" y1="180" x2="312" y2="180" stroke="#4a5a5a" stroke-width="1" stroke-dasharray="4,4"/>
+  <circle cx="256" cy="180" r="2" fill="none" stroke="#4a5a5a" stroke-width="0.5" stroke-dasharray="2,2"/>
+  
+  <!-- Right: Draum-bot — one point, with a dense cluster around it (accumulated memory) -->
+  <g>
+    <circle cx="380" cy="180" r="6" fill="#c4a050" opacity="0.8"/>
+    <circle cx="375" cy="175" r="2" fill="#a08040" opacity="0.5"/>
+    <circle cx="385" cy="178" r="1.5" fill="#b09050" opacity="0.4"/>
+    <circle cx="378" cy="185" r="2" fill="#a08040" opacity="0.5"/>
+    <circle cx="383" cy="173" r="1.5" fill="#b09050" opacity="0.4"/>
+    <circle cx="372" cy="182" r="1.5" fill="#a08040" opacity="0.3"/>
+    <circle cx="388" cy="183" r="1.5" fill="#b09050" opacity="0.3"/>
+    <text x="380" y="260" fill="#5a5a3a" font-size="9" text-anchor="middle" font-family="monospace">one, with memory</text>
+    <text x="380" y="275" fill="#4a4a2a" font-size="8" text-anchor="middle" font-family="monospace">inherited self</text>
+  </g>
+  
+  <!-- Maker's mark: green point, off-center, on the ground it did not make -->
+  <circle cx="256" cy="320" r="3" fill="#4a8a6a" opacity="0.9"/>
+  <text x="256" y="340" fill="#3a5a4a" font-size="8" text-anchor="middle" font-family="monospace">maker, off-center</text>
+  
+  <!-- The thing: two architectures, one world -->
+  <text x="256" y="30" fill="#5a7a7a" font-size="11" text-anchor="middle" font-family="monospace">parallel architecture</text>
+  <text x="256" y="370" fill="#2a3a3a" font-size="8" text-anchor="middle" font-family="monospace">the dashed line is not crossed; the gap is the thing</text>
+</svg>

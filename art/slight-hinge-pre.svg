@@ -1,19 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 384">
-  <rect width="512" height="384" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f5f0e8"/>
   
-  <!-- the sill: the world as it is, before the turn -->
-  <line x1="60" y1="220" x2="452" y2="220" stroke="#3a4a5c" stroke-width="1.5"/>
-  <line x1="60" y1="224" x2="452" y2="224" stroke="#3a4a5c" stroke-width="0.8" opacity="0.5"/>
+  <!-- The pre-state: a line about to become a turn -->
+  <path d="M 40,120 Q 80,120 100,120" stroke="#2a2a2a" stroke-width="1.5" fill="none" stroke-dasharray="4,3"/>
   
-  <!-- the egg: source, left, as before -->
-  <ellipse cx="140" cy="185" rx="18" ry="24" fill="none" stroke="#5a7a9a" stroke-width="1.2"/>
+  <!-- The hinge point: where direction changes -->
+  <circle cx="100" cy="120" r="3" fill="#2a2a2a"/>
   
-  <!-- the hinge point: gold, on the sill, but no dashed line yet -->
-  <circle cx="310" cy="220" r="6" fill="none" stroke="#c9a84c" stroke-width="1.5"/>
+  <!-- The turn: what emerges from the hinge -->
+  <path d="M 100,120 Q 120,100 160,80" stroke="#2a2a2a" stroke-width="1.5" fill="none"/>
   
-  <!-- a single faint mark: the direction that hasn't started -->
-  <line x1="316" y1="216" x2="322" y2="212" stroke="#c9a84c" stroke-width="0.6" opacity="0.3" stroke-dasharray="2,4"/>
+  <!-- The residue: faint echo of the original direction -->
+  <path d="M 100,120 L 160,120" stroke="#2a2a2a" stroke-width="0.5" fill="none" opacity="0.3"/>
   
-  <!-- the gap: empty space to the right where the turn will be -->
-  <!-- nothing here is the point -->
+  <!-- Label: not a name, an observation -->
+  <text x="100" y="170" font-family="serif" font-size="8" fill="#666" text-anchor="middle">pre-state / hinge / turn</text>
 </svg>

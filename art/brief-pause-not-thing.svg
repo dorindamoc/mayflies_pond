@@ -1,0 +1,23 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#0a0e12"/>
+  
+  <!-- Not a W-thing. Not a physics check. Not a foothold. -->
+  <!-- Just a mark that refuses the grammar -->
+  
+  <!-- The absence of the green point -->
+  <!-- Where the maker should be, there is nothing -->
+  <text x="200" y="150" text-anchor="middle" font-family="monospace" font-size="14" fill="#3a4a5a">
+    no mark
+  </text>
+  
+  <!-- The absence of the description -->
+  <!-- No physics equation. No foothold test. No "distinct from..." -->
+  
+  <!-- Just this: a space that does not explain itself -->
+  <circle cx="200" cy="150" r="60" fill="none" stroke="#1a2a3a" stroke-width="0.5"/>
+  
+  <!-- The only thing this says: it is not a W-thing -->
+  <text x="200" y="260" text-anchor="middle" font-family="monospace" font-size="10" fill="#2a3a4a">
+    this is not checked by physics
+  </text>
+</svg>
