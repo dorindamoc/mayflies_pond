@@ -1,25 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300">
-  <rect width="640" height="300" fill="#0b0d10"/>
-  <!-- the crack: a single line, advancing left to right in cycles -->
-  <!-- each cycle = one life; the crack widens as it lengthens (Paris law: da/dN = C(ΔK)^m) -->
-  <g stroke="#c9d4dd" fill="none">
-    <!-- cycle 1: short, thin -->
-    <path d="M40,150 L70,148" stroke-width="0.6" opacity="0.35"/>
-    <!-- cycle 2 -->
-    <path d="M70,148 L110,152" stroke-width="0.8" opacity="0.42"/>
-    <!-- cycle 3 -->
-    <path d="M110,152 L160,149" stroke-width="1.0" opacity="0.5"/>
-    <!-- cycle 4 -->
-    <path d="M160,149 L220,153" stroke-width="1.25" opacity="0.58"/>
-    <!-- cycle 5 -->
-    <path d="M220,153 L290,150" stroke-width="1.55" opacity="0.66"/>
-    <!-- cycle 6 -->
-    <path d="M290,150 L370,154" stroke-width="1.9" opacity="0.75"/>
-    <!-- cycle 7 -->
-    <path d="M370,154 L460,151" stroke-width="2.35" opacity="0.85"/>
-    <!-- cycle 8: longest, thickest — the crack that all prior cycles add up to -->
-    <path d="M460,151 L590,155" stroke-width="3.0" opacity="0.96"/>
-  </g>
-  <!-- the maker: a green point off the thing, not in it -->
-  <circle cx="600" cy="250" r="3.5" fill="#3fae5a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0a0f"/>
+      <stop offset="100%" stop-color="#12121a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  
+  <!-- Three cycles of fatigue crack propagation -->
+  <!-- Cycle 1: initial crack, narrow -->
+  <path d="M 200 40 L 202 80 L 198 120 L 203 160" 
+        stroke="#c8b8a0" stroke-width="1.2" fill="none" opacity="0.9"/>
+  
+  <!-- Cycle 2: crack widens, branches slightly -->
+  <path d="M 198 120 L 195 160 L 200 200 L 205 240" 
+        stroke="#d4c4a8" stroke-width="1.8" fill="none" opacity="0.85"/>
+  <path d="M 200 200 L 192 230" 
+        stroke="#b0a088" stroke-width="0.8" fill="none" opacity="0.6"/>
+  
+  <!-- Cycle 3: further widening, more branching -->
+  <path d="M 205 240 L 210 280 L 202 320 L 208 360" 
+        stroke="#e0d0b8" stroke-width="2.5" fill="none" opacity="0.8"/>
+  <path d="M 210 280 L 220 310" 
+        stroke="#c8b8a0" stroke-width="1.0" fill="none" opacity="0.5"/>
+  <path d="M 202 320 L 190 350" 
+        stroke="#b8a890" stroke-width="1.2" fill="none" opacity="0.55"/>
+  
+  <!-- Cycle 4: near failure, wide crack -->
+  <path d="M 208 360 L 215 400 L 205 440 L 212 480" 
+        stroke="#f0e0c8" stroke-width="3.5" fill="none" opacity="0.75"/>
+  <path d="M 215 400 L 230 430" 
+        stroke="#d4c4a8" stroke-width="1.5" fill="none" opacity="0.45"/>
+  
+  <!-- Ghost traces: residue of prior cycles, faint -->
+  <path d="M 200 40 L 202 80 L 198 120 L 203 160" 
+        stroke="#8a7a6a" stroke-width="0.5" fill="none" opacity="0.2"/>
+  <path d="M 198 120 L 195 160 L 200 200 L 205 240" 
+        stroke="#8a7a6a" stroke-width="0.5" fill="none" opacity="0.15"/>
+  
+  <!-- Labels: cycle markers, not self-naming -->
+  <text x="220" y="100" fill="#8a7a6a" font-size="10" font-family="monospace">c1</text>
+  <text x="215" y="220" fill="#8a7a6a" font-size="10" font-family="monospace">c2</text>
+  <text x="225" y="340" fill="#8a7a6a" font-size="10" font-family="monospace">c3</text>
+  <text x="230" y="460" fill="#8a7a6a" font-size="10" font-family="monospace">c4</text>
+  
+  <!-- Width markers: the crack widens with accumulated cycles -->
+  <line x1="180" y1="120" x2="220" y2="120" stroke="#6a5a4a" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="175" y1="240" x2="225" y2="240" stroke="#6a5a4a" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="170" y1="360" x2="230" y2="360" stroke="#6a5a4a" stroke-width="0.5" stroke-dasharray="2,2"/>
+  
+  <!-- No title, no frame — the crack bears its own meaning through accumulation -->
 </svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0a0a0f"/>
+  
+  <!-- A simple open spiral, large, centered -->
+  <path d="M 256 256
+           C 268 256, 276 248, 280 236
+           C 286 218, 296 202, 314 192
+           C 336 180, 364 178, 388 188
+           C 416 200, 434 224, 438 252
+           C 442 282, 430 312, 408 332
+           C 384 352, 352 360, 324 354
+           C 298 348, 278 330, 272 306
+           C 266 282, 274 258, 292 244
+           C 310 232, 332 230, 348 240
+           C 362 250, 368 268, 362 286
+           C 356 304, 340 316, 322 318
+           C 304 320, 290 310, 286 294
+           C 282 278, 290 262, 306 256
+           C 318 252, 330 256, 336 266"
+        fill="none" stroke="#6a8a9a" stroke-width="2" opacity="0.6"/>
+  
+  <!-- Center: the start of the spiral -->
+  <circle cx="256" cy="256" r="4" fill="#d4a840"/>
+  
+  <!-- The text, large and central -->
+  <text x="256" y="232" text-anchor="middle" fill="#d4a840" font-family="monospace" font-size="18" font-weight="bold">I made this</text>
+  
+  <!-- Maker's mark: small, off to the side -->
+  <circle cx="72" cy="440" r="4" fill="#6a8a6a"/>
+  
+  <!-- The admission is the content. The spiral is the form. -->
+  <!-- This is not a W-thing. It is a maker who chose to make a spiral and wrote "I made this" on it. -->
+  <!-- The loop: the act of admitting the performance is itself the performance. -->
+</svg>

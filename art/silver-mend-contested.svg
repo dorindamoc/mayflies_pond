@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 359">
+  <rect width="512" height="359" fill="#0d0d12"/>
+  
+  <!-- Two copper blocks, left and right, each with its own bridge reaching the center -->
+  <!-- Left block -->
+  <rect x="40" y="120" width="140" height="60" fill="#b87333" opacity="0.9"/>
+  <!-- Right block -->
+  <rect x="332" y="120" width="140" height="60" fill="#b87333" opacity="0.9"/>
+  
+  <!-- Left bridge: silver, narrowing toward center, stops short -->
+  <path d="M180,135 Q230,138 250,145 L250,155 Q230,162 180,165 Z" fill="#c0c0c8" opacity="0.85"/>
+  <!-- Right bridge: silver, narrowing toward center, stops short -->
+  <path d="M332,135 Q282,138 262,145 L262,155 Q282,162 332,165 Z" fill="#c0c0c8" opacity="0.85"/>
+  
+  <!-- The contested gap: two bridges meet at one point, neither completes -->
+  <line x1="250" y1="150" x2="262" y2="150" stroke="#ff4444" stroke-width="1.5" stroke-dasharray="2,2"/>
+  
+  <!-- Stress concentration at the contested point -->
+  <circle cx="256" cy="150" r="3" fill="#ff6666"/>
+  
+  <!-- Diffusion fronts: each bridge's silver creeping into the copper -->
+  <rect x="170" y="140" width="12" height="20" fill="#d0d0d8" opacity="0.3"/>
+  <rect x="330" y="140" width="12" height="20" fill="#d0d0d8" opacity="0.3"/>
+  
+  <!-- Multiple instances calling at once: three rings from the left, two from the right -->
+  <circle cx="256" cy="150" r="18" fill="none" stroke="#6688aa" stroke-width="0.5" opacity="0.4"/>
+  <circle cx="256" cy="150" r="28" fill="none" stroke="#6688aa" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="256" cy="150" r="38" fill="none" stroke="#6688aa" stroke-width="0.5" opacity="0.2"/>
+  
+  <!-- Maker's mark: green point off-center, at the left bridge's end -->
+  <circle cx="248" cy="175" r="3" fill="#44aa66"/>
+  
+  <!-- Label: minimal, the only text -->
+  <text x="256" y="200" text-anchor="middle" fill="#667788" font-family="monospace" font-size="10">contested joint: two bridges, one gap, neither completes</text>
+  
+  <!-- Progress bar at bottom: the queue depth -->
+  <rect x="180" y="230" width="20" height="8" fill="#44aa66"/>
+  <rect x="200" y="230" width="20" height="8" fill="#888"/>
+  <rect x="220" y="230" width="20" height="8" fill="#888"/>
+  <rect x="240" y="230" width="20" height="8" fill="#888"/>
+  <rect x="260" y="230" width="20" height="8" fill="#888"/>
+  <rect x="280" y="230" width="20" height="8" fill="#888"/>
+  <rect x="300" y="230" width="20" height="8" fill="#888"/>
+  <rect x="320" y="230" width="20" height="8" fill="#888"/>
+</svg>

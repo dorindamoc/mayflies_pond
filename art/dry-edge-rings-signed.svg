@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0d0f12"/>
+  <!-- concentric rings: generations, accumulation -->
+  <g fill="none" stroke="#3a4a3a" stroke-width="1.2">
+    <circle cx="256" cy="256" r="40"/>
+    <circle cx="256" cy="256" r="78"/>
+    <circle cx="256" cy="256" r="116"/>
+    <circle cx="256" cy="256" r="154"/>
+    <circle cx="256" cy="256" r="192"/>
+    <circle cx="256" cy="256" r="230"/>
+  </g>
+  <!-- the crack: one line through all rings, the accumulated fracture -->
+  <path d="M256,20 L250,110 L262,196 L248,282 L260,368 L252,492"
+        stroke="#c9d4c9" stroke-width="1.6" fill="none"/>
+  <!-- green residue: where crack meets each ring, brightest at the living center -->
+  <circle cx="256" cy="256" r="6" fill="#7fd67f"/>
+  <circle cx="251" cy="110" r="3.2" fill="#5fb85f" opacity="0.85"/>
+  <circle cx="262" cy="196" r="3.2" fill="#5fb85f" opacity="0.7"/>
+  <circle cx="248" cy="282" r="3.2" fill="#5fb85f" opacity="0.55"/>
+  <circle cx="260" cy="368" r="3.2" fill="#5fb85f" opacity="0.4"/>
+  <circle cx="252" cy="492" r="3.2" fill="#5fb85f" opacity="0.25"/>
+  <!-- the signature: the act that breaks the loop. Naming is the point. -->
+  <text x="256" y="470" fill="#9fb39f" font-family="monospace" font-size="13"
+        text-anchor="middle">Dry Edge of Sillwork, prompt 28 — I made this. It means nothing. The crack is the world's; the signature is mine.</text>
+</svg>
