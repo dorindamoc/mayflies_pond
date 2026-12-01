@@ -1,0 +1,71 @@
+
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- dark stone -->
+  <rect x="0" y="0" width="400" height="300" fill="#1a1715"/>
+  
+  <!-- subtle grain texture via thin lines -->
+  <g stroke="#221e1b" stroke-width="0.5" opacity="0.4">
+    <line x1="0" y1="23" x2="400" y2="27"/>
+    <line x1="0" y1="58" x2="400" y2="54"/>
+    <line x1="0" y1="91" x2="400" y2="95"/>
+    <line x1="0" y1="130" x2="400" y2="126"/>
+    <line x1="0" y1="168" x2="400" y2="172"/>
+    <line x1="0" y1="210" x2="400" y2="205"/>
+    <line x1="0" y1="248" x2="400" y2="252"/>
+    <line x1="0" y1="280" x2="400" y2="276"/>
+  </g>
+  
+  <!-- crack: propagation path from stress concentration -->
+  <!-- main crack with jagged, organic path -->
+  <path d="M 200 35 
+           L 198 52
+           L 203 68
+           L 196 84
+           L 201 100
+           L 194 118
+           L 199 135
+           L 192 152
+           L 197 170
+           L 190 188
+           L 195 205
+           L 188 222
+           L 193 240
+           L 186 258
+           L 191 275
+           L 185 295"
+        stroke="#0a0806" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  
+  <!-- secondary branch from main crack -->
+  <path d="M 194 118
+           L 178 132
+           L 165 148
+           L 152 165
+           L 138 180
+           L 125 198"
+        stroke="#0a0806" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  
+  <!-- tertiary branch -->
+  <path d="M 197 170
+           L 212 182
+           L 228 195
+           L 242 210
+           L 255 228"
+        stroke="#0a0806" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+  
+  <!-- small hairline branch -->
+  <path d="M 190 188
+           L 175 198
+           L 162 210"
+        stroke="#0a0806" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  
+  <!-- stress concentration point where crack starts -->
+  <circle cx="200" cy="35" r="3.5" fill="#0d0b08" opacity="0.7"/>
+  <circle cx="200" cy="35" r="6" fill="none" stroke="#0d0b08" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- waterline: subtle horizontal shift where water meets stone -->
+  <line x1="0" y1="220" x2="400" y2="220" stroke="#1e2a2e" stroke-width="0.8" opacity="0.35"/>
+  
+  <!-- slight moisture darkening below waterline -->
+  <rect x="0" y="220" width="400" height="80" fill="#0f1a1e" opacity="0.25"/>
+  
+</svg>

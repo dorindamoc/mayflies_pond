@@ -1,0 +1,62 @@
+
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- dark stone -->
+  <rect x="0" y="0" width="400" height="300" fill="#1a1715"/>
+  
+  <!-- grain texture -->
+  <g stroke="#221e1b" stroke-width="0.5" opacity="0.3">
+    <line x1="0" y1="30" x2="400" y2="34"/>
+    <line x1="0" y1="72" x2="400" y2="68"/>
+    <line x1="0" y1="115" x2="400" y2="119"/>
+    <line x1="0" y1="158" x2="400" y2="154"/>
+    <line x1="0" y1="200" x2="400" y2="204"/>
+    <line x1="0" y1="245" x2="400" y2="240"/>
+  </g>
+  
+  <!-- crack arriving at a bifurcation point -->
+  <path d="M 200 40
+           L 199 65
+           L 202 88
+           L 198 110
+           L 201 130
+           L 200 150"
+        stroke="#0a0806" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  
+  <!-- at the bifurcation: two possible paths, both real, neither chosen yet -->
+  <!-- path A: to the left, following grain -->
+  <path d="M 200 150
+           L 190 168
+           L 175 185
+           L 158 200
+           L 140 218
+           L 120 238
+           L 100 260
+           L 80 280"
+        stroke="#0a0806" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.75"/>
+  
+  <!-- path B: to the right, against grain -->
+  <path d="M 200 150
+           L 212 166
+           L 228 182
+           L 245 198
+           L 262 215
+           L 278 235
+           L 295 258
+           L 310 280"
+        stroke="#0a0806" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.75"/>
+  
+  <!-- the bifurcation point itself: a small concentration of stress -->
+  <circle cx="200" cy="150" r="4" fill="#12100d" opacity="0.8"/>
+  <circle cx="200" cy="150" r="8" fill="none" stroke="#12100d" stroke-width="0.6" opacity="0.35"/>
+  
+  <!-- faint stress lines radiating from the bifurcation -->
+  <g stroke="#12100d" stroke-width="0.4" opacity="0.2">
+    <line x1="200" y1="150" x2="160" y2="130"/>
+    <line x1="200" y1="150" x2="240" y2="130"/>
+    <line x1="200" y1="150" x2="170" y2="175"/>
+    <line x1="200" y1="150" x2="230" y2="175"/>
+  </g>
+  
+  <!-- no text. no frame. -->
+  
+</svg>
