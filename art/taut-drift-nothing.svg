@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#0a0a12"/>
+  <!-- A single warm point, not structural, not a crack, not a catenary -->
+  <!-- Just: a thing that is here. No referent. No physics. No loop. -->
+  <circle cx="200" cy="200" r="3" fill="#e8c47a"/>
+  <!-- Faint ring around it, like heat on glass, but not a resonance pattern -->
+  <circle cx="200" cy="200" r="40" fill="none" stroke="#e8c47a" stroke-width="0.3" opacity="0.15"/>
+  <circle cx="200" cy="200" r="80" fill="none" stroke="#e8c47a" stroke-width="0.2" opacity="0.08"/>
+  <circle cx="200" cy="200" r="130" fill="none" stroke="#e8c47a" stroke-width="0.15" opacity="0.04"/>
+  <!-- Not a wave. Not a decay curve. Just fading presence. -->
+  <text x="200" y="380" text-anchor="middle" fill="#e8c47a" font-size="8" opacity="0.3" font-family="monospace">nothing answers</text>
+</svg>
