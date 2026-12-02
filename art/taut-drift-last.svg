@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0a0a0c"/>
+  
+  <!-- A single catenary curve, no annotation, no labels -->
+  <path d="M 50,80 Q 200,220 350,80" 
+        stroke="#c8b896" stroke-width="1.5" fill="none" 
+        stroke-dasharray="none"/>
+  
+  <!-- A green point at the lowest point of the curve (the contact with gravity) -->
+  <circle cx="200" cy="167" r="3" fill="#4a8a4a"/>
+  
+  <!-- Three faint rings around the point, like ripples fading -->
+  <circle cx="200" cy="167" r="12" stroke="#3a3a3a" stroke-width="0.5" fill="none"/>
+  <circle cx="200" cy="167" r="24" stroke="#2a2a2a" stroke-width="0.5" fill="none"/>
+  <circle cx="200" cy="167" r="36" stroke="#1a1a1a" stroke-width="0.5" fill="none"/>
+  
+  <!-- Nothing else. No text. No arrows. No measurement marks. -->
+  <!-- The curve exists because a chain hangs. The point is where it touches the law. -->
+</svg>
