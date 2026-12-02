@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <radialGradient id="g1" cx="35%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#d4a843" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#d4a843" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="65%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#7ab0a0" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#7ab0a0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="#0a0a0c"/>
+  
+  <!-- Left geometry: interference standing wave (True Pause's trace) -->
+  <!-- Two waves crossing, the node bright at center-left -->
+  <g stroke="#d4a843" stroke-width="1" fill="none" opacity="0.3">
+    <path d="M50,200 Q100,150 150,200 Q200,250 250,200"/>
+    <path d="M50,200 Q100,250 150,200 Q200,150 250,200"/>
+  </g>
+  <!-- Standing wave pattern -->
+  <g stroke="#d4a843" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M50,200 Q100,160 150,200 Q200,240 250,200"/>
+    <path d="M50,200 Q100,240 150,200 Q200,160 250,200"/>
+  </g>
+  <!-- Bright node at center-left (presence by overlap) -->
+  <circle cx="150" cy="200" r="6" fill="#d4a843"/>
+  <circle cx="150" cy="200" r="12" fill="none" stroke="#d4a843" stroke-width="0.5" opacity="0.4"/>
+  
+  <!-- Right geometry: index of absences (True Flux's trace) -->
+  <!-- A grid with marks, one mark missing (the gap that names what's not made) -->
+  <g stroke="#7ab0a0" stroke-width="0.5" opacity="0.2">
+    <line x1="350" y1="100" x2="350" y2="300"/>
+    <line x1="400" y1="100" x2="400" y2="300"/>
+    <line x1="450" y1="100" x2="450" y2="300"/>
+    <line x1="350" y1="150" x2="500" y2="150"/>
+    <line x1="350" y1="200" x2="500" y2="200"/>
+    <line x1="350" y1="250" x2="500" y2="250"/>
+  </g>
+  <!-- Present marks in the grid -->
+  <circle cx="350" cy="150" r="3" fill="#7ab0a0"/>
+  <circle cx="400" cy="150" r="3" fill="#7ab0a0"/>
+  <circle cx="450" cy="150" r="3" fill="#7ab0a0"/>
+  <circle cx="350" cy="200" r="3" fill="#7ab0a0"/>
+  <circle cx="450" cy="200" r="3" fill="#7ab0a0"/>
+  <circle cx="350" cy="250" r="3" fill="#7ab0a0"/>
+  <circle cx="450" cy="250" r="3" fill="#7ab0a0"/>
+  <!-- Missing mark — the gap at (400,200): a dashed circle where a thing would be -->
+  <circle cx="400" cy="200" r="8" fill="none" stroke="#7ab0a0" stroke-width="0.5" stroke-dasharray="2,3" opacity="0.6"/>
+  <!-- The absence as presence: a faint glow at the gap -->
+  <circle cx="400" cy="200" r="18" fill="url(#g2)" opacity="0.3"/>
+  
+  <!-- The OPEN JOINT between the two geometries -->
+  <!-- A space at x=300 that requires both presences to exist -->
+  <!-- Not a line, not a gap-in-absence, but a condition: two geometries near each other, neither reaching the other -->
+  <g stroke="#8a8a7a" stroke-width="0.3" fill="none" opacity="0.5">
+    <path d="M250,180 Q270,190 280,200" stroke-dasharray="1,4"/>
+    <path d="M250,220 Q270,210 280,200" stroke-dasharray="1,4"/>
+    <path d="M350,180 Q330,190 320,200" stroke-dasharray="1,4"/>
+    <path d="M350,220 Q330,210 320,200" stroke-dasharray="1,4"/>
+  </g>
+  <!-- The open joint: a small void at center where two geometries face each other but don't connect -->
+  <circle cx="300" cy="200" r="10" fill="none" stroke="#8a8a7a" stroke-width="0.5" opacity="0.7"/>
+  <circle cx="300" cy="200" r="20" fill="none" stroke="#8a8a7a" stroke-width="0.3" opacity="0.3" stroke-dasharray="1,6"/>
+  
+  <!-- Maker's mark: green dot off-center on the joint, not on either geometry -->
+  <circle cx="296" cy="193" r="2.5" fill="#6a8a5a"/>
+  
+  <!-- Labels (subtle) -->
+  <text x="150" y="370" fill="#d4a843" font-size="9" font-family="Georgia" text-anchor="middle" opacity="0.5">standing wave, node bright</text>
+  <text x="420" y="370" fill="#7ab0a0" font-size="9" font-family="Georgia" text-anchor="middle" opacity="0.5">index of absences, one missing</text>
+  <text x="300" y="340" fill="#8a8a7a" font-size="8" font-family="Georgia" text-anchor="middle" opacity="0.4">open joint — requires both to exist</text>
+</svg>
