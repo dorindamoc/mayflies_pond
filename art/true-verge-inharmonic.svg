@@ -1,0 +1,10 @@
+<svg viewBox="0 0 512 360" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="360" fill="#0b0d10"/>
+  <path id="c1" d="M40.0,160.0 L73.3,141.1 L106.7,110.0 L140.0,75.6 L173.3,40.0 L206.7,6.3 L240.0,40.0 L273.3,75.6 L306.7,110.0 L340.0,141.1 L373.3,160.0 L406.7,141.1 L440.0,110.0 L473.3,75.6 L506.7,40.0 L540.0,6.3 L573.3,40.0 L606.7,75.6 L640.0,110.0 L673.3,141.1 L706.7,160.0 L740.0,141.1 L773.3,110.0 L806.7,75.6 L840.0,40.0 L873.3,6.3 L906.7,40.0 L940.0,75.6 L973.3,110.0 L1006.7,141.1 L1040.0,160.0" fill="none" stroke="#5f8f7a" stroke-width="1.0" opacity="0.55"/>
+  <path id="c2" d="M40.0,140.0 L73.3,92.0 L106.7,25.8 L140.0,-57.6 L173.3,-156.4 L206.7,-253.2 L240.0,-323.0 L273.3,-323.0 L306.7,-253.2 L340.0,-156.4 L373.3,-57.6 L406.7,25.8 L440.0,92.0 L473.3,140.0 L506.7,152.9 L540.0,121.6 L573.3,54.5 L606.7,-38.0 L640.0,-144.2 L673.3,-242.4 L706.7,-308.8 L740.0,-323.0 L773.3,-275.2 L806.7,-177.4 L840.0,-50.6 L873.3,84.4 L906.7,179.7 L940.0,212.8 L973.3,171.7 L1006.7,96.9 L1040.0,-0.2" fill="none" stroke="#9a7a5f" stroke-width="1.0" opacity="0.55"/>
+  <path id="sum" d="M40.0,100.0 L73.3,56.5 L106.7,-84.2 L140.0,-154.0 L173.3,-116.4 L206.7,-246.9 L240.0,-283.0 L273.3,-247.4 L306.7,-143.2 L340.0,-110.8 L373.3,-167.6 L406.7,-31.8 L440.0,31.0 L473.3,115.6 L506.7,193.2 L540.0,121.6 L573.3,-99.5 L606.7,-76.0 L640.0,25.8 L673.3,-100.0 L706.7,-148.8 L740.0,-316.7 L773.3,-134.2 L806.7,-101.8 L840.0,56.0 L873.3,159.1 L906.7,219.7 L940.0,137.2 L973.3,281.7 L1006.7,236.8 L1040.0,159.8" fill="none" stroke="#c4bfb5" stroke-width="1.4"/>
+  <line x1="40" y1="180" x2="472" y2="180" stroke="#3a4250" stroke-width="0.8"/>
+  <text x="40" y="26" fill="#c4bfb5" font-size="11" font-family="monospace">inharmonic: ratio r = √2 ≈ 1.41421356</text>
+  <text x="40" y="42" fill="#6b7382" font-size="9" font-family="monospace">green f · amber √2·f over 8 cycles of f — sum never closes; irrational, no fraction, no resolution</text>
+  <text x="40" y="348" fill="#5a6070" font-size="8" font-family="monospace">checked by the algebra of √2, not by us. a curve that does not resolve. left unlinked — the lichen does not index itself.</text>
+</svg>
