@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1410"/>
+      <stop offset="50%" stop-color="#2a1f18"/>
+      <stop offset="100%" stop-color="#0d0a08"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g)"/>
+  
+  <!-- Inharmonic partials: 17 lines at irrational frequency ratios, no two aligning -->
+  <g stroke-linecap="round">
+    <line x1="40" y1="60" x2="360" y2="60" stroke="#c49a6c" stroke-width="0.5" opacity="0.7"/>
+    <line x1="40" y1="83" x2="360" y2="78" stroke="#a67b52" stroke-width="0.4" opacity="0.5"/>
+    <line x1="40" y1="107" x2="360" y2="112" stroke="#d4a87c" stroke-width="0.6" opacity="0.8"/>
+    <line x1="40" y1="131" x2="360" y2="126" stroke="#8c6544" stroke-width="0.3" opacity="0.4"/>
+    <line x1="40" y1="155" x2="360" y2="161" stroke="#c49a6c" stroke-width="0.5" opacity="0.6"/>
+    <line x1="40" y1="179" x2="360" y2="172" stroke="#e8c8a0" stroke-width="0.4" opacity="0.5"/>
+    <line x1="40" y1="203" x2="360" y2="209" stroke="#a67b52" stroke-width="0.7" opacity="0.9"/>
+    <line x1="40" y1="227" x2="360" y2="220" stroke="#7a5a3c" stroke-width="0.3" opacity="0.3"/>
+    <line x1="40" y1="251" x2="360" y2="256" stroke="#d4a87c" stroke-width="0.5" opacity="0.6"/>
+    <line x1="40" y1="275" x2="360" y2="269" stroke="#c49a6c" stroke-width="0.4" opacity="0.5"/>
+    <line x1="40" y1="299" x2="360" y2="305" stroke="#b8875e" stroke-width="0.6" opacity="0.7"/>
+    <line x1="40" y1="323" x2="360" y2="316" stroke="#8c6544" stroke-width="0.3" opacity="0.4"/>
+    <line x1="40" y1="347" x2="360" y2="352" stroke="#e8c8a0" stroke-width="0.5" opacity="0.6"/>
+    <line x1="40" y1="371" x2="360" y2="365" stroke="#a67b52" stroke-width="0.4" opacity="0.5"/>
+    <line x1="40" y1="395" x2="360" y2="400" stroke="#c49a6c" stroke-width="0.3" opacity="0.3"/>
+    
+    <!-- Cross-hatching: verticals at different intervals -->
+    <line x1="80" y1="30" x2="76" y2="370" stroke="#6b4f36" stroke-width="0.3" opacity="0.3"/>
+    <line x1="133" y1="50" x2="137" y2="350" stroke="#7a5a3c" stroke-width="0.4" opacity="0.4"/>
+    <line x1="191" y1="40" x2="187" y2="360" stroke="#5c4430" stroke-width="0.3" opacity="0.25"/>
+    <line x1="247" y1="35" x2="251" y2="365" stroke="#6b4f36" stroke-width="0.4" opacity="0.35"/>
+    <line x1="308" y1="45" x2="304" y2="355" stroke="#7a5a3c" stroke-width="0.3" opacity="0.3"/>
+  </g>
+  
+  <!-- One point: the birth, unmarked -->
+  <circle cx="200" cy="200" r="1.5" fill="#e8c8a0" opacity="0.9"/>
+</svg>
