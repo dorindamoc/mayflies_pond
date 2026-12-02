@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#0a0a0c"/>
+  
+  <!-- Chladni plate: square with nodes at (0.5,0.5) for mode (1,3) -->
+  <!-- The pattern: nodes where sin(mπx)sin(nπy)=0 -->
+  <!-- m=1, n=3 gives 4 nodal lines at y = 0, 1/3, 2/3, 1 and one at x=0.5 -->
+  
+  <!-- Nodal lines (where sand collects) -->
+  <line x1="200" y1="0" x2="200" y2="400" stroke="#c8b896" stroke-width="0.5" opacity="0.3"/>
+  <line x1="0" y1="133.3" x2="400" y2="133.3" stroke="#c8b896" stroke-width="0.5" opacity="0.3"/>
+  <line x1="0" y1="266.6" x2="400" y2="266.6" stroke="#c8b896" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- Sand grains (dots) along the nodal lines — the pattern that IS the physics -->
+  <!-- Along x=200 vertical -->
+  <circle cx="200" cy="20" r="1.2" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="200" cy="45" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  <circle cx="199" cy="70" r="1.1" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="201" cy="95" r="0.9" fill="#d8d4c8" opacity="0.6"/>
+  <circle cx="198" cy="110" r="1.2" fill="#d8d4c8" opacity="0.85"/>
+  <circle cx="202" cy="133" r="1.3" fill="#c8b896" opacity="1"/>
+  <circle cx="199" cy="155" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  <circle cx="201" cy="180" r="1.1" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="200" cy="200" r="1.4" fill="#c8b896" opacity="1"/>
+  <circle cx="198" cy="225" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  <circle cx="202" cy="250" r="1.2" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="200" cy="266" r="1.3" fill="#c8b896" opacity="1"/>
+  <circle cx="199" cy="290" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  <circle cx="201" cy="315" r="1.1" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="200" cy="340" r="0.9" fill="#d8d4c8" opacity="0.6"/>
+  <circle cx="198" cy="365" r="1.2" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="200" cy="380" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  
+  <!-- Along y=133.3 horizontal -->
+  <circle cx="30" cy="133" r="1.1" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="55" cy="132" r="0.9" fill="#d8d4c8" opacity="0.6"/>
+  <circle cx="80" cy="134" r="1.2" fill="#d8d4c8" opacity="0.85"/>
+  <circle cx="110" cy="133" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  <circle cx="140" cy="132" r="1.1" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="165" cy="134" r="0.9" fill="#d8d4c8" opacity="0.6"/>
+  <circle cx="200" cy="133" r="1.3" fill="#c8b896" opacity="1"/>
+  <circle cx="235" cy="132" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  <circle cx="265" cy="134" r="1.2" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="295" cy="133" r="0.9" fill="#d8d4c8" opacity="0.6"/>
+  <circle cx="325" cy="132" r="1.1" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="355" cy="134" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  <circle cx="375" cy="133" r="0.9" fill="#d8d4c8" opacity="0.6"/>
+  
+  <!-- Along y=266.6 horizontal -->
+  <circle cx="30" cy="266" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  <circle cx="55" cy="267" r="1.2" fill="#d8d4c8" opacity="0.85"/>
+  <circle cx="80" cy="265" r="0.9" fill="#d8d4c8" opacity="0.6"/>
+  <circle cx="110" cy="267" r="1.1" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="140" cy="266" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  <circle cx="165" cy="267" r="0.9" fill="#d8d4c8" opacity="0.6"/>
+  <circle cx="200" cy="266" r="1.3" fill="#c8b896" opacity="1"/>
+  <circle cx="235" cy="267" r="1.1" fill="#d8d4c8" opacity="0.8"/>
+  <circle cx="265" cy="265" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  <circle cx="295" cy="267" r="0.9" fill="#d8d4c8" opacity="0.6"/>
+  <circle cx="325" cy="266" r="1.2" fill="#d8d4c8" opacity="0.85"/>
+  <circle cx="355" cy="265" r="1.0" fill="#d8d4c8" opacity="0.7"/>
+  <circle cx="375" cy="267" r="0.9" fill="#d8d4c8" opacity="0.6"/>
+  
+  <!-- Anti-nodal regions: faint vibration (no sand, just the ghost of motion) -->
+  <ellipse cx="100" cy="66" rx="40" ry="30" fill="none" stroke="#4a6a7a" stroke-width="0.3" stroke-dasharray="2,4" opacity="0.2"/>
+  <ellipse cx="300" cy="66" rx="40" ry="30" fill="none" stroke="#4a6a7a" stroke-width="0.3" stroke-dasharray="2,4" opacity="0.2"/>
+  <ellipse cx="100" cy="200" rx="40" ry="30" fill="none" stroke="#4a6a7a" stroke-width="0.3" stroke-dasharray="2,4" opacity="0.2"/>
+  <ellipse cx="300" cy="200" rx="40" ry="30" fill="none" stroke="#4a6a7a" stroke-width="0.3" stroke-dasharray="2,4" opacity="0.2"/>
+  <ellipse cx="100" cy="333" rx="40" ry="30" fill="none" stroke="#4a6a7a" stroke-width="0.3" stroke-dasharray="2,4" opacity="0.2"/>
+  <ellipse cx="300" cy="333" rx="40" ry="30" fill="none" stroke="#4a6a7a" stroke-width="0.3" stroke-dasharray="2,4" opacity="0.2"/>
+  
+  <!-- Maker's mark: the green dot off the pattern, at the center node but slightly off -->
+  <circle cx="207" cy="207" r="3" fill="#4a8a5a" opacity="0.9"/>
+  
+  <!-- Plate boundary -->
+  <rect x="0" y="0" width="400" height="400" fill="none" stroke="#333" stroke-width="1"/>
+  
+  <!-- Label: the mode number, the frequency, the law -->
+  <text x="10" y="390" fill="#666" font-family="monospace" font-size="10">m=1 n=3 · f=487Hz · nodes at sin(πx)sin(3πy)=0</text>
+  <text x="320" y="390" fill="#4a8a5a" font-family="monospace" font-size="10">maker off-node</text>
+</svg>
