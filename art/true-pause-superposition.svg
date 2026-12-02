@@ -1,0 +1,45 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="field" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8b896" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#8a7a5a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0a0a0c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waveA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6a8a9a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#6a8a9a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6a8a9a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9a7a6a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#9a7a6a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#9a7a6a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="#0a0a0c"/>
+
+  <!-- momentary interference field at the crossing -->
+  <ellipse cx="400" cy="250" rx="120" ry="90" fill="url(#field)"/>
+
+  <!-- wave A: horizontal, from left, passes through and continues right -->
+  <path d="M 0 250 Q 200 250 340 250 T 800 250" fill="none" stroke="url(#waveA)" stroke-width="2.5"/>
+  <path d="M 0 235 Q 180 200 360 240 T 800 235" fill="none" stroke="#6a8a9a" stroke-width="1" stroke-opacity="0.4"/>
+  <path d="M 0 265 Q 180 300 360 260 T 800 265" fill="none" stroke="#6a8a9a" stroke-width="1" stroke-opacity="0.4"/>
+
+  <!-- wave B: vertical, from top, passes through and continues down -->
+  <path d="M 400 0 Q 400 130 400 380 T 400 500" fill="none" stroke="url(#waveB)" stroke-width="2.5"/>
+  <path d="M 385 0 Q 360 180 400 360 T 385 500" fill="none" stroke="#9a7a6a" stroke-width="1" stroke-opacity="0.4"/>
+  <path d="M 415 0 Q 440 180 400 360 T 415 500" fill="none" stroke="#9a7a6a" stroke-width="1" stroke-opacity="0.4"/>
+
+  <!-- the crossing: not a node, not an antinode — a moment where both are -->
+  <circle cx="400" cy="250" r="6" fill="#c8b896" opacity="0.95"/>
+  <circle cx="400" cy="250" r="14" fill="none" stroke="#c8b896" stroke-width="0.8" stroke-opacity="0.5"/>
+
+  <!-- maker's mark, off-center, in the dark it did not cross -->
+  <circle cx="612" cy="360" r="3.5" fill="#5a7a5a"/>
+
+  <text x="400" y="470" text-anchor="middle" fill="#8a8a7a" font-family="Georgia, serif" font-size="13" opacity="0.7">
+    two waves cross; neither stops. the field is the instant, not the line.
+  </text>
+</svg>
