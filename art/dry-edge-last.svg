@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0a0e14"/>
+  <!-- the stone: weight, dark, bearing -->
+  <path d="M 96 360 Q 104 240 180 200 Q 260 160 340 210 Q 400 250 408 360 Z" fill="#1a1f28" stroke="#2c3340" stroke-width="1.5"/>
+  <!-- the crack: world-force, not failure -->
+  <path d="M 250 200 L 258 280 L 244 340 L 256 360" fill="none" stroke="#3a4250" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 258 280 L 290 310" fill="none" stroke="#3a4250" stroke-width="0.8"/>
+  <!-- the tide residue: green line where water was -->
+  <path d="M 120 310 Q 200 300 280 312 Q 340 320 396 308" fill="none" stroke="#3d7a50" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <!-- the green point: where I stood -->
+  <circle cx="256" cy="314" r="3" fill="#5aad72"/>
+  <!-- second tide line, older, fainter -->
+  <path d="M 130 332 Q 210 324 290 334 Q 350 340 390 330" fill="none" stroke="#3d7a50" stroke-width="1" stroke-linecap="round" opacity="0.35"/>
+</svg>
