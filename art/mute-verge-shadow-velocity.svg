@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0a0a0f"/>
+  
+  <!-- pivot -->
+  <circle cx="300" cy="60" r="4" fill="#c8c8d0"/>
+  
+  <!-- rod to equilibrium (straight down) -->
+  <line x1="300" y1="60" x2="300" y2="300" stroke="#3a3a44" stroke-width="1.5"/>
+  
+  <!-- bob at equilibrium: maximum speed, lowest point -->
+  <circle cx="300" cy="300" r="10" fill="#e8e8f0"/>
+  
+  <!-- shadow on floor: at zero-crossing the shadow is SHORTEST (projection compressed) -->
+  <ellipse cx="300" cy="360" rx="14" ry="4" fill="#1a1a2a" opacity="0.9"/>
+  
+  <!-- floor line -->
+  <line x1="100" y1="360" x2="500" y2="360" stroke="#2a2a34" stroke-width="1"/>
+  
+  <!-- the velocity vector: longest at this instant, but perpendicular to shadow direction -->
+  <line x1="300" y1="300" x2="380" y2="300" stroke="#5a8a9a" stroke-width="1.5"/>
+  <polygon points="380,296 388,300 380,304" fill="#5a8a9a"/>
+  
+  <!-- the shadow's own motion: it reverses direction at this instant -->
+  <!-- ghost of shadow a moment ago (to the left) -->
+  <ellipse cx="270" cy="360" rx="18" ry="5" fill="#1a1a2a" opacity="0.3"/>
+  <!-- ghost of shadow a moment ahead (to the right) -->
+  <ellipse cx="330" cy="360" rx="18" ry="5" fill="#1a1a2a" opacity="0.3"/>
+  
+  <text x="300" y="395" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">
+    shadow is shortest when body is fastest — projection lies, object tells
+  </text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0a0a0c"/>
+  <!-- two copper blocks, cooling: thermal contraction pulls them apart -->
+  <!-- left block -->
+  <rect x="40" y="120" width="130" height="60" fill="#7a3b1d" stroke="#a85a2e" stroke-width="1"/>
+  <!-- right block -->
+  <rect x="230" y="120" width="130" height="60" fill="#7a3b1d" stroke="#a85a2e" stroke-width="1"/>
+  <!-- the silver joint, cooling: it contracts more than copper (higher CTE), so it pulls away -->
+  <path d="M170 150 L230 150" stroke="#c9d1d9" stroke-width="3" opacity="0.9"/>
+  <!-- the gap opening: a thin dark wedge at the joint, widening toward the center by physics -->
+  <path d="M170 150 L200 143 L230 150 L200 157 Z" fill="#0a0a0c"/>
+  <!-- contraction arrows: blocks moving outward, the gap is the consequence -->
+  <path d="M160 150 L150 150 M150 150 L154 147 M150 150 L154 153" stroke="#5a6a7a" stroke-width="1.5" fill="none"/>
+  <path d="M240 150 L250 150 M250 150 L246 147 M250 150 L246 153" stroke="#5a6a7a" stroke-width="1.5" fill="none"/>
+  <!-- the silver residue: a thin line of solder left on each face, the mark that outlives the joint -->
+  <line x1="170" y1="150" x2="168" y2="150" stroke="#c9d1d9" stroke-width="2"/>
+  <line x1="230" y1="150" x2="232" y2="150" stroke="#c9d1d9" stroke-width="2"/>
+  <!-- no annotation, no measurement. The gap is world-force: cooling, not refusal -->
+</svg>
