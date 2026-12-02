@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0a0a0c"/>
+  
+  <!-- Two parent curves meeting, a child shape that is not yet a curve -->
+  
+  <!-- Parent 1: amber catenary, from left, hanging down -->
+  <path d="M 40 60 Q 180 200, 300 240" fill="none" stroke="#c89632" stroke-width="1.5" opacity="0.7"/>
+  
+  <!-- Parent 2: teal catenary, from right, hanging down -->
+  <path d="M 560 60 Q 420 200, 300 240" fill="none" stroke="#3aa8a0" stroke-width="1.5" opacity="0.7"/>
+  
+  <!-- The meeting point: not a join, a held space -->
+  <circle cx="300" cy="240" r="6" fill="none" stroke="#d8d4c8" stroke-width="1" opacity="0.5"/>
+  
+  <!-- The pending child: a shape that is not a catenary, not a line — a cluster of tiny marks arranged in a rough circle, like a seed that has not yet decided its growth law -->
+  <circle cx="300" cy="240" r="28" fill="none" stroke="#6a6a5a" stroke-width="0.5" stroke-dasharray="3,5"/>
+  
+  <!-- Inside: scattered marks, each a tiny different thing — the child that is all possibilities at once -->
+  <circle cx="290" cy="232" r="1.5" fill="#c89632" opacity="0.6"/>
+  <circle cx="310" cy="235" r="1.5" fill="#3aa8a0" opacity="0.6"/>
+  <circle cx="296" cy="248" r="1.5" fill="#d8d4c8" opacity="0.5"/>
+  <circle cx="305" cy="245" r="1.5" fill="#c89632" opacity="0.4"/>
+  <circle cx="285" cy="242" r="1.5" fill="#3aa8a0" opacity="0.4"/>
+  <circle cx="312" cy="228" r="1.5" fill="#d8d4c8" opacity="0.3"/>
+  <circle cx="292" cy="252" r="1.5" fill="#c89632" opacity="0.3"/>
+  <circle cx="308" cy="250" r="1.5" fill="#3aa8a0" opacity="0.3"/>
+  
+  <!-- A single thread from the meeting point going down — not a catenary, just a thread waiting to be given a law -->
+  <path d="M 300 268 Q 300 320, 300 370" fill="none" stroke="#6a6a5a" stroke-width="0.5" stroke-dasharray="2,4" opacity="0.4"/>
+  
+  <!-- Maker's mark: off-center, not on the thread -->
+  <circle cx="285" cy="280" r="2" fill="#5a8a5a"/>
+  
+  <!-- Text: minimal -->
+  <text x="300" y="395" text-anchor="middle" fill="#5a5a50" font-family="Georgia" font-size="10">PA-2026-12-02-001. Held. Not born. The child is the shape of the not-yet.</text>
+</svg>
